@@ -2,9 +2,9 @@
   "retraction_rate_data": {
     "country": "Brazil",
     "yearly_rates": {
+      "2025": 0.0808,
       "2022": 0.4732,
       "2021": 0.3723,
-      "2025": 0.0707,
       "2011": 0.381,
       "2015": 0.2385,
       "2017": 0.1592,
@@ -56,12 +56,12 @@
       "2006": 0.0603,
       "2000": 0.0654
     },
-    "average_rate": 0.2783,
+    "average_rate": 0.2789,
     "yearly_retractions": {
       "2026": 7,
+      "2025": 8,
       "2022": 42,
       "2021": 36,
-      "2025": 7,
       "2011": 20,
       "2015": 16,
       "2017": 12,
@@ -89,7 +89,7 @@
       "1997": 3
     },
     "notice_yearly_retractions": {
-      "2026": 18,
+      "2026": 19,
       "2025": 35,
       "2024": 69,
       "2023": 25,
@@ -117,7 +117,7 @@
   },
   "domainwise_data": {
     "country": "Brazil",
-    "total_retractions": 434,
+    "total_retractions": 435,
     "years": {
       "2026": {
         "total": 7,
@@ -136,14 +136,15 @@
         }
       },
       "2025": {
-        "total": 7,
+        "total": 8,
         "marks": {
+          "system": 1,
           "research": 1,
           "researcher_integrity": 6
         },
         "domain": {
+          "PHY": 3,
           "HSC": 10,
-          "PHY": 2,
           "BLS": 1
         }
       },
@@ -552,9 +553,9 @@
     },
     "notice_years": {
       "2026": {
-        "total": 18,
+        "total": 19,
         "marks": {
-          "system": 4,
+          "system": 5,
           "research": 5,
           "researcher_integrity": 5,
           "alterations": 4
@@ -562,7 +563,7 @@
         "domain": {
           "HSC": 24,
           "B/T": 4,
-          "PHY": 9,
+          "PHY": 10,
           "BLS": 5,
           "ENV": 6,
           "HUM": 1,

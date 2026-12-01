@@ -7,10 +7,10 @@
       "2020": 3.2752,
       "2017": 2.0677,
       "2022": 8.696,
-      "2025": 0.2418,
+      "2025": 0.2425,
       "2018": 2.5872,
+      "2024": 1.0114,
       "2013": 1.5141,
-      "2024": 1.0106,
       "2019": 2.795,
       "2016": 1.3595,
       "2015": 1.7362,
@@ -61,18 +61,18 @@
       "1999": 0.0692,
       "2000": 0.0195
     },
-    "average_rate": 2.9112,
+    "average_rate": 2.9114,
     "yearly_retractions": {
-      "2026": 61,
+      "2026": 63,
       "2023": 1744,
       "2021": 5008,
       "2020": 2588,
       "2017": 1107,
       "2022": 8861,
-      "2025": 327,
+      "2025": 328,
       "2018": 1538,
+      "2024": 1204,
       "2013": 678,
-      "2024": 1203,
       "2019": 1979,
       "2016": 668,
       "2015": 789,
@@ -97,7 +97,7 @@
       "1995": 1
     },
     "notice_yearly_retractions": {
-      "2026": 1222,
+      "2026": 1226,
       "2024": 3858,
       "2020": 1148,
       "2025": 2631,
@@ -130,20 +130,20 @@
   },
   "domainwise_data": {
     "country": "China",
-    "total_retractions": 37367,
+    "total_retractions": 37371,
     "years": {
       "2026": {
-        "total": 61,
+        "total": 63,
         "marks": {
           "alterations": 7,
-          "system": 34,
+          "system": 36,
           "research": 13,
           "researcher_integrity": 7
         },
         "domain": {
           "PHY": 65,
-          "HSC": 40,
-          "BLS": 24,
+          "HSC": 42,
+          "BLS": 28,
           "ENV": 12,
           "B/T": 25,
           "SOC": 2,
@@ -151,37 +151,37 @@
         }
       },
       "2025": {
-        "total": 327,
+        "total": 328,
         "marks": {
+          "researcher_integrity": 92,
           "alterations": 56,
-          "researcher_integrity": 91,
           "research": 132,
           "system": 38,
           "supplemental": 10
         },
         "domain": {
+          "B/T": 227,
           "PHY": 89,
           "BLS": 306,
           "HSC": 220,
-          "B/T": 225,
           "HUM": 22,
           "SOC": 108,
           "ENV": 28
         }
       },
       "2024": {
-        "total": 1203,
+        "total": 1204,
         "marks": {
+          "alterations": 263,
           "researcher_integrity": 171,
           "research": 490,
-          "alterations": 262,
           "system": 34,
           "supplemental": 246
         },
         "domain": {
+          "HSC": 795,
           "B/T": 1214,
           "BLS": 681,
-          "HSC": 793,
           "SOC": 247,
           "PHY": 392,
           "ENV": 195,
@@ -676,22 +676,22 @@
     },
     "notice_years": {
       "2026": {
-        "total": 1222,
+        "total": 1226,
         "marks": {
-          "alterations": 245,
-          "system": 60,
+          "alterations": 246,
+          "system": 62,
           "research": 614,
-          "researcher_integrity": 165,
+          "researcher_integrity": 166,
           "supplemental": 138
         },
         "domain": {
           "PHY": 429,
-          "HSC": 722,
-          "B/T": 819,
+          "HSC": 726,
+          "B/T": 821,
           "SOC": 221,
           "ENV": 156,
           "HUM": 36,
-          "BLS": 1263
+          "BLS": 1267
         }
       },
       "2025": {
@@ -1174,7 +1174,7 @@
     "collaborations": {
       "United States": 854,
       "Pakistan": 598,
-      "Saudi Arabia": 427,
+      "Saudi Arabia": 428,
       "South Korea": 330,
       "India": 330,
       "United Kingdom": 266,
@@ -1186,7 +1186,7 @@
       "Germany": 127,
       "Canada": 124,
       "Japan": 111,
-      "Iraq": 105,
+      "Iraq": 106,
       "Thailand": 99,
       "Russia": 93,
       "Philippines": 76,
@@ -1297,7 +1297,7 @@
     "notice_collaborations": {
       "United States": 854,
       "Pakistan": 598,
-      "Saudi Arabia": 427,
+      "Saudi Arabia": 428,
       "South Korea": 330,
       "India": 330,
       "United Kingdom": 266,
@@ -1309,7 +1309,7 @@
       "Germany": 127,
       "Canada": 124,
       "Japan": 111,
-      "Iraq": 105,
+      "Iraq": 106,
       "Thailand": 99,
       "Russia": 93,
       "Philippines": 76,
