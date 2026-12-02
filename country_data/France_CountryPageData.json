@@ -62,8 +62,8 @@
     },
     "average_rate": 0.2582,
     "yearly_retractions": {
+      "2026": 9,
       "2025": 13,
-      "2026": 7,
       "2014": 43,
       "2024": 14,
       "2004": 12,
@@ -101,7 +101,7 @@
       "1988": 1
     },
     "notice_yearly_retractions": {
-      "2026": 53,
+      "2026": 55,
       "2025": 67,
       "2022": 35,
       "2024": 75,
@@ -138,18 +138,20 @@
   },
   "domainwise_data": {
     "country": "France",
-    "total_retractions": 744,
+    "total_retractions": 746,
     "years": {
       "2026": {
-        "total": 7,
+        "total": 9,
         "marks": {
-          "system": 2,
+          "supplemental": 1,
+          "system": 3,
           "alterations": 2,
           "research": 3
         },
         "domain": {
-          "HSC": 5,
-          "PHY": 8,
+          "PHY": 12,
+          "HSC": 6,
+          "BLS": 1,
           "SOC": 2,
           "HUM": 1
         }
@@ -695,19 +697,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 53,
+        "total": 55,
         "marks": {
-          "system": 6,
+          "supplemental": 4,
+          "system": 7,
           "alterations": 13,
           "researcher_integrity": 23,
-          "research": 8,
-          "supplemental": 3
+          "research": 8
         },
         "domain": {
-          "PHY": 16,
-          "HSC": 45,
+          "PHY": 20,
+          "HSC": 46,
+          "BLS": 55,
           "SOC": 7,
-          "BLS": 54,
           "B/T": 9,
           "ENV": 4,
           "HUM": 1
@@ -1214,7 +1216,7 @@
       "South Africa": 8,
       "Czech Republic": 8,
       "Poland": 8,
-      "Cameroon": 6,
+      "Cameroon": 7,
       "Turkey": 6,
       "Finland": 5,
       "Norway": 5,
@@ -1316,7 +1318,7 @@
       "South Africa": 8,
       "Czech Republic": 8,
       "Poland": 8,
-      "Cameroon": 6,
+      "Cameroon": 7,
       "Turkey": 6,
       "Finland": 5,
       "Norway": 5,

@@ -4,10 +4,10 @@
     "yearly_rates": {
       "2025": 1.0971,
       "2023": 5.1413,
+      "2022": 13.9395,
       "2024": 4.8789,
       "2020": 3.3143,
       "2021": 8.8031,
-      "2022": 13.8874,
       "2016": 1.7604,
       "2019": 2.281,
       "2006": 0.8751,
@@ -50,15 +50,15 @@
       "2008": 0.5901,
       "2014": 0.4398
     },
-    "average_rate": 4.1754,
+    "average_rate": 4.1805,
     "yearly_retractions": {
       "2025": 50,
       "2023": 191,
+      "2022": 536,
       "2026": 8,
       "2024": 193,
       "2020": 97,
       "2021": 305,
-      "2022": 534,
       "2016": 25,
       "2019": 56,
       "2006": 3,
@@ -79,7 +79,7 @@
       "2004": 1
     },
     "notice_yearly_retractions": {
-      "2026": 186,
+      "2026": 188,
       "2023": 355,
       "2025": 375,
       "2006": 1,
@@ -105,7 +105,7 @@
   },
   "domainwise_data": {
     "country": "Pakistan",
-    "total_retractions": 1658,
+    "total_retractions": 1660,
     "years": {
       "2026": {
         "total": 8,
@@ -177,20 +177,20 @@
         }
       },
       "2022": {
-        "total": 534,
+        "total": 536,
         "marks": {
-          "alterations": 249,
-          "research": 110,
+          "research": 111,
+          "alterations": 250,
           "researcher_integrity": 155,
           "supplemental": 12,
           "system": 8
         },
         "domain": {
+          "BLS": 312,
+          "ENV": 108,
+          "PHY": 340,
           "B/T": 429,
           "HSC": 252,
-          "BLS": 310,
-          "PHY": 335,
-          "ENV": 107,
           "HUM": 3,
           "SOC": 76
         }
@@ -497,19 +497,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 186,
+        "total": 188,
         "marks": {
-          "alterations": 57,
-          "research": 87,
+          "alterations": 58,
+          "research": 88,
           "researcher_integrity": 35,
           "system": 7
         },
         "domain": {
-          "PHY": 135,
+          "PHY": 140,
           "B/T": 115,
           "HSC": 100,
-          "BLS": 106,
-          "ENV": 46,
+          "BLS": 108,
+          "ENV": 47,
           "SOC": 17,
           "HUM": 3
         }
@@ -857,10 +857,10 @@
       "Bangladesh": 51,
       "United Arab Emirates": 48,
       "Iraq": 46,
+      "Poland": 40,
       "Spain": 40,
       "Australia": 40,
       "Jordan": 39,
-      "Poland": 38,
       "Thailand": 36,
       "Iran": 35,
       "Russia": 34,
@@ -901,6 +901,7 @@
       "Colombia": 9,
       "Japan": 9,
       "Brunei (Brunei Darussalam)": 8,
+      "Mexico": 7,
       "Kazakhstan": 7,
       "Brazil": 7,
       "Georgia": 7,
@@ -910,7 +911,6 @@
       "Palestine": 6,
       "Philippines": 6,
       "Serbia": 6,
-      "Mexico": 6,
       "Peru": 6,
       "Algeria": 6,
       "Morocco": 5,
@@ -985,10 +985,10 @@
       "Bangladesh": 51,
       "United Arab Emirates": 48,
       "Iraq": 46,
+      "Poland": 40,
       "Spain": 40,
       "Australia": 40,
       "Jordan": 39,
-      "Poland": 38,
       "Thailand": 36,
       "Iran": 35,
       "Russia": 34,
@@ -1029,6 +1029,7 @@
       "Colombia": 9,
       "Japan": 9,
       "Brunei (Brunei Darussalam)": 8,
+      "Mexico": 7,
       "Kazakhstan": 7,
       "Brazil": 7,
       "Georgia": 7,
@@ -1038,7 +1039,6 @@
       "Palestine": 6,
       "Philippines": 6,
       "Serbia": 6,
-      "Mexico": 6,
       "Peru": 6,
       "Algeria": 6,
       "Morocco": 5,

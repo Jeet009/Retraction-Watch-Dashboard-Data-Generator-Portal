@@ -35,6 +35,7 @@
     },
     "average_rate": 1.2528,
     "yearly_retractions": {
+      "2026": 1,
       "2024": 13,
       "2023": 5,
       "2022": 3,
@@ -52,7 +53,7 @@
       "2003": 1
     },
     "notice_yearly_retractions": {
-      "2026": 3,
+      "2026": 4,
       "2025": 16,
       "2024": 4,
       "2023": 2,
@@ -70,8 +71,17 @@
   },
   "domainwise_data": {
     "country": "Cameroon",
-    "total_retractions": 43,
+    "total_retractions": 44,
     "years": {
+      "2026": {
+        "total": 1,
+        "marks": {
+          "supplemental": 1
+        },
+        "domain": {
+          "PHY": 4
+        }
+      },
       "2025": {
         "total": 2,
         "marks": {
@@ -245,13 +255,14 @@
     },
     "notice_years": {
       "2026": {
-        "total": 3,
+        "total": 4,
         "marks": {
+          "supplemental": 1,
           "system": 1,
           "researcher_integrity": 2
         },
         "domain": {
-          "PHY": 3,
+          "PHY": 7,
           "BLS": 3,
           "ENV": 1
         }
@@ -406,9 +417,9 @@
     },
     "collaborations": {
       "India": 12,
+      "France": 7,
       "Zambia": 7,
       "Democratic Republic of the Congo": 7,
-      "France": 6,
       "Kenya": 6,
       "Germany": 5,
       "Libya": 5,
@@ -458,9 +469,9 @@
     },
     "notice_collaborations": {
       "India": 12,
+      "France": 7,
       "Zambia": 7,
       "Democratic Republic of the Congo": 7,
-      "France": 6,
       "Kenya": 6,
       "Germany": 5,
       "Libya": 5,

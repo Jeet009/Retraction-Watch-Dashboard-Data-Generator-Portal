@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Kazakhstan",
     "yearly_rates": {
+      "2021": 6.7625,
       "2023": 3.6311,
       "2024": 1.7057,
       "2022": 5.3046,
@@ -11,7 +12,6 @@
       "2018": 7.1113,
       "2017": 3.0743,
       "2016": 5.2724,
-      "2021": 6.5934,
       "2015": 3.2141,
       "2014": 0.4232,
       "2010": 2.1097,
@@ -34,8 +34,9 @@
       "2012": 1.2361,
       "2013": 0.5653
     },
-    "average_rate": 2.8675,
+    "average_rate": 2.8811,
     "yearly_retractions": {
+      "2021": 40,
       "2023": 25,
       "2024": 15,
       "2022": 33,
@@ -46,7 +47,6 @@
       "2018": 29,
       "2017": 11,
       "2016": 18,
-      "2021": 39,
       "2015": 8,
       "2014": 1,
       "2010": 1,
@@ -54,7 +54,7 @@
       "2011": 1
     },
     "notice_yearly_retractions": {
-      "2026": 13,
+      "2026": 14,
       "2025": 37,
       "2024": 28,
       "2023": 33,
@@ -73,7 +73,7 @@
   },
   "domainwise_data": {
     "country": "Kazakhstan",
-    "total_retractions": 211,
+    "total_retractions": 212,
     "years": {
       "2026": {
         "total": 1,
@@ -151,20 +151,20 @@
         }
       },
       "2021": {
-        "total": 39,
+        "total": 40,
         "marks": {
+          "alterations": 6,
           "research": 10,
-          "alterations": 5,
           "researcher_integrity": 13,
           "system": 4,
           "supplemental": 7
         },
         "domain": {
+          "PHY": 14,
           "BLS": 8,
           "ENV": 4,
           "HSC": 11,
           "B/T": 25,
-          "PHY": 11,
           "SOC": 36,
           "HUM": 2
         }
@@ -296,18 +296,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 13,
+        "total": 14,
         "marks": {
+          "alterations": 3,
           "researcher_integrity": 4,
           "supplemental": 4,
-          "alterations": 2,
           "research": 3
         },
         "domain": {
+          "PHY": 6,
           "B/T": 4,
           "SOC": 14,
           "HUM": 2,
-          "PHY": 3,
           "BLS": 3,
           "HSC": 3,
           "ENV": 1
@@ -503,11 +503,11 @@
       }
     },
     "collaborations": {
-      "Russia": 62,
-      "China": 15,
-      "Saudi Arabia": 9,
+      "Russia": 63,
+      "China": 16,
+      "Saudi Arabia": 10,
+      "Belarus": 9,
       "India": 9,
-      "Belarus": 8,
       "Pakistan": 7,
       "Egypt": 6,
       "Ethiopia": 6,
@@ -515,6 +515,8 @@
       "Iran": 4,
       "United States": 3,
       "Turkey": 3,
+      "Jordan": 2,
+      "Portugal": 2,
       "Taiwan": 2,
       "Tunisia": 2,
       "Germany": 2,
@@ -525,6 +527,7 @@
       "Peru": 2,
       "Romania": 2,
       "Kyrgyzstan": 2,
+      "Poland": 1,
       "Mongolia": 1,
       "Yemen": 1,
       "Brazil": 1,
@@ -533,13 +536,11 @@
       "Lebanon": 1,
       "Czech Republic": 1,
       "Kuwait": 1,
-      "Jordan": 1,
       "Oman": 1,
       "Australia": 1,
       "Chile": 1,
       "Ecuador": 1,
       "Hong Kong": 1,
-      "Portugal": 1,
       "Spain": 1,
       "Hungary": 1,
       "Bulgaria": 1,
@@ -550,11 +551,11 @@
       "France": 1
     },
     "notice_collaborations": {
-      "Russia": 62,
-      "China": 15,
-      "Saudi Arabia": 9,
+      "Russia": 63,
+      "China": 16,
+      "Saudi Arabia": 10,
+      "Belarus": 9,
       "India": 9,
-      "Belarus": 8,
       "Pakistan": 7,
       "Egypt": 6,
       "Ethiopia": 6,
@@ -562,6 +563,8 @@
       "Iran": 4,
       "United States": 3,
       "Turkey": 3,
+      "Jordan": 2,
+      "Portugal": 2,
       "Taiwan": 2,
       "Tunisia": 2,
       "Germany": 2,
@@ -572,6 +575,7 @@
       "Peru": 2,
       "Romania": 2,
       "Kyrgyzstan": 2,
+      "Poland": 1,
       "Mongolia": 1,
       "Yemen": 1,
       "Brazil": 1,
@@ -580,13 +584,11 @@
       "Lebanon": 1,
       "Czech Republic": 1,
       "Kuwait": 1,
-      "Jordan": 1,
       "Oman": 1,
       "Australia": 1,
       "Chile": 1,
       "Ecuador": 1,
       "Hong Kong": 1,
-      "Portugal": 1,
       "Spain": 1,
       "Hungary": 1,
       "Bulgaria": 1,

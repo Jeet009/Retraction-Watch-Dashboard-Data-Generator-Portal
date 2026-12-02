@@ -2,10 +2,10 @@
   "retraction_rate_data": {
     "country": "Japan",
     "yearly_rates": {
+      "2024": 0.1545,
       "2025": 0.0628,
       "2021": 0.3632,
       "2022": 0.3893,
-      "2024": 0.1468,
       "2023": 0.2936,
       "2018": 0.6879,
       "2015": 0.4584,
@@ -65,13 +65,13 @@
       "1996": 0.0223,
       "2001": 0.0294
     },
-    "average_rate": 0.4434,
+    "average_rate": 0.4437,
     "yearly_retractions": {
       "2026": 3,
+      "2024": 20,
       "2025": 9,
       "2021": 50,
       "2022": 52,
-      "2024": 19,
       "2023": 37,
       "2018": 88,
       "2015": 55,
@@ -108,7 +108,7 @@
       "1984": 1
     },
     "notice_yearly_retractions": {
-      "2026": 23,
+      "2026": 24,
       "2024": 120,
       "2025": 51,
       "2023": 76,
@@ -149,7 +149,7 @@
   },
   "domainwise_data": {
     "country": "Japan",
-    "total_retractions": 1627,
+    "total_retractions": 1628,
     "years": {
       "2026": {
         "total": 3,
@@ -182,18 +182,18 @@
         }
       },
       "2024": {
-        "total": 19,
+        "total": 20,
         "marks": {
+          "researcher_integrity": 4,
           "system": 3,
-          "researcher_integrity": 3,
           "alterations": 4,
           "research": 9
         },
         "domain": {
+          "HSC": 28,
           "B/T": 7,
           "BLS": 9,
           "PHY": 9,
-          "HSC": 25,
           "ENV": 2,
           "SOC": 3
         }
@@ -760,18 +760,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 23,
+        "total": 24,
         "marks": {
           "system": 3,
           "research": 7,
-          "researcher_integrity": 7,
+          "researcher_integrity": 8,
           "alterations": 5,
           "supplemental": 1
         },
         "domain": {
           "PHY": 7,
           "ENV": 9,
-          "HSC": 12,
+          "HSC": 15,
           "B/T": 6,
           "BLS": 23,
           "SOC": 5

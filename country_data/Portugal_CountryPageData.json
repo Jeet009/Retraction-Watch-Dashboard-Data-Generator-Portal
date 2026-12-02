@@ -2,8 +2,8 @@
   "retraction_rate_data": {
     "country": "Portugal",
     "yearly_rates": {
+      "2021": 0.5136,
       "2024": 0.1468,
-      "2021": 0.4834,
       "2023": 0.2395,
       "2011": 0.5244,
       "2013": 0.6356,
@@ -46,10 +46,10 @@
       "2003": 0.1565,
       "2004": 0.1391
     },
-    "average_rate": 0.2685,
+    "average_rate": 0.2705,
     "yearly_retractions": {
+      "2021": 17,
       "2024": 5,
-      "2021": 16,
       "2023": 8,
       "2011": 9,
       "2026": 1,
@@ -72,7 +72,7 @@
       "2003": 2
     },
     "notice_yearly_retractions": {
-      "2026": 6,
+      "2026": 7,
       "2025": 8,
       "2024": 15,
       "2023": 6,
@@ -97,7 +97,7 @@
   },
   "domainwise_data": {
     "country": "Portugal",
-    "total_retractions": 139,
+    "total_retractions": 140,
     "years": {
       "2026": {
         "total": 1,
@@ -167,19 +167,19 @@
         }
       },
       "2021": {
-        "total": 16,
+        "total": 17,
         "marks": {
-          "alterations": 8,
+          "alterations": 9,
           "research": 4,
           "researcher_integrity": 2,
           "system": 2
         },
         "domain": {
+          "PHY": 14,
           "B/T": 2,
           "BLS": 9,
           "HSC": 16,
-          "ENV": 2,
-          "PHY": 11
+          "ENV": 2
         }
       },
       "2020": {
@@ -405,14 +405,14 @@
     },
     "notice_years": {
       "2026": {
-        "total": 6,
+        "total": 7,
         "marks": {
+          "alterations": 4,
           "researcher_integrity": 2,
-          "alterations": 3,
           "research": 1
         },
         "domain": {
-          "PHY": 4,
+          "PHY": 7,
           "B/T": 2,
           "BLS": 1,
           "HSC": 5,
@@ -702,18 +702,20 @@
       "Iran": 15,
       "Spain": 13,
       "United Kingdom": 11,
+      "Saudi Arabia": 8,
       "India": 8,
-      "Saudi Arabia": 7,
       "Pakistan": 6,
       "Brazil": 5,
       "Australia": 5,
+      "Poland": 4,
       "Malaysia": 4,
-      "Poland": 3,
+      "China": 3,
+      "Russia": 3,
       "Italy": 3,
       "Canada": 3,
-      "China": 2,
+      "Jordan": 2,
+      "Kazakhstan": 2,
       "South Korea": 2,
-      "Russia": 2,
       "Turkey": 2,
       "Iraq": 2,
       "Romania": 2,
@@ -726,12 +728,11 @@
       "France": 2,
       "Japan": 2,
       "Germany": 2,
+      "Belarus": 1,
       "Nigeria": 1,
       "Lithuania": 1,
-      "Jordan": 1,
       "Croatia": 1,
       "Egypt": 1,
-      "Kazakhstan": 1,
       "Ethiopia": 1,
       "Indonesia": 1,
       "Uzbekistan": 1,
@@ -752,18 +753,20 @@
       "Iran": 15,
       "Spain": 13,
       "United Kingdom": 11,
+      "Saudi Arabia": 8,
       "India": 8,
-      "Saudi Arabia": 7,
       "Pakistan": 6,
       "Brazil": 5,
       "Australia": 5,
+      "Poland": 4,
       "Malaysia": 4,
-      "Poland": 3,
+      "China": 3,
+      "Russia": 3,
       "Italy": 3,
       "Canada": 3,
-      "China": 2,
+      "Jordan": 2,
+      "Kazakhstan": 2,
       "South Korea": 2,
-      "Russia": 2,
       "Turkey": 2,
       "Iraq": 2,
       "Romania": 2,
@@ -776,12 +779,11 @@
       "France": 2,
       "Japan": 2,
       "Germany": 2,
+      "Belarus": 1,
       "Nigeria": 1,
       "Lithuania": 1,
-      "Jordan": 1,
       "Croatia": 1,
       "Egypt": 1,
-      "Kazakhstan": 1,
       "Ethiopia": 1,
       "Indonesia": 1,
       "Uzbekistan": 1,

@@ -2,7 +2,7 @@
   "retraction_rate_data": {
     "country": "Turkey",
     "yearly_rates": {
-      "2023": 1.1175,
+      "2023": 1.132,
       "2022": 2.3456,
       "2024": 0.7381,
       "2020": 1.245,
@@ -57,10 +57,10 @@
       "2003": 0.0659,
       "2000": 0.1295
     },
-    "average_rate": 0.8054,
+    "average_rate": 0.8064,
     "yearly_retractions": {
-      "2026": 3,
-      "2023": 77,
+      "2026": 4,
+      "2023": 78,
       "2022": 157,
       "2024": 56,
       "2020": 68,
@@ -89,7 +89,7 @@
       "1996": 1
     },
     "notice_yearly_retractions": {
-      "2026": 106,
+      "2026": 108,
       "2025": 119,
       "2020": 35,
       "2024": 141,
@@ -119,18 +119,19 @@
   },
   "domainwise_data": {
     "country": "Turkey",
-    "total_retractions": 832,
+    "total_retractions": 834,
     "years": {
       "2026": {
-        "total": 3,
+        "total": 4,
         "marks": {
-          "system": 2,
+          "system": 3,
           "research": 1
         },
         "domain": {
           "PHY": 4,
-          "BLS": 1,
-          "B/T": 3
+          "B/T": 5,
+          "HSC": 1,
+          "BLS": 1
         }
       },
       "2025": {
@@ -170,17 +171,17 @@
         }
       },
       "2023": {
-        "total": 77,
+        "total": 78,
         "marks": {
-          "alterations": 23,
+          "alterations": 24,
           "research": 30,
           "system": 5,
           "researcher_integrity": 18,
           "supplemental": 1
         },
         "domain": {
-          "BLS": 39,
-          "PHY": 56,
+          "BLS": 43,
+          "PHY": 57,
           "B/T": 49,
           "HSC": 52,
           "ENV": 10,
@@ -562,20 +563,20 @@
     },
     "notice_years": {
       "2026": {
-        "total": 106,
+        "total": 108,
         "marks": {
-          "system": 45,
-          "alterations": 22,
+          "system": 46,
+          "alterations": 23,
           "research": 34,
           "researcher_integrity": 5
         },
         "domain": {
-          "PHY": 76,
-          "BLS": 27,
-          "B/T": 91,
+          "PHY": 77,
+          "BLS": 31,
+          "B/T": 93,
+          "HSC": 41,
           "ENV": 9,
-          "SOC": 20,
-          "HSC": 40
+          "SOC": 20
         }
       },
       "2025": {
@@ -977,8 +978,8 @@
       "India": 77,
       "Pakistan": 76,
       "China": 72,
-      "Iran": 60,
-      "United States": 37,
+      "Iran": 61,
+      "United States": 38,
       "Iraq": 34,
       "Egypt": 34,
       "Taiwan": 28,
@@ -1059,8 +1060,8 @@
       "India": 77,
       "Pakistan": 76,
       "China": 72,
-      "Iran": 60,
-      "United States": 37,
+      "Iran": 61,
+      "United States": 38,
       "Iraq": 34,
       "Egypt": 34,
       "Taiwan": 28,
