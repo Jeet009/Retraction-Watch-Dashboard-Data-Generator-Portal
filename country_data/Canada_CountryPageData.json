@@ -64,7 +64,7 @@
     },
     "average_rate": 0.3379,
     "yearly_retractions": {
-      "2026": 6,
+      "2026": 8,
       "2021": 47,
       "2023": 50,
       "2025": 5,
@@ -107,7 +107,7 @@
       "1994": 1
     },
     "notice_yearly_retractions": {
-      "2026": 30,
+      "2026": 32,
       "2024": 62,
       "2025": 60,
       "2012": 32,
@@ -147,19 +147,20 @@
   },
   "domainwise_data": {
     "country": "Canada",
-    "total_retractions": 849,
+    "total_retractions": 851,
     "years": {
       "2026": {
-        "total": 6,
+        "total": 8,
         "marks": {
           "system": 5,
-          "research": 1
+          "research": 2,
+          "researcher_integrity": 1
         },
         "domain": {
           "HSC": 11,
-          "B/T": 2,
+          "B/T": 4,
           "BLS": 1,
-          "PHY": 1,
+          "PHY": 3,
           "SOC": 1
         }
       },
@@ -773,19 +774,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 30,
+        "total": 32,
         "marks": {
           "system": 5,
+          "research": 9,
+          "researcher_integrity": 8,
           "alterations": 8,
-          "research": 8,
-          "researcher_integrity": 7,
           "supplemental": 2
         },
         "domain": {
           "HSC": 27,
-          "B/T": 16,
+          "B/T": 18,
           "BLS": 20,
-          "PHY": 12,
+          "PHY": 14,
           "SOC": 5,
           "ENV": 5
         }
@@ -1296,7 +1297,7 @@
     },
     "collaborations": {
       "United States": 189,
-      "China": 124,
+      "China": 126,
       "United Kingdom": 86,
       "Iran": 45,
       "India": 35,
@@ -1398,7 +1399,7 @@
     },
     "notice_collaborations": {
       "United States": 189,
-      "China": 124,
+      "China": 126,
       "United Kingdom": 86,
       "Iran": 45,
       "India": 35,

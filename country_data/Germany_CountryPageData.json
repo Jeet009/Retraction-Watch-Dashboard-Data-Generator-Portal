@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Germany",
     "yearly_rates": {
+      "2020": 0.2636,
       "2023": 0.2868,
       "2018": 0.2974,
       "2021": 0.3741,
@@ -18,7 +19,6 @@
       "2007": 0.2703,
       "2001": 0.256,
       "2004": 0.352,
-      "2020": 0.258,
       "2002": 0.3338,
       "2009": 0.4803,
       "2010": 0.4341,
@@ -34,7 +34,7 @@
       "2003": 0.3232
     },
     "notice_yearly_rates": {
-      "2025": 0.4013,
+      "2025": 0.4061,
       "2014": 0.667,
       "2023": 0.568,
       "2017": 0.2485,
@@ -64,9 +64,10 @@
       "1997": 0.0953,
       "2001": 0.0223
     },
-    "average_rate": 0.3045,
+    "average_rate": 0.3048,
     "yearly_retractions": {
-      "2026": 11,
+      "2020": 47,
+      "2026": 12,
       "2023": 52,
       "2018": 51,
       "2021": 72,
@@ -83,7 +84,6 @@
       "2007": 33,
       "2001": 23,
       "2004": 37,
-      "2020": 46,
       "2002": 31,
       "1988": 7,
       "1985": 1,
@@ -115,8 +115,8 @@
       "1984": 1
     },
     "notice_yearly_retractions": {
-      "2026": 75,
-      "2025": 84,
+      "2025": 85,
+      "2026": 76,
       "2014": 105,
       "2023": 103,
       "2017": 42,
@@ -156,20 +156,20 @@
   },
   "domainwise_data": {
     "country": "Germany",
-    "total_retractions": 1386,
+    "total_retractions": 1388,
     "years": {
       "2026": {
-        "total": 11,
+        "total": 12,
         "marks": {
           "system": 6,
           "researcher_integrity": 2,
-          "alterations": 1,
-          "research": 2
+          "research": 3,
+          "alterations": 1
         },
         "domain": {
           "BLS": 7,
           "ENV": 2,
-          "HSC": 9,
+          "HSC": 13,
           "B/T": 7,
           "PHY": 4,
           "SOC": 5
@@ -266,17 +266,17 @@
         }
       },
       "2020": {
-        "total": 46,
+        "total": 47,
         "marks": {
+          "alterations": 11,
           "system": 7,
-          "alterations": 10,
           "research": 11,
           "researcher_integrity": 15,
           "supplemental": 3
         },
         "domain": {
+          "PHY": 14,
           "B/T": 8,
-          "PHY": 12,
           "BLS": 43,
           "HSC": 39,
           "ENV": 9,
@@ -874,10 +874,10 @@
     },
     "notice_years": {
       "2026": {
-        "total": 75,
+        "total": 76,
         "marks": {
           "system": 10,
-          "research": 27,
+          "research": 28,
           "researcher_integrity": 19,
           "alterations": 18,
           "supplemental": 1
@@ -885,25 +885,25 @@
         "domain": {
           "BLS": 64,
           "ENV": 25,
-          "HSC": 70,
+          "HSC": 74,
           "B/T": 18,
           "PHY": 26,
           "SOC": 9
         }
       },
       "2025": {
-        "total": 84,
+        "total": 85,
         "marks": {
+          "alterations": 34,
           "research": 27,
-          "alterations": 33,
           "researcher_integrity": 15,
           "system": 8,
           "supplemental": 1
         },
         "domain": {
+          "PHY": 50,
           "B/T": 17,
           "ENV": 15,
-          "PHY": 48,
           "BLS": 85,
           "HSC": 77,
           "SOC": 3,
@@ -1426,16 +1426,16 @@
       }
     },
     "collaborations": {
-      "United States": 203,
+      "United States": 204,
       "China": 127,
-      "United Kingdom": 92,
+      "United Kingdom": 93,
       "India": 66,
       "Italy": 54,
       "Iran": 54,
-      "Switzerland": 52,
-      "France": 51,
-      "Saudi Arabia": 50,
-      "Egypt": 48,
+      "Switzerland": 53,
+      "France": 52,
+      "Saudi Arabia": 51,
+      "Egypt": 49,
       "Netherlands": 42,
       "Canada": 33,
       "Russia": 28,
@@ -1544,16 +1544,16 @@
       "Moldova": 1
     },
     "notice_collaborations": {
-      "United States": 203,
+      "United States": 204,
       "China": 127,
-      "United Kingdom": 92,
+      "United Kingdom": 93,
       "India": 66,
       "Italy": 54,
       "Iran": 54,
-      "Switzerland": 52,
-      "France": 51,
-      "Saudi Arabia": 50,
-      "Egypt": 48,
+      "Switzerland": 53,
+      "France": 52,
+      "Saudi Arabia": 51,
+      "Egypt": 49,
       "Netherlands": 42,
       "Canada": 33,
       "Russia": 28,

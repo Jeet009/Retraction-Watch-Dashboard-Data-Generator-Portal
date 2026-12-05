@@ -60,7 +60,7 @@
     },
     "average_rate": 0.4142,
     "yearly_retractions": {
-      "2026": 2,
+      "2026": 4,
       "2023": 63,
       "2021": 68,
       "2019": 43,
@@ -98,7 +98,7 @@
       "1990": 1
     },
     "notice_yearly_retractions": {
-      "2026": 50,
+      "2026": 52,
       "2025": 83,
       "2024": 78,
       "2023": 102,
@@ -130,16 +130,18 @@
   },
   "domainwise_data": {
     "country": "Australia",
-    "total_retractions": 840,
+    "total_retractions": 842,
     "years": {
       "2026": {
-        "total": 2,
+        "total": 4,
         "marks": {
-          "system": 1,
+          "system": 2,
+          "alterations": 1,
           "supplemental": 1
         },
         "domain": {
-          "HSC": 1,
+          "HSC": 3,
+          "BLS": 5,
           "PHY": 1
         }
       },
@@ -676,18 +678,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 50,
+        "total": 52,
         "marks": {
-          "system": 3,
+          "system": 4,
           "researcher_integrity": 16,
-          "alterations": 16,
+          "alterations": 17,
           "supplemental": 2,
           "research": 13
         },
         "domain": {
-          "HSC": 39,
+          "HSC": 41,
           "B/T": 20,
-          "BLS": 37,
+          "BLS": 42,
           "ENV": 20,
           "PHY": 20,
           "SOC": 2
@@ -1119,7 +1121,7 @@
       }
     },
     "collaborations": {
-      "China": 190,
+      "China": 191,
       "United States": 120,
       "India": 75,
       "United Kingdom": 74,
@@ -1204,7 +1206,7 @@
       "Lebanon": 1
     },
     "notice_collaborations": {
-      "China": 190,
+      "China": 191,
       "United States": 120,
       "India": 75,
       "United Kingdom": 74,

@@ -34,6 +34,7 @@
     },
     "average_rate": 6.2018,
     "yearly_retractions": {
+      "2026": 1,
       "2022": 317,
       "2025": 14,
       "2023": 52,
@@ -50,7 +51,7 @@
       "2003": 1
     },
     "notice_yearly_retractions": {
-      "2026": 32,
+      "2026": 33,
       "2025": 45,
       "2024": 88,
       "2023": 342,
@@ -68,8 +69,18 @@
   },
   "domainwise_data": {
     "country": "Ethiopia",
-    "total_retractions": 555,
+    "total_retractions": 556,
     "years": {
+      "2026": {
+        "total": 1,
+        "marks": {
+          "research": 1
+        },
+        "domain": {
+          "B/T": 2,
+          "SOC": 1
+        }
+      },
       "2025": {
         "total": 14,
         "marks": {
@@ -280,17 +291,17 @@
     },
     "notice_years": {
       "2026": {
-        "total": 32,
+        "total": 33,
         "marks": {
+          "research": 12,
           "alterations": 15,
-          "research": 11,
           "researcher_integrity": 5,
           "system": 1
         },
         "domain": {
+          "B/T": 13,
+          "SOC": 11,
           "PHY": 23,
-          "SOC": 10,
-          "B/T": 11,
           "ENV": 10,
           "BLS": 7,
           "HSC": 31

@@ -2,8 +2,8 @@
   "retraction_rate_data": {
     "country": "Iran",
     "yearly_rates": {
-      "2022": 2.6482,
-      "2025": 0.4404,
+      "2025": 0.4534,
+      "2022": 2.6616,
       "2021": 2.4343,
       "2017": 1.963,
       "2023": 1.9638,
@@ -52,11 +52,11 @@
       "2017": 1.2359,
       "2005": 0.2413
     },
-    "average_rate": 2.031,
+    "average_rate": 2.033,
     "yearly_retractions": {
-      "2022": 199,
+      "2025": 35,
+      "2022": 200,
       "2026": 4,
-      "2025": 34,
       "2021": 182,
       "2017": 108,
       "2023": 139,
@@ -82,7 +82,7 @@
       "2005": 4
     },
     "notice_yearly_retractions": {
-      "2026": 120,
+      "2026": 122,
       "2023": 205,
       "2024": 265,
       "2021": 107,
@@ -109,7 +109,7 @@
   },
   "domainwise_data": {
     "country": "Iran",
-    "total_retractions": 2056,
+    "total_retractions": 2058,
     "years": {
       "2026": {
         "total": 4,
@@ -124,16 +124,16 @@
         }
       },
       "2025": {
-        "total": 34,
+        "total": 35,
         "marks": {
+          "research": 12,
           "alterations": 10,
-          "research": 11,
           "system": 6,
           "supplemental": 3,
           "researcher_integrity": 4
         },
         "domain": {
-          "HSC": 29,
+          "HSC": 33,
           "SOC": 18,
           "BLS": 19,
           "B/T": 10,
@@ -180,10 +180,10 @@
         }
       },
       "2022": {
-        "total": 199,
+        "total": 200,
         "marks": {
           "system": 6,
-          "research": 54,
+          "research": 55,
           "alterations": 59,
           "researcher_integrity": 73,
           "supplemental": 7
@@ -194,7 +194,7 @@
           "HSC": 137,
           "SOC": 18,
           "PHY": 178,
-          "BLS": 146
+          "BLS": 150
         }
       },
       "2021": {
@@ -543,21 +543,21 @@
     },
     "notice_years": {
       "2026": {
-        "total": 120,
+        "total": 122,
         "marks": {
+          "research": 51,
           "system": 12,
           "alterations": 40,
-          "research": 49,
           "researcher_integrity": 16,
           "supplemental": 3
         },
         "domain": {
+          "HSC": 81,
           "B/T": 43,
           "ENV": 17,
-          "HSC": 77,
           "SOC": 26,
           "PHY": 100,
-          "BLS": 66,
+          "BLS": 70,
           "HUM": 1
         }
       },

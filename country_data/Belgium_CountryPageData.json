@@ -53,7 +53,7 @@
     "average_rate": 0.2288,
     "yearly_retractions": {
       "2023": 13,
-      "2026": 1,
+      "2026": 2,
       "2025": 1,
       "2021": 14,
       "2024": 5,
@@ -83,7 +83,7 @@
       "2001": 1
     },
     "notice_yearly_retractions": {
-      "2026": 8,
+      "2026": 9,
       "2025": 12,
       "2024": 12,
       "2023": 17,
@@ -109,14 +109,16 @@
   },
   "domainwise_data": {
     "country": "Belgium",
-    "total_retractions": 175,
+    "total_retractions": 176,
     "years": {
       "2026": {
-        "total": 1,
+        "total": 2,
         "marks": {
+          "researcher_integrity": 1,
           "system": 1
         },
         "domain": {
+          "PHY": 2,
           "HSC": 4,
           "SOC": 1
         }
@@ -502,21 +504,21 @@
     },
     "notice_years": {
       "2026": {
-        "total": 8,
+        "total": 9,
         "marks": {
           "alterations": 2,
+          "researcher_integrity": 3,
           "system": 1,
           "research": 1,
-          "researcher_integrity": 2,
           "supplemental": 2
         },
         "domain": {
           "BLS": 8,
+          "PHY": 3,
           "HSC": 4,
           "SOC": 4,
           "ENV": 4,
-          "B/T": 4,
-          "PHY": 1
+          "B/T": 4
         }
       },
       "2025": {
@@ -837,13 +839,13 @@
       "Denmark": 5,
       "Vietnam": 5,
       "Sweden": 5,
+      "South Africa": 4,
       "South Korea": 4,
       "Serbia": 4,
       "Malaysia": 4,
       "Ghana": 4,
       "Qatar": 3,
       "Czech Republic": 3,
-      "South Africa": 3,
       "Hungary": 3,
       "New Zealand": 3,
       "Turkey": 2,
@@ -899,13 +901,13 @@
       "Denmark": 5,
       "Vietnam": 5,
       "Sweden": 5,
+      "South Africa": 4,
       "South Korea": 4,
       "Serbia": 4,
       "Malaysia": 4,
       "Ghana": 4,
       "Qatar": 3,
       "Czech Republic": 3,
-      "South Africa": 3,
       "Hungary": 3,
       "New Zealand": 3,
       "Turkey": 2,
