@@ -51,9 +51,9 @@
     },
     "average_rate": 0.6194,
     "yearly_retractions": {
+      "2026": 4,
       "2025": 9,
       "2021": 35,
-      "2026": 3,
       "2024": 44,
       "2023": 41,
       "2022": 31,
@@ -80,7 +80,7 @@
       "2006": 1
     },
     "notice_yearly_retractions": {
-      "2026": 48,
+      "2026": 49,
       "2023": 19,
       "2025": 83,
       "2024": 25,
@@ -105,19 +105,19 @@
   },
   "domainwise_data": {
     "country": "South Africa",
-    "total_retractions": 298,
+    "total_retractions": 299,
     "years": {
       "2026": {
-        "total": 3,
+        "total": 4,
         "marks": {
-          "system": 1,
+          "system": 2,
           "researcher_integrity": 1,
           "research": 1
         },
         "domain": {
+          "SOC": 5,
           "HSC": 1,
-          "PHY": 2,
-          "SOC": 3
+          "PHY": 2
         }
       },
       "2025": {
@@ -498,21 +498,21 @@
     },
     "notice_years": {
       "2026": {
-        "total": 48,
+        "total": 49,
         "marks": {
+          "system": 6,
           "supplemental": 10,
-          "system": 5,
           "researcher_integrity": 7,
           "alterations": 20,
           "research": 6
         },
         "domain": {
+          "SOC": 18,
           "PHY": 51,
           "HSC": 12,
           "B/T": 20,
           "BLS": 18,
           "HUM": 3,
-          "SOC": 16,
           "ENV": 5
         }
       },
@@ -826,7 +826,7 @@
       "Pakistan": 23,
       "United Kingdom": 20,
       "Canada": 16,
-      "Turkey": 13,
+      "Turkey": 14,
       "Iran": 13,
       "Netherlands": 12,
       "Tunisia": 10,
@@ -919,7 +919,7 @@
       "Pakistan": 23,
       "United Kingdom": 20,
       "Canada": 16,
-      "Turkey": 13,
+      "Turkey": 14,
       "Iran": 13,
       "Netherlands": 12,
       "Tunisia": 10,

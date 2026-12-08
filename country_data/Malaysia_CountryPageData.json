@@ -49,12 +49,12 @@
     "yearly_retractions": {
       "2022": 184,
       "2023": 79,
+      "2026": 4,
       "2018": 191,
       "2025": 27,
       "2020": 39,
       "2019": 35,
       "2021": 107,
-      "2026": 3,
       "2024": 66,
       "2016": 41,
       "2014": 48,
@@ -71,7 +71,7 @@
       "2005": 1
     },
     "notice_yearly_retractions": {
-      "2026": 78,
+      "2026": 79,
       "2025": 146,
       "2024": 114,
       "2023": 160,
@@ -95,17 +95,18 @@
   },
   "domainwise_data": {
     "country": "Malaysia",
-    "total_retractions": 1022,
+    "total_retractions": 1023,
     "years": {
       "2026": {
-        "total": 3,
+        "total": 4,
         "marks": {
-          "system": 2,
+          "system": 3,
           "researcher_integrity": 1
         },
         "domain": {
+          "ENV": 1,
+          "PHY": 2,
           "HSC": 3,
-          "PHY": 1,
           "B/T": 1,
           "SOC": 1
         }
@@ -454,17 +455,17 @@
     },
     "notice_years": {
       "2026": {
-        "total": 78,
+        "total": 79,
         "marks": {
           "research": 17,
-          "system": 4,
+          "system": 5,
           "alterations": 32,
           "researcher_integrity": 15,
           "supplemental": 10
         },
         "domain": {
-          "ENV": 24,
-          "PHY": 49,
+          "ENV": 25,
+          "PHY": 50,
           "B/T": 50,
           "SOC": 24,
           "HSC": 43,
@@ -783,9 +784,9 @@
       }
     },
     "collaborations": {
-      "China": 224,
+      "China": 225,
       "Saudi Arabia": 165,
-      "India": 146,
+      "India": 147,
       "Pakistan": 119,
       "Iraq": 75,
       "Iran": 73,
@@ -798,17 +799,17 @@
       "United Arab Emirates": 28,
       "Bangladesh": 26,
       "Japan": 25,
+      "South Korea": 24,
       "Vietnam": 24,
-      "South Korea": 23,
       "Serbia": 23,
       "Turkey": 19,
       "Thailand": 16,
       "Spain": 16,
       "Russia": 15,
       "Nigeria": 15,
+      "Poland": 11,
       "Romania": 11,
       "Oman": 11,
-      "Poland": 10,
       "Italy": 9,
       "Yemen": 8,
       "Jordan": 8,
@@ -873,9 +874,9 @@
       "Hungary": 1
     },
     "notice_collaborations": {
-      "China": 224,
+      "China": 225,
       "Saudi Arabia": 165,
-      "India": 146,
+      "India": 147,
       "Pakistan": 119,
       "Iraq": 75,
       "Iran": 73,
@@ -888,17 +889,17 @@
       "United Arab Emirates": 28,
       "Bangladesh": 26,
       "Japan": 25,
+      "South Korea": 24,
       "Vietnam": 24,
-      "South Korea": 23,
       "Serbia": 23,
       "Turkey": 19,
       "Thailand": 16,
       "Spain": 16,
       "Russia": 15,
       "Nigeria": 15,
+      "Poland": 11,
       "Romania": 11,
       "Oman": 11,
-      "Poland": 10,
       "Italy": 9,
       "Yemen": 8,
       "Jordan": 8,
