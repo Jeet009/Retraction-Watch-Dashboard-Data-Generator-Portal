@@ -5,6 +5,7 @@
     "notice_yearly_rates": {},
     "average_rate": 0.0,
     "yearly_retractions": {
+      "2026": 1,
       "2023": 42,
       "2020": 59,
       "2021": 50,
@@ -23,7 +24,7 @@
       "2015": 2
     },
     "notice_yearly_retractions": {
-      "2026": 49,
+      "2026": 50,
       "2021": 12,
       "2025": 75,
       "2024": 57,
@@ -44,8 +45,18 @@
   },
   "domainwise_data": {
     "country": "Vietnam",
-    "total_retractions": 295,
+    "total_retractions": 296,
     "years": {
+      "2026": {
+        "total": 1,
+        "marks": {
+          "supplemental": 1
+        },
+        "domain": {
+          "B/T": 2,
+          "SOC": 1
+        }
+      },
       "2025": {
         "total": 2,
         "marks": {
@@ -267,20 +278,20 @@
     },
     "notice_years": {
       "2026": {
-        "total": 49,
+        "total": 50,
         "marks": {
+          "supplemental": 2,
           "research": 14,
           "researcher_integrity": 23,
           "alterations": 8,
-          "system": 3,
-          "supplemental": 1
+          "system": 3
         },
         "domain": {
+          "B/T": 34,
+          "SOC": 6,
           "PHY": 38,
-          "B/T": 32,
           "BLS": 28,
           "ENV": 18,
-          "SOC": 5,
           "HSC": 19
         }
       },

@@ -60,6 +60,7 @@
     "yearly_retractions": {
       "2025": 11,
       "2018": 14,
+      "2026": 1,
       "2024": 33,
       "2021": 76,
       "2011": 69,
@@ -89,7 +90,7 @@
       "1995": 1
     },
     "notice_yearly_retractions": {
-      "2026": 47,
+      "2026": 48,
       "2025": 76,
       "2024": 73,
       "2022": 31,
@@ -119,8 +120,17 @@
   },
   "domainwise_data": {
     "country": "Taiwan",
-    "total_retractions": 727,
+    "total_retractions": 728,
     "years": {
+      "2026": {
+        "total": 1,
+        "marks": {
+          "system": 1
+        },
+        "domain": {
+          "HSC": 1
+        }
+      },
       "2025": {
         "total": 11,
         "marks": {
@@ -568,9 +578,9 @@
     },
     "notice_years": {
       "2026": {
-        "total": 47,
+        "total": 48,
         "marks": {
-          "system": 2,
+          "system": 3,
           "alterations": 18,
           "research": 12,
           "researcher_integrity": 13,
@@ -579,8 +589,8 @@
         "domain": {
           "B/T": 24,
           "PHY": 23,
+          "HSC": 18,
           "BLS": 52,
-          "HSC": 17,
           "ENV": 17,
           "SOC": 2
         }

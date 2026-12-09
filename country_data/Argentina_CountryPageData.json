@@ -47,6 +47,7 @@
     },
     "average_rate": 0.2417,
     "yearly_retractions": {
+      "2026": 1,
       "2016": 5,
       "2012": 4,
       "2018": 5,
@@ -72,9 +73,9 @@
       "1987": 1
     },
     "notice_yearly_retractions": {
+      "2026": 3,
       "2021": 9,
       "2025": 7,
-      "2026": 2,
       "2024": 8,
       "2023": 9,
       "2020": 7,
@@ -97,8 +98,17 @@
   },
   "domainwise_data": {
     "country": "Argentina",
-    "total_retractions": 77,
+    "total_retractions": 78,
     "years": {
+      "2026": {
+        "total": 1,
+        "marks": {
+          "supplemental": 1
+        },
+        "domain": {
+          "HSC": 3
+        }
+      },
       "2025": {
         "total": 1,
         "marks": {
@@ -380,14 +390,15 @@
     },
     "notice_years": {
       "2026": {
-        "total": 2,
+        "total": 3,
         "marks": {
+          "supplemental": 1,
           "system": 1,
           "alterations": 1
         },
         "domain": {
-          "BLS": 4,
-          "HSC": 2
+          "HSC": 5,
+          "BLS": 4
         }
       },
       "2025": {
@@ -623,76 +634,78 @@
       }
     },
     "collaborations": {
-      "United States": 10,
+      "United States": 11,
+      "United Kingdom": 7,
       "Brazil": 6,
-      "United Kingdom": 6,
       "Saudi Arabia": 5,
       "Spain": 5,
       "Chile": 5,
       "China": 5,
+      "Germany": 4,
       "Colombia": 4,
       "Ecuador": 4,
       "India": 4,
+      "France": 3,
       "Iraq": 3,
       "Italy": 3,
       "Indonesia": 3,
       "Canada": 3,
-      "Germany": 3,
+      "Australia": 2,
+      "Switzerland": 2,
       "Pakistan": 2,
       "Peru": 2,
-      "France": 2,
       "Bangladesh": 2,
       "Brunei (Brunei Darussalam)": 2,
       "Egypt": 2,
       "Thailand": 2,
       "New Zealand": 2,
+      "Hong Kong": 1,
       "Sweden": 1,
       "Qatar": 1,
       "South Korea": 1,
       "Taiwan": 1,
       "Iran": 1,
       "Dominican Republic": 1,
-      "Australia": 1,
       "Austria": 1,
       "Mexico": 1,
-      "Netherlands": 1,
-      "Switzerland": 1
+      "Netherlands": 1
     },
     "notice_collaborations": {
-      "United States": 10,
+      "United States": 11,
+      "United Kingdom": 7,
       "Brazil": 6,
-      "United Kingdom": 6,
       "Saudi Arabia": 5,
       "Spain": 5,
       "Chile": 5,
       "China": 5,
+      "Germany": 4,
       "Colombia": 4,
       "Ecuador": 4,
       "India": 4,
+      "France": 3,
       "Iraq": 3,
       "Italy": 3,
       "Indonesia": 3,
       "Canada": 3,
-      "Germany": 3,
+      "Australia": 2,
+      "Switzerland": 2,
       "Pakistan": 2,
       "Peru": 2,
-      "France": 2,
       "Bangladesh": 2,
       "Brunei (Brunei Darussalam)": 2,
       "Egypt": 2,
       "Thailand": 2,
       "New Zealand": 2,
+      "Hong Kong": 1,
       "Sweden": 1,
       "Qatar": 1,
       "South Korea": 1,
       "Taiwan": 1,
       "Iran": 1,
       "Dominican Republic": 1,
-      "Australia": 1,
       "Austria": 1,
       "Mexico": 1,
-      "Netherlands": 1,
-      "Switzerland": 1
+      "Netherlands": 1
     }
   },
   "country_flag": "/country_flags/Argentina.svg"

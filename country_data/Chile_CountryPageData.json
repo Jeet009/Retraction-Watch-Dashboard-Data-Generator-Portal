@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Chile",
     "yearly_rates": {
+      "2025": 0.0433,
       "2017": 0.4621,
       "2015": 0.359,
       "2024": 0.1999,
@@ -37,8 +38,9 @@
       "2004": 0.2848,
       "2009": 0.1566
     },
-    "average_rate": 0.2482,
+    "average_rate": 0.2519,
     "yearly_retractions": {
+      "2025": 1,
       "2026": 1,
       "2017": 6,
       "2015": 4,
@@ -60,7 +62,7 @@
       "2003": 1
     },
     "notice_yearly_retractions": {
-      "2026": 9,
+      "2026": 10,
       "2025": 13,
       "2024": 12,
       "2023": 6,
@@ -80,7 +82,7 @@
   },
   "domainwise_data": {
     "country": "Chile",
-    "total_retractions": 70,
+    "total_retractions": 71,
     "years": {
       "2026": {
         "total": 1,
@@ -91,6 +93,15 @@
           "BLS": 2,
           "ENV": 1,
           "PHY": 1
+        }
+      },
+      "2025": {
+        "total": 1,
+        "marks": {
+          "alterations": 1
+        },
+        "domain": {
+          "PHY": 2
         }
       },
       "2024": {
@@ -309,15 +320,15 @@
     },
     "notice_years": {
       "2026": {
-        "total": 9,
+        "total": 10,
         "marks": {
-          "alterations": 5,
+          "alterations": 6,
           "researcher_integrity": 4
         },
         "domain": {
+          "PHY": 11,
           "BLS": 6,
           "ENV": 4,
-          "PHY": 9,
           "HSC": 10
         }
       },
@@ -505,7 +516,7 @@
     },
     "collaborations": {
       "Spain": 18,
-      "India": 16,
+      "India": 17,
       "Pakistan": 14,
       "China": 10,
       "United States": 10,
@@ -553,7 +564,7 @@
     },
     "notice_collaborations": {
       "Spain": 18,
-      "India": 16,
+      "India": 17,
       "Pakistan": 14,
       "China": 10,
       "United States": 10,

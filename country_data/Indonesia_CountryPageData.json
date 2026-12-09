@@ -2,9 +2,9 @@
   "retraction_rate_data": {
     "country": "Indonesia",
     "yearly_rates": {
+      "2025": 0.149,
       "2024": 0.3689,
       "2023": 0.4374,
-      "2025": 0.1192,
       "2022": 0.7921,
       "2021": 0.7493,
       "2019": 0.3289,
@@ -41,12 +41,12 @@
       "2009": 0.4897,
       "2004": 3.0675
     },
-    "average_rate": 0.5261,
+    "average_rate": 0.5301,
     "yearly_retractions": {
+      "2025": 10,
       "2026": 3,
       "2024": 23,
       "2023": 26,
-      "2025": 8,
       "2022": 36,
       "2021": 40,
       "2019": 16,
@@ -65,7 +65,7 @@
       "1998": 1
     },
     "notice_yearly_retractions": {
-      "2026": 20,
+      "2026": 22,
       "2025": 48,
       "2024": 30,
       "2023": 32,
@@ -87,7 +87,7 @@
   },
   "domainwise_data": {
     "country": "Indonesia",
-    "total_retractions": 267,
+    "total_retractions": 269,
     "years": {
       "2026": {
         "total": 3,
@@ -103,20 +103,20 @@
         }
       },
       "2025": {
-        "total": 8,
+        "total": 10,
         "marks": {
-          "research": 3,
+          "research": 4,
+          "system": 2,
           "alterations": 3,
-          "researcher_integrity": 1,
-          "system": 1
+          "researcher_integrity": 1
         },
         "domain": {
+          "SOC": 5,
+          "HSC": 6,
           "HUM": 2,
-          "SOC": 4,
           "ENV": 3,
           "PHY": 5,
           "B/T": 4,
-          "HSC": 3,
           "BLS": 1
         }
       },
@@ -369,22 +369,22 @@
     },
     "notice_years": {
       "2026": {
-        "total": 20,
+        "total": 22,
         "marks": {
-          "research": 8,
+          "research": 9,
+          "system": 2,
           "alterations": 8,
-          "system": 1,
           "researcher_integrity": 2,
           "supplemental": 1
         },
         "domain": {
+          "SOC": 4,
+          "HSC": 10,
           "B/T": 16,
           "PHY": 12,
           "BLS": 6,
           "ENV": 6,
-          "HUM": 4,
-          "SOC": 3,
-          "HSC": 7
+          "HUM": 4
         }
       },
       "2025": {
@@ -635,7 +635,7 @@
       "Saudi Arabia": 36,
       "Malaysia": 29,
       "Iraq": 23,
-      "Pakistan": 20,
+      "Pakistan": 21,
       "Iran": 19,
       "Taiwan": 19,
       "Thailand": 17,
@@ -701,7 +701,7 @@
       "Saudi Arabia": 36,
       "Malaysia": 29,
       "Iraq": 23,
-      "Pakistan": 20,
+      "Pakistan": 21,
       "Iran": 19,
       "Taiwan": 19,
       "Thailand": 17,

@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Hong Kong",
     "yearly_rates": {
+      "2025": 0.1137,
       "2023": 0.1228,
       "2018": 0.3682,
       "2022": 0.3939,
@@ -9,7 +10,6 @@
       "2020": 0.6284,
       "2015": 0.0566,
       "2019": 0.2609,
-      "2025": 0.091,
       "2024": 0.2671,
       "2021": 0.3317,
       "2009": 0.1427,
@@ -53,8 +53,10 @@
       "2015": 0.1697,
       "2009": 0.0713
     },
-    "average_rate": 0.246,
+    "average_rate": 0.2479,
     "yearly_retractions": {
+      "2026": 2,
+      "2025": 5,
       "2023": 4,
       "2018": 8,
       "2022": 12,
@@ -62,9 +64,7 @@
       "2020": 15,
       "2015": 1,
       "2019": 6,
-      "2025": 4,
       "2024": 10,
-      "2026": 1,
       "2021": 9,
       "2009": 2,
       "2011": 6,
@@ -85,7 +85,7 @@
       "2005": 1
     },
     "notice_yearly_retractions": {
-      "2026": 13,
+      "2026": 15,
       "2025": 16,
       "2024": 15,
       "2023": 7,
@@ -111,25 +111,27 @@
   },
   "domainwise_data": {
     "country": "Hong Kong",
-    "total_retractions": 126,
+    "total_retractions": 128,
     "years": {
       "2026": {
-        "total": 1,
+        "total": 2,
         "marks": {
+          "supplemental": 1,
           "research": 1
         },
         "domain": {
-          "HSC": 3
+          "HSC": 6
         }
       },
       "2025": {
-        "total": 4,
+        "total": 5,
         "marks": {
+          "research": 2,
           "alterations": 2,
-          "research": 1,
           "supplemental": 1
         },
         "domain": {
+          "BLS": 4,
           "ENV": 2,
           "PHY": 1,
           "B/T": 3,
@@ -462,17 +464,17 @@
     },
     "notice_years": {
       "2026": {
-        "total": 13,
+        "total": 15,
         "marks": {
+          "supplemental": 2,
+          "research": 5,
           "alterations": 5,
-          "researcher_integrity": 3,
-          "research": 4,
-          "supplemental": 1
+          "researcher_integrity": 3
         },
         "domain": {
+          "HSC": 12,
+          "BLS": 13,
           "B/T": 6,
-          "BLS": 9,
-          "HSC": 9,
           "ENV": 5,
           "PHY": 2,
           "SOC": 5
@@ -742,31 +744,33 @@
       }
     },
     "collaborations": {
-      "China": 67,
-      "United States": 19,
-      "Australia": 11,
-      "United Kingdom": 11,
+      "China": 68,
+      "United States": 20,
+      "Australia": 12,
+      "United Kingdom": 12,
       "Pakistan": 9,
       "Macau": 8,
       "South Korea": 8,
       "India": 8,
       "Italy": 7,
       "Singapore": 7,
+      "Germany": 6,
       "Saudi Arabia": 6,
-      "Germany": 5,
       "Spain": 5,
       "Ecuador": 5,
+      "France": 4,
       "Iran": 4,
       "Canada": 4,
       "Taiwan": 4,
       "Japan": 4,
       "Chile": 4,
       "Egypt": 3,
-      "France": 3,
       "Turkey": 3,
+      "Switzerland": 2,
       "Indonesia": 2,
       "Thailand": 2,
       "Portugal": 2,
+      "Argentina": 1,
       "Greece": 1,
       "Qatar": 1,
       "United Arab Emirates": 1,
@@ -774,7 +778,6 @@
       "Denmark": 1,
       "Azerbaijan": 1,
       "Sweden": 1,
-      "Switzerland": 1,
       "Jordan": 1,
       "Belarus": 1,
       "Czech Republic": 1,
@@ -788,31 +791,33 @@
       "Grenada": 1
     },
     "notice_collaborations": {
-      "China": 67,
-      "United States": 19,
-      "Australia": 11,
-      "United Kingdom": 11,
+      "China": 68,
+      "United States": 20,
+      "Australia": 12,
+      "United Kingdom": 12,
       "Pakistan": 9,
       "Macau": 8,
       "South Korea": 8,
       "India": 8,
       "Italy": 7,
       "Singapore": 7,
+      "Germany": 6,
       "Saudi Arabia": 6,
-      "Germany": 5,
       "Spain": 5,
       "Ecuador": 5,
+      "France": 4,
       "Iran": 4,
       "Canada": 4,
       "Taiwan": 4,
       "Japan": 4,
       "Chile": 4,
       "Egypt": 3,
-      "France": 3,
       "Turkey": 3,
+      "Switzerland": 2,
       "Indonesia": 2,
       "Thailand": 2,
       "Portugal": 2,
+      "Argentina": 1,
       "Greece": 1,
       "Qatar": 1,
       "United Arab Emirates": 1,
@@ -820,7 +825,6 @@
       "Denmark": 1,
       "Azerbaijan": 1,
       "Sweden": 1,
-      "Switzerland": 1,
       "Jordan": 1,
       "Belarus": 1,
       "Czech Republic": 1,
