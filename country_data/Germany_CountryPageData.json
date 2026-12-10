@@ -3,10 +3,10 @@
     "country": "Germany",
     "yearly_rates": {
       "2020": 0.2636,
+      "2024": 0.2421,
       "2023": 0.2868,
       "2018": 0.2974,
       "2021": 0.3741,
-      "2024": 0.2367,
       "2014": 0.6416,
       "2005": 0.2149,
       "2017": 0.3846,
@@ -64,14 +64,14 @@
       "1997": 0.0953,
       "2001": 0.0223
     },
-    "average_rate": 0.3048,
+    "average_rate": 0.305,
     "yearly_retractions": {
       "2020": 47,
+      "2024": 45,
       "2026": 14,
       "2023": 52,
       "2018": 51,
       "2021": 72,
-      "2024": 44,
       "2014": 101,
       "2005": 25,
       "2017": 65,
@@ -116,7 +116,7 @@
     },
     "notice_yearly_retractions": {
       "2025": 85,
-      "2026": 78,
+      "2026": 79,
       "2014": 105,
       "2023": 103,
       "2017": 42,
@@ -156,7 +156,7 @@
   },
   "domainwise_data": {
     "country": "Germany",
-    "total_retractions": 1390,
+    "total_retractions": 1391,
     "years": {
       "2026": {
         "total": 14,
@@ -196,19 +196,19 @@
         }
       },
       "2024": {
-        "total": 44,
+        "total": 45,
         "marks": {
+          "alterations": 17,
           "research": 14,
           "supplemental": 2,
-          "alterations": 16,
           "system": 3,
           "researcher_integrity": 9
         },
         "domain": {
+          "BLS": 31,
+          "HSC": 36,
           "B/T": 11,
-          "HSC": 35,
           "PHY": 23,
-          "BLS": 28,
           "ENV": 13,
           "SOC": 4
         }
@@ -875,17 +875,17 @@
     },
     "notice_years": {
       "2026": {
-        "total": 78,
+        "total": 79,
         "marks": {
+          "alterations": 19,
           "supplemental": 3,
           "system": 10,
           "research": 28,
-          "researcher_integrity": 19,
-          "alterations": 18
+          "researcher_integrity": 19
         },
         "domain": {
-          "HSC": 79,
-          "BLS": 64,
+          "BLS": 67,
+          "HSC": 80,
           "ENV": 25,
           "B/T": 18,
           "PHY": 26,
@@ -1435,8 +1435,8 @@
       "Italy": 54,
       "Iran": 54,
       "France": 53,
-      "Saudi Arabia": 51,
-      "Egypt": 49,
+      "Saudi Arabia": 52,
+      "Egypt": 50,
       "Netherlands": 42,
       "Canada": 33,
       "Russia": 28,
@@ -1446,10 +1446,10 @@
       "Sweden": 26,
       "Spain": 24,
       "Austria": 24,
+      "Iraq": 21,
       "Belgium": 21,
       "Denmark": 21,
       "Poland": 21,
-      "Iraq": 20,
       "South Korea": 19,
       "Brazil": 18,
       "Turkey": 15,
@@ -1553,8 +1553,8 @@
       "Italy": 54,
       "Iran": 54,
       "France": 53,
-      "Saudi Arabia": 51,
-      "Egypt": 49,
+      "Saudi Arabia": 52,
+      "Egypt": 50,
       "Netherlands": 42,
       "Canada": 33,
       "Russia": 28,
@@ -1564,10 +1564,10 @@
       "Sweden": 26,
       "Spain": 24,
       "Austria": 24,
+      "Iraq": 21,
       "Belgium": 21,
       "Denmark": 21,
       "Poland": 21,
-      "Iraq": 20,
       "South Korea": 19,
       "Brazil": 18,
       "Turkey": 15,

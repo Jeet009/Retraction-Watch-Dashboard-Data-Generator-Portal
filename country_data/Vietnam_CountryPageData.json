@@ -5,12 +5,12 @@
     "notice_yearly_rates": {},
     "average_rate": 0.0,
     "yearly_retractions": {
-      "2026": 1,
+      "2026": 2,
       "2023": 42,
       "2020": 59,
+      "2024": 25,
       "2021": 50,
       "2022": 65,
-      "2024": 24,
       "2025": 2,
       "2019": 29,
       "2017": 4,
@@ -24,7 +24,7 @@
       "2015": 2
     },
     "notice_yearly_retractions": {
-      "2026": 50,
+      "2026": 52,
       "2021": 12,
       "2025": 75,
       "2024": 57,
@@ -45,14 +45,16 @@
   },
   "domainwise_data": {
     "country": "Vietnam",
-    "total_retractions": 296,
+    "total_retractions": 298,
     "years": {
       "2026": {
-        "total": 1,
+        "total": 2,
         "marks": {
+          "alterations": 1,
           "supplemental": 1
         },
         "domain": {
+          "PHY": 2,
           "B/T": 2,
           "SOC": 1
         }
@@ -69,20 +71,21 @@
         }
       },
       "2024": {
-        "total": 24,
+        "total": 25,
         "marks": {
+          "alterations": 9,
           "researcher_integrity": 10,
-          "alterations": 8,
           "research": 4,
           "system": 1,
           "supplemental": 1
         },
         "domain": {
+          "HUM": 1,
+          "SOC": 6,
           "BLS": 14,
           "ENV": 9,
           "PHY": 11,
           "B/T": 18,
-          "SOC": 5,
           "HSC": 9
         }
       },
@@ -278,18 +281,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 50,
+        "total": 52,
         "marks": {
+          "alterations": 10,
           "supplemental": 2,
           "research": 14,
           "researcher_integrity": 23,
-          "alterations": 8,
           "system": 3
         },
         "domain": {
+          "PHY": 40,
           "B/T": 34,
-          "SOC": 6,
-          "PHY": 38,
+          "SOC": 7,
+          "HUM": 1,
           "BLS": 28,
           "ENV": 18,
           "HSC": 19
@@ -518,7 +522,7 @@
       "Iraq": 18,
       "Pakistan": 18,
       "Thailand": 16,
-      "Australia": 13,
+      "Australia": 14,
       "Russia": 12,
       "Turkey": 12,
       "France": 12,
@@ -590,7 +594,7 @@
       "Iraq": 18,
       "Pakistan": 18,
       "Thailand": 16,
-      "Australia": 13,
+      "Australia": 14,
       "Russia": 12,
       "Turkey": 12,
       "France": 12,

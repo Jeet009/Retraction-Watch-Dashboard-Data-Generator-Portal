@@ -6,9 +6,10 @@
     "average_rate": 0.0,
     "yearly_retractions": {
       "2024": 165,
+      "2025": 13,
+      "2016": 694,
       "2023": 234,
       "2021": 109,
-      "2025": 12,
       "2022": 75,
       "2020": 216,
       "2019": 219,
@@ -17,7 +18,6 @@
       "2018": 262,
       "2017": 310,
       "2009": 8,
-      "2016": 693,
       "2013": 6,
       "2011": 12,
       "1996": 1,
@@ -33,7 +33,7 @@
       "2006": 2
     },
     "notice_yearly_retractions": {
-      "2026": 41,
+      "2026": 43,
       "2025": 400,
       "2023": 89,
       "2020": 465,
@@ -57,7 +57,7 @@
   },
   "domainwise_data": {
     "country": "Russia",
-    "total_retractions": 3156,
+    "total_retractions": 3158,
     "years": {
       "2026": {
         "total": 2,
@@ -71,18 +71,18 @@
         }
       },
       "2025": {
-        "total": 12,
+        "total": 13,
         "marks": {
-          "alterations": 6,
+          "alterations": 7,
           "researcher_integrity": 4,
           "research": 2
         },
         "domain": {
+          "BLS": 3,
           "PHY": 17,
           "B/T": 7,
           "ENV": 3,
-          "HSC": 8,
-          "BLS": 1
+          "HSC": 8
         }
       },
       "2024": {
@@ -235,17 +235,17 @@
         }
       },
       "2016": {
-        "total": 693,
+        "total": 694,
         "marks": {
+          "alterations": 610,
           "research": 60,
-          "alterations": 609,
           "researcher_integrity": 15,
           "supplemental": 4,
           "system": 5
         },
         "domain": {
-          "PHY": 86,
-          "HSC": 176,
+          "HSC": 177,
+          "PHY": 87,
           "BLS": 119,
           "B/T": 485,
           "HUM": 83,
@@ -439,19 +439,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 41,
+        "total": 43,
         "marks": {
-          "alterations": 21,
+          "alterations": 23,
           "researcher_integrity": 11,
           "research": 6,
           "system": 3
         },
         "domain": {
-          "PHY": 53,
+          "PHY": 54,
+          "BLS": 13,
+          "HSC": 10,
           "B/T": 12,
-          "HSC": 9,
           "SOC": 5,
-          "BLS": 11,
           "ENV": 10,
           "HUM": 1
         }
@@ -754,7 +754,7 @@
       "Pakistan": 34,
       "Germany": 28,
       "Turkey": 24,
-      "United Kingdom": 22,
+      "United Kingdom": 23,
       "Belarus": 19,
       "Azerbaijan": 18,
       "United Arab Emirates": 17,
@@ -839,7 +839,7 @@
       "Pakistan": 34,
       "Germany": 28,
       "Turkey": 24,
-      "United Kingdom": 22,
+      "United Kingdom": 23,
       "Belarus": 19,
       "Azerbaijan": 18,
       "United Arab Emirates": 17,

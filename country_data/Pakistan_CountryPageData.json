@@ -2,9 +2,9 @@
   "retraction_rate_data": {
     "country": "Pakistan",
     "yearly_rates": {
+      "2023": 5.2221,
       "2025": 1.119,
-      "2024": 4.9042,
-      "2023": 5.1682,
+      "2024": 4.9295,
       "2018": 2.3266,
       "2020": 3.3485,
       "2022": 13.9395,
@@ -50,15 +50,15 @@
       "2008": 0.5901,
       "2014": 0.4398
     },
-    "average_rate": 4.1931,
+    "average_rate": 4.2007,
     "yearly_retractions": {
+      "2023": 194,
       "2025": 51,
-      "2024": 194,
-      "2023": 192,
+      "2024": 195,
       "2018": 46,
       "2020": 98,
       "2022": 536,
-      "2026": 8,
+      "2026": 9,
       "2021": 305,
       "2016": 25,
       "2019": 56,
@@ -79,7 +79,7 @@
       "2004": 1
     },
     "notice_yearly_retractions": {
-      "2026": 193,
+      "2026": 197,
       "2023": 355,
       "2025": 375,
       "2006": 1,
@@ -105,19 +105,19 @@
   },
   "domainwise_data": {
     "country": "Pakistan",
-    "total_retractions": 1665,
+    "total_retractions": 1669,
     "years": {
       "2026": {
-        "total": 8,
+        "total": 9,
         "marks": {
-          "alterations": 3,
+          "alterations": 4,
           "research": 4,
           "researcher_integrity": 1
         },
         "domain": {
           "BLS": 6,
-          "ENV": 1,
-          "PHY": 8,
+          "ENV": 2,
+          "PHY": 9,
           "B/T": 5,
           "HSC": 9
         }
@@ -140,38 +140,38 @@
         }
       },
       "2024": {
-        "total": 194,
+        "total": 195,
         "marks": {
           "research": 68,
           "alterations": 46,
-          "researcher_integrity": 69,
+          "researcher_integrity": 70,
           "system": 7,
           "supplemental": 4
         },
         "domain": {
-          "PHY": 139,
+          "PHY": 140,
           "B/T": 135,
           "ENV": 54,
+          "HSC": 104,
           "BLS": 76,
-          "HSC": 101,
           "HUM": 2,
           "SOC": 22
         }
       },
       "2023": {
-        "total": 192,
+        "total": 194,
         "marks": {
+          "research": 69,
           "system": 7,
-          "research": 67,
           "alterations": 58,
           "researcher_integrity": 53,
           "supplemental": 7
         },
         "domain": {
-          "B/T": 182,
+          "PHY": 128,
+          "B/T": 184,
           "ENV": 55,
-          "HSC": 95,
-          "PHY": 127,
+          "HSC": 96,
           "BLS": 74,
           "SOC": 20
         }
@@ -497,18 +497,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 193,
+        "total": 197,
         "marks": {
+          "research": 91,
           "system": 9,
-          "research": 89,
-          "alterations": 60,
-          "researcher_integrity": 35
+          "alterations": 61,
+          "researcher_integrity": 36
         },
         "domain": {
-          "HSC": 104,
-          "PHY": 146,
-          "B/T": 116,
-          "ENV": 50,
+          "PHY": 149,
+          "HSC": 108,
+          "B/T": 118,
+          "ENV": 51,
           "BLS": 108,
           "SOC": 17,
           "HUM": 3
@@ -845,14 +845,14 @@
     },
     "collaborations": {
       "Saudi Arabia": 622,
-      "China": 600,
+      "China": 601,
       "India": 152,
       "Malaysia": 119,
       "United States": 107,
       "Egypt": 106,
       "United Kingdom": 88,
       "Turkey": 76,
-      "South Korea": 73,
+      "South Korea": 74,
       "Taiwan": 54,
       "Bangladesh": 51,
       "United Arab Emirates": 49,
@@ -901,6 +901,7 @@
       "Colombia": 9,
       "Japan": 9,
       "Brunei (Brunei Darussalam)": 8,
+      "Peru": 7,
       "Mexico": 7,
       "Kazakhstan": 7,
       "Brazil": 7,
@@ -911,7 +912,6 @@
       "Palestine": 6,
       "Philippines": 6,
       "Serbia": 6,
-      "Peru": 6,
       "Algeria": 6,
       "Morocco": 5,
       "Finland": 5,
@@ -973,14 +973,14 @@
     },
     "notice_collaborations": {
       "Saudi Arabia": 622,
-      "China": 600,
+      "China": 601,
       "India": 152,
       "Malaysia": 119,
       "United States": 107,
       "Egypt": 106,
       "United Kingdom": 88,
       "Turkey": 76,
-      "South Korea": 73,
+      "South Korea": 74,
       "Taiwan": 54,
       "Bangladesh": 51,
       "United Arab Emirates": 49,
@@ -1029,6 +1029,7 @@
       "Colombia": 9,
       "Japan": 9,
       "Brunei (Brunei Darussalam)": 8,
+      "Peru": 7,
       "Mexico": 7,
       "Kazakhstan": 7,
       "Brazil": 7,
@@ -1039,7 +1040,6 @@
       "Palestine": 6,
       "Philippines": 6,
       "Serbia": 6,
-      "Peru": 6,
       "Algeria": 6,
       "Morocco": 5,
       "Finland": 5,
