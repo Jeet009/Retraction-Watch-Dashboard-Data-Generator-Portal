@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Italy",
     "yearly_rates": {
+      "2004": 0.4127,
       "2025": 0.0535,
       "2014": 0.6716,
       "2022": 0.3886,
@@ -22,7 +23,6 @@
       "2017": 0.7594,
       "2010": 0.6778,
       "1999": 0.0976,
-      "2004": 0.3948,
       "2018": 0.5349,
       "2008": 0.403,
       "2005": 0.1978,
@@ -60,8 +60,9 @@
       "2003": 0.0952,
       "1998": 0.0742
     },
-    "average_rate": 0.396,
+    "average_rate": 0.3964,
     "yearly_retractions": {
+      "2004": 23,
       "2025": 9,
       "2026": 8,
       "2014": 65,
@@ -83,7 +84,6 @@
       "2017": 81,
       "2010": 53,
       "1999": 4,
-      "2004": 22,
       "2018": 59,
       "2008": 29,
       "2005": 12,
@@ -99,7 +99,7 @@
       "1997": 2
     },
     "notice_yearly_retractions": {
-      "2026": 80,
+      "2026": 81,
       "2015": 43,
       "2025": 79,
       "2024": 119,
@@ -131,7 +131,7 @@
   },
   "domainwise_data": {
     "country": "Italy",
-    "total_retractions": 1038,
+    "total_retractions": 1039,
     "years": {
       "2026": {
         "total": 8,
@@ -513,16 +513,16 @@
         }
       },
       "2004": {
-        "total": 22,
+        "total": 23,
         "marks": {
-          "alterations": 14,
+          "alterations": 15,
           "researcher_integrity": 2,
           "supplemental": 4,
           "research": 2
         },
         "domain": {
-          "HSC": 25,
-          "BLS": 35,
+          "BLS": 37,
+          "HSC": 26,
           "SOC": 1,
           "B/T": 4,
           "PHY": 1
@@ -662,19 +662,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 80,
+        "total": 81,
         "marks": {
+          "alterations": 38,
           "supplemental": 4,
           "system": 7,
           "research": 13,
-          "alterations": 37,
           "researcher_integrity": 19
         },
         "domain": {
+          "BLS": 103,
+          "HSC": 96,
           "PHY": 10,
-          "HSC": 95,
           "B/T": 11,
-          "BLS": 101,
           "ENV": 8,
           "SOC": 6,
           "HUM": 1

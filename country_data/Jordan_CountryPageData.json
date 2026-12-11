@@ -48,6 +48,7 @@
     },
     "average_rate": 2.1234,
     "yearly_retractions": {
+      "2026": 2,
       "2024": 38,
       "2025": 11,
       "2021": 41,
@@ -57,7 +58,6 @@
       "2019": 11,
       "2015": 3,
       "2014": 2,
-      "2026": 1,
       "2020": 6,
       "2013": 2,
       "2016": 2,
@@ -73,7 +73,7 @@
       "2001": 1
     },
     "notice_yearly_retractions": {
-      "2026": 35,
+      "2026": 36,
       "2024": 30,
       "2025": 66,
       "2023": 62,
@@ -97,14 +97,16 @@
   },
   "domainwise_data": {
     "country": "Jordan",
-    "total_retractions": 235,
+    "total_retractions": 236,
     "years": {
       "2026": {
-        "total": 1,
+        "total": 2,
         "marks": {
+          "research": 1,
           "researcher_integrity": 1
         },
         "domain": {
+          "SOC": 1,
           "PHY": 4
         }
       },
@@ -387,19 +389,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 35,
+        "total": 36,
         "marks": {
+          "research": 14,
           "researcher_integrity": 2,
           "alterations": 18,
-          "research": 13,
           "system": 1,
           "supplemental": 1
         },
         "domain": {
+          "SOC": 6,
           "B/T": 30,
           "PHY": 23,
           "HSC": 17,
-          "SOC": 5,
           "BLS": 11,
           "ENV": 4
         }

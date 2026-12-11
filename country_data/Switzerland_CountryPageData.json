@@ -2,9 +2,9 @@
   "retraction_rate_data": {
     "country": "Switzerland",
     "yearly_rates": {
+      "2025": 0.1336,
       "2022": 0.3458,
       "2014": 0.2246,
-      "2025": 0.1169,
       "2009": 0.3616,
       "2021": 0.3776,
       "2024": 0.1893,
@@ -63,12 +63,12 @@
       "2005": 0.0404,
       "1999": 0.1154
     },
-    "average_rate": 0.2423,
+    "average_rate": 0.2433,
     "yearly_retractions": {
+      "2025": 8,
       "2026": 6,
       "2022": 18,
       "2014": 9,
-      "2025": 7,
       "2009": 11,
       "2021": 20,
       "2024": 10,
@@ -103,7 +103,7 @@
       "1998": 1
     },
     "notice_yearly_retractions": {
-      "2026": 16,
+      "2026": 17,
       "2025": 14,
       "2024": 26,
       "2023": 11,
@@ -138,7 +138,7 @@
   },
   "domainwise_data": {
     "country": "Switzerland",
-    "total_retractions": 260,
+    "total_retractions": 261,
     "years": {
       "2026": {
         "total": 6,
@@ -155,18 +155,18 @@
         }
       },
       "2025": {
-        "total": 7,
+        "total": 8,
         "marks": {
+          "research": 6,
           "researcher_integrity": 1,
-          "research": 5,
           "system": 1
         },
         "domain": {
+          "B/T": 3,
+          "SOC": 2,
           "BLS": 6,
           "HSC": 12,
-          "HUM": 1,
-          "SOC": 1,
-          "B/T": 2
+          "HUM": 1
         }
       },
       "2024": {
@@ -628,20 +628,20 @@
     },
     "notice_years": {
       "2026": {
-        "total": 16,
+        "total": 17,
         "marks": {
+          "research": 8,
           "supplemental": 1,
           "system": 3,
-          "research": 7,
           "alterations": 3,
           "researcher_integrity": 2
         },
         "domain": {
+          "B/T": 8,
+          "SOC": 3,
           "HSC": 31,
-          "B/T": 7,
           "BLS": 9,
           "ENV": 1,
-          "SOC": 2,
           "HUM": 1
         }
       },

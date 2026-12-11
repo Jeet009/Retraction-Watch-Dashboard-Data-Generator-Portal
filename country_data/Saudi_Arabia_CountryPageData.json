@@ -3,8 +3,8 @@
     "country": "Saudi Arabia",
     "yearly_rates": {
       "2024": 3.7854,
+      "2020": 4.1813,
       "2021": 10.8433,
-      "2020": 4.1538,
       "2018": 1.9794,
       "2016": 1.4742,
       "2022": 14.6677,
@@ -51,11 +51,11 @@
       "2005": 0.4139,
       "2000": 0.4995
     },
-    "average_rate": 4.4585,
+    "average_rate": 4.4604,
     "yearly_retractions": {
       "2024": 263,
+      "2020": 152,
       "2021": 499,
-      "2020": 151,
       "2018": 45,
       "2016": 30,
       "2022": 820,
@@ -82,7 +82,7 @@
       "1998": 1
     },
     "notice_yearly_retractions": {
-      "2026": 348,
+      "2026": 349,
       "2025": 532,
       "2024": 463,
       "2023": 638,
@@ -108,7 +108,7 @@
   },
   "domainwise_data": {
     "country": "Saudi Arabia",
-    "total_retractions": 2470,
+    "total_retractions": 2471,
     "years": {
       "2026": {
         "total": 13,
@@ -218,21 +218,21 @@
         }
       },
       "2020": {
-        "total": 151,
+        "total": 152,
         "marks": {
+          "supplemental": 3,
           "alterations": 73,
           "system": 13,
           "research": 41,
-          "researcher_integrity": 22,
-          "supplemental": 2
+          "researcher_integrity": 22
         },
         "domain": {
+          "B/T": 70,
+          "SOC": 9,
           "PHY": 125,
-          "B/T": 68,
           "ENV": 14,
           "BLS": 132,
           "HSC": 63,
-          "SOC": 8,
           "HUM": 1
         }
       },
@@ -513,20 +513,21 @@
     },
     "notice_years": {
       "2026": {
-        "total": 348,
+        "total": 349,
         "marks": {
           "alterations": 141,
+          "supplemental": 1,
           "system": 17,
           "research": 124,
           "researcher_integrity": 66
         },
         "domain": {
           "PHY": 351,
-          "B/T": 162,
+          "B/T": 164,
+          "SOC": 12,
           "HSC": 167,
           "ENV": 67,
           "BLS": 215,
-          "SOC": 11,
           "HUM": 1
         }
       },
@@ -852,7 +853,7 @@
       }
     },
     "collaborations": {
-      "India": 714,
+      "India": 715,
       "Pakistan": 622,
       "Egypt": 553,
       "China": 432,
@@ -970,7 +971,7 @@
       "Belize": 1
     },
     "notice_collaborations": {
-      "India": 714,
+      "India": 715,
       "Pakistan": 622,
       "Egypt": 553,
       "China": 432,

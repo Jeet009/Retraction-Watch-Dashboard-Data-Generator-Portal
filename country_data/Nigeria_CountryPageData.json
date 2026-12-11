@@ -2,11 +2,11 @@
   "retraction_rate_data": {
     "country": "Nigeria",
     "yearly_rates": {
+      "2024": 1.6444,
       "2021": 1.7802,
       "2023": 3.4672,
       "2022": 2.162,
       "2025": 0.1416,
-      "2024": 1.5877,
       "2018": 1.1884,
       "2017": 0.6621,
       "2009": 0.8396,
@@ -41,14 +41,14 @@
       "2013": 0.3586,
       "2015": 0.8537
     },
-    "average_rate": 1.2451,
+    "average_rate": 1.25,
     "yearly_retractions": {
+      "2024": 29,
       "2026": 2,
       "2021": 29,
       "2023": 58,
       "2022": 36,
       "2025": 3,
-      "2024": 28,
       "2018": 11,
       "2017": 5,
       "2009": 4,
@@ -65,7 +65,7 @@
       "2011": 5
     },
     "notice_yearly_retractions": {
-      "2026": 39,
+      "2026": 40,
       "2024": 24,
       "2025": 99,
       "2009": 1,
@@ -87,7 +87,7 @@
   },
   "domainwise_data": {
     "country": "Nigeria",
-    "total_retractions": 254,
+    "total_retractions": 255,
     "years": {
       "2026": {
         "total": 2,
@@ -115,14 +115,15 @@
         }
       },
       "2024": {
-        "total": 28,
+        "total": 29,
         "marks": {
-          "alterations": 10,
+          "alterations": 11,
           "research": 9,
           "researcher_integrity": 9
         },
         "domain": {
-          "HSC": 14,
+          "HSC": 15,
+          "HUM": 1,
           "PHY": 34,
           "B/T": 7,
           "BLS": 14,
@@ -388,19 +389,20 @@
     },
     "notice_years": {
       "2026": {
-        "total": 39,
+        "total": 40,
         "marks": {
-          "alterations": 26,
+          "alterations": 27,
           "researcher_integrity": 4,
           "system": 1,
           "research": 6,
           "supplemental": 2
         },
         "domain": {
+          "HSC": 18,
+          "HUM": 1,
           "PHY": 48,
           "B/T": 3,
           "BLS": 20,
-          "HSC": 17,
           "ENV": 7
         }
       },
