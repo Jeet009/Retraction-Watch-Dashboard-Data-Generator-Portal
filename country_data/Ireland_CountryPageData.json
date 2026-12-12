@@ -2,8 +2,8 @@
   "retraction_rate_data": {
     "country": "Ireland",
     "yearly_rates": {
+      "2025": 0.2586,
       "2023": 1.1565,
-      "2025": 0.2155,
       "2020": 0.4266,
       "2009": 0.1025,
       "2024": 0.4692,
@@ -51,11 +51,11 @@
       "1999": 0.312,
       "1998": 0.3152
     },
-    "average_rate": 0.4307,
+    "average_rate": 0.4339,
     "yearly_retractions": {
       "2026": 4,
+      "2025": 6,
       "2023": 21,
-      "2025": 5,
       "2020": 7,
       "2009": 1,
       "2024": 9,
@@ -81,7 +81,7 @@
       "1998": 1
     },
     "notice_yearly_retractions": {
-      "2026": 20,
+      "2026": 21,
       "2024": 6,
       "2025": 21,
       "2023": 17,
@@ -107,7 +107,7 @@
   },
   "domainwise_data": {
     "country": "Ireland",
-    "total_retractions": 138,
+    "total_retractions": 139,
     "years": {
       "2026": {
         "total": 4,
@@ -121,17 +121,17 @@
         }
       },
       "2025": {
-        "total": 5,
+        "total": 6,
         "marks": {
-          "research": 1,
+          "research": 2,
           "researcher_integrity": 4
         },
         "domain": {
+          "BLS": 3,
+          "HSC": 10,
           "B/T": 3,
-          "HSC": 9,
           "ENV": 1,
-          "PHY": 2,
-          "BLS": 1
+          "PHY": 2
         }
       },
       "2024": {
@@ -448,17 +448,17 @@
     },
     "notice_years": {
       "2026": {
-        "total": 20,
+        "total": 21,
         "marks": {
           "system": 3,
-          "research": 5,
+          "research": 6,
           "alterations": 2,
           "supplemental": 1,
           "researcher_integrity": 9
         },
         "domain": {
-          "HSC": 18,
-          "BLS": 8,
+          "HSC": 19,
+          "BLS": 10,
           "B/T": 18,
           "PHY": 6,
           "SOC": 1

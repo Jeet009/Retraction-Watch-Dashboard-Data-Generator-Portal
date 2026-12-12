@@ -55,6 +55,7 @@
     },
     "average_rate": 0.2799,
     "yearly_retractions": {
+      "2026": 1,
       "2023": 11,
       "2014": 5,
       "2022": 15,
@@ -86,7 +87,7 @@
       "1991": 1
     },
     "notice_yearly_retractions": {
-      "2026": 8,
+      "2026": 9,
       "2025": 6,
       "2024": 17,
       "2023": 15,
@@ -112,8 +113,17 @@
   },
   "domainwise_data": {
     "country": "Denmark",
-    "total_retractions": 166,
+    "total_retractions": 167,
     "years": {
+      "2026": {
+        "total": 1,
+        "marks": {
+          "research": 1
+        },
+        "domain": {
+          "HSC": 4
+        }
+      },
       "2025": {
         "total": 1,
         "marks": {
@@ -504,16 +514,16 @@
     },
     "notice_years": {
       "2026": {
-        "total": 8,
+        "total": 9,
         "marks": {
+          "research": 2,
           "researcher_integrity": 4,
-          "alterations": 3,
-          "research": 1
+          "alterations": 3
         },
         "domain": {
+          "HSC": 8,
           "B/T": 7,
           "BLS": 6,
-          "HSC": 4,
           "PHY": 2,
           "ENV": 1
         }
@@ -826,9 +836,9 @@
       "Sweden": 11,
       "India": 9,
       "Norway": 9,
+      "Switzerland": 8,
       "Canada": 8,
       "Greece": 8,
-      "Switzerland": 7,
       "Australia": 7,
       "Poland": 6,
       "Finland": 6,
@@ -839,6 +849,7 @@
       "Malaysia": 3,
       "South Africa": 3,
       "Austria": 3,
+      "Portugal": 2,
       "Turkey": 2,
       "Taiwan": 2,
       "New Zealand": 2,
@@ -850,6 +861,8 @@
       "Iran": 2,
       "Iceland": 2,
       "Israel": 2,
+      "Brazil": 1,
+      "Philippines": 1,
       "United Arab Emirates": 1,
       "Hong Kong": 1,
       "Macau": 1,
@@ -864,7 +877,6 @@
       "Croatia": 1,
       "Peru": 1,
       "Japan": 1,
-      "Portugal": 1,
       "Qatar": 1
     },
     "notice_collaborations": {
@@ -880,9 +892,9 @@
       "Sweden": 11,
       "India": 9,
       "Norway": 9,
+      "Switzerland": 8,
       "Canada": 8,
       "Greece": 8,
-      "Switzerland": 7,
       "Australia": 7,
       "Poland": 6,
       "Finland": 6,
@@ -893,6 +905,7 @@
       "Malaysia": 3,
       "South Africa": 3,
       "Austria": 3,
+      "Portugal": 2,
       "Turkey": 2,
       "Taiwan": 2,
       "New Zealand": 2,
@@ -904,6 +917,8 @@
       "Iran": 2,
       "Iceland": 2,
       "Israel": 2,
+      "Brazil": 1,
+      "Philippines": 1,
       "United Arab Emirates": 1,
       "Hong Kong": 1,
       "Macau": 1,
@@ -918,7 +933,6 @@
       "Croatia": 1,
       "Peru": 1,
       "Japan": 1,
-      "Portugal": 1,
       "Qatar": 1
     }
   },

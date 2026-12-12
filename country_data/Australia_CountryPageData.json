@@ -2,7 +2,7 @@
   "retraction_rate_data": {
     "country": "Australia",
     "yearly_rates": {
-      "2020": 0.67,
+      "2020": 0.6796,
       "2021": 0.6217,
       "2023": 0.6102,
       "2024": 0.255,
@@ -58,9 +58,9 @@
       "2005": 0.0701,
       "1998": 0.037
     },
-    "average_rate": 0.4157,
+    "average_rate": 0.4162,
     "yearly_retractions": {
-      "2020": 70,
+      "2020": 71,
       "2026": 5,
       "2021": 69,
       "2023": 63,
@@ -98,7 +98,7 @@
       "1990": 1
     },
     "notice_yearly_retractions": {
-      "2026": 56,
+      "2026": 57,
       "2025": 83,
       "2024": 78,
       "2023": 102,
@@ -130,7 +130,7 @@
   },
   "domainwise_data": {
     "country": "Australia",
-    "total_retractions": 846,
+    "total_retractions": 847,
     "years": {
       "2026": {
         "total": 5,
@@ -238,18 +238,18 @@
         }
       },
       "2020": {
-        "total": 70,
+        "total": 71,
         "marks": {
           "researcher_integrity": 19,
+          "alterations": 28,
           "research": 16,
-          "alterations": 27,
           "system": 5,
           "supplemental": 3
         },
         "domain": {
           "ENV": 10,
           "PHY": 35,
-          "BLS": 40,
+          "BLS": 44,
           "B/T": 26,
           "HUM": 2,
           "SOC": 12,
@@ -680,22 +680,22 @@
     },
     "notice_years": {
       "2026": {
-        "total": 56,
+        "total": 57,
         "marks": {
           "researcher_integrity": 17,
           "supplemental": 3,
+          "alterations": 20,
           "system": 4,
-          "alterations": 19,
           "research": 13
         },
         "domain": {
           "ENV": 21,
           "PHY": 21,
           "HSC": 44,
+          "BLS": 46,
           "B/T": 22,
           "HUM": 1,
-          "SOC": 3,
-          "BLS": 42
+          "SOC": 3
         }
       },
       "2025": {
@@ -1139,11 +1139,11 @@
       "Iraq": 20,
       "Philippines": 18,
       "France": 17,
+      "Japan": 17,
+      "New Zealand": 17,
       "Italy": 17,
       "Netherlands": 17,
       "Egypt": 17,
-      "Japan": 16,
-      "New Zealand": 16,
       "Vietnam": 14,
       "Spain": 14,
       "Hong Kong": 12,
@@ -1224,11 +1224,11 @@
       "Iraq": 20,
       "Philippines": 18,
       "France": 17,
+      "Japan": 17,
+      "New Zealand": 17,
       "Italy": 17,
       "Netherlands": 17,
       "Egypt": 17,
-      "Japan": 16,
-      "New Zealand": 16,
       "Vietnam": 14,
       "Spain": 14,
       "Hong Kong": 12,

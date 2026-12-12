@@ -44,7 +44,7 @@
     "average_rate": 0.5321,
     "yearly_retractions": {
       "2025": 10,
-      "2026": 3,
+      "2026": 4,
       "2024": 24,
       "2023": 26,
       "2022": 36,
@@ -65,7 +65,7 @@
       "1998": 1
     },
     "notice_yearly_retractions": {
-      "2026": 23,
+      "2026": 24,
       "2025": 48,
       "2024": 30,
       "2023": 32,
@@ -87,15 +87,18 @@
   },
   "domainwise_data": {
     "country": "Indonesia",
-    "total_retractions": 270,
+    "total_retractions": 271,
     "years": {
       "2026": {
-        "total": 3,
+        "total": 4,
         "marks": {
+          "researcher_integrity": 1,
           "research": 2,
           "system": 1
         },
         "domain": {
+          "BLS": 1,
+          "HSC": 3,
           "B/T": 5,
           "PHY": 1,
           "ENV": 1,
@@ -369,21 +372,21 @@
     },
     "notice_years": {
       "2026": {
-        "total": 23,
+        "total": 24,
         "marks": {
           "research": 9,
           "system": 2,
+          "researcher_integrity": 3,
           "alterations": 9,
-          "researcher_integrity": 2,
           "supplemental": 1
         },
         "domain": {
           "SOC": 4,
-          "HSC": 10,
+          "HSC": 13,
+          "BLS": 7,
           "B/T": 17,
           "PHY": 12,
           "ENV": 7,
-          "BLS": 6,
           "HUM": 4
         }
       },
