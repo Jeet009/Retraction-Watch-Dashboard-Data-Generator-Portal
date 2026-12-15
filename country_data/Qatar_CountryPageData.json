@@ -2,9 +2,9 @@
   "retraction_rate_data": {
     "country": "Qatar",
     "yearly_rates": {
+      "2025": 0.3703,
       "2024": 1.2336,
       "2022": 2.065,
-      "2025": 0.2469,
       "2020": 0.972,
       "2021": 1.3838,
       "2023": 1.2038,
@@ -35,12 +35,12 @@
       "2015": 1.3055,
       "2016": 0.8294
     },
-    "average_rate": 0.9887,
+    "average_rate": 1.0039,
     "yearly_retractions": {
+      "2025": 3,
       "2024": 8,
       "2026": 1,
       "2022": 12,
-      "2025": 2,
       "2020": 5,
       "2021": 8,
       "2023": 7,
@@ -57,7 +57,7 @@
       "2008": 1
     },
     "notice_yearly_retractions": {
-      "2026": 5,
+      "2026": 6,
       "2025": 13,
       "2024": 8,
       "2023": 9,
@@ -75,7 +75,7 @@
   },
   "domainwise_data": {
     "country": "Qatar",
-    "total_retractions": 66,
+    "total_retractions": 67,
     "years": {
       "2026": {
         "total": 1,
@@ -88,14 +88,14 @@
         }
       },
       "2025": {
-        "total": 2,
+        "total": 3,
         "marks": {
-          "alterations": 1,
+          "alterations": 2,
           "system": 1
         },
         "domain": {
+          "SOC": 4,
           "B/T": 2,
-          "SOC": 1,
           "BLS": 1,
           "HSC": 2
         }
@@ -300,17 +300,17 @@
     },
     "notice_years": {
       "2026": {
-        "total": 5,
+        "total": 6,
         "marks": {
+          "alterations": 3,
           "researcher_integrity": 1,
-          "system": 2,
-          "alterations": 2
+          "system": 2
         },
         "domain": {
+          "SOC": 5,
           "ENV": 2,
           "PHY": 2,
           "HSC": 6,
-          "SOC": 2,
           "B/T": 3,
           "BLS": 2
         }

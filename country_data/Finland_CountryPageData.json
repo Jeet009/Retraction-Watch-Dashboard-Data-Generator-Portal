@@ -3,11 +3,11 @@
     "country": "Finland",
     "yearly_rates": {
       "2025": 0.0356,
+      "2023": 0.3078,
       "2021": 0.3874,
       "2022": 0.5992,
       "2024": 0.163,
       "2013": 0.1721,
-      "2023": 0.2638,
       "2020": 0.4126,
       "2007": 0.1494,
       "2002": 0.2962,
@@ -55,15 +55,15 @@
       "2008": 0.0724,
       "2003": 0.0914
     },
-    "average_rate": 0.231,
+    "average_rate": 0.2331,
     "yearly_retractions": {
       "2025": 1,
       "2026": 2,
+      "2023": 7,
       "2021": 9,
       "2022": 14,
       "2024": 4,
       "2013": 3,
-      "2023": 6,
       "2020": 9,
       "2007": 2,
       "2002": 3,
@@ -89,7 +89,7 @@
       "1994": 1
     },
     "notice_yearly_retractions": {
-      "2026": 9,
+      "2026": 10,
       "2025": 6,
       "2022": 10,
       "2024": 14,
@@ -119,7 +119,7 @@
   },
   "domainwise_data": {
     "country": "Finland",
-    "total_retractions": 115,
+    "total_retractions": 116,
     "years": {
       "2026": {
         "total": 2,
@@ -156,18 +156,19 @@
         }
       },
       "2023": {
-        "total": 6,
+        "total": 7,
         "marks": {
-          "alterations": 2,
+          "alterations": 3,
           "research": 2,
           "system": 2
         },
         "domain": {
+          "BLS": 5,
+          "PHY": 4,
           "B/T": 8,
           "HSC": 5,
           "SOC": 3,
-          "ENV": 1,
-          "PHY": 3
+          "ENV": 1
         }
       },
       "2022": {
@@ -486,17 +487,17 @@
     },
     "notice_years": {
       "2026": {
-        "total": 9,
+        "total": 10,
         "marks": {
           "supplemental": 2,
           "research": 4,
-          "alterations": 3
+          "alterations": 4
         },
         "domain": {
-          "PHY": 2,
+          "PHY": 3,
           "ENV": 2,
           "B/T": 6,
-          "BLS": 3,
+          "BLS": 8,
           "SOC": 1,
           "HSC": 5
         }
@@ -815,11 +816,11 @@
       "Netherlands": 11,
       "India": 10,
       "Norway": 9,
+      "China": 8,
       "Germany": 8,
       "Italy": 7,
       "Saudi Arabia": 7,
       "Spain": 7,
-      "China": 7,
       "France": 6,
       "Canada": 6,
       "Denmark": 6,
@@ -865,11 +866,11 @@
       "Netherlands": 11,
       "India": 10,
       "Norway": 9,
+      "China": 8,
       "Germany": 8,
       "Italy": 7,
       "Saudi Arabia": 7,
       "Spain": 7,
-      "China": 7,
       "France": 6,
       "Canada": 6,
       "Denmark": 6,
