@@ -2,8 +2,8 @@
   "retraction_rate_data": {
     "country": "Japan",
     "yearly_rates": {
+      "2022": 0.4042,
       "2020": 0.3982,
-      "2022": 0.3967,
       "2024": 0.1545,
       "2025": 0.0628,
       "2021": 0.3632,
@@ -65,11 +65,11 @@
       "1996": 0.0223,
       "2001": 0.0294
     },
-    "average_rate": 0.4445,
+    "average_rate": 0.4448,
     "yearly_retractions": {
+      "2022": 54,
       "2026": 3,
       "2020": 52,
-      "2022": 53,
       "2024": 20,
       "2025": 9,
       "2021": 50,
@@ -108,7 +108,7 @@
       "1984": 1
     },
     "notice_yearly_retractions": {
-      "2026": 27,
+      "2026": 28,
       "2024": 120,
       "2025": 51,
       "2023": 76,
@@ -149,7 +149,7 @@
   },
   "domainwise_data": {
     "country": "Japan",
-    "total_retractions": 1631,
+    "total_retractions": 1632,
     "years": {
       "2026": {
         "total": 3,
@@ -217,20 +217,20 @@
         }
       },
       "2022": {
-        "total": 53,
+        "total": 54,
         "marks": {
-          "alterations": 24,
+          "alterations": 25,
           "researcher_integrity": 12,
           "supplemental": 4,
           "research": 12,
           "system": 1
         },
         "domain": {
-          "BLS": 31,
+          "BLS": 32,
+          "ENV": 9,
+          "PHY": 21,
           "B/T": 29,
-          "PHY": 20,
           "HSC": 47,
-          "ENV": 8,
           "HUM": 2,
           "SOC": 10
         }
@@ -760,18 +760,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 27,
+        "total": 28,
         "marks": {
+          "alterations": 9,
           "system": 3,
-          "alterations": 8,
           "research": 7,
           "researcher_integrity": 8,
           "supplemental": 1
         },
         "domain": {
-          "PHY": 7,
-          "BLS": 33,
-          "ENV": 9,
+          "BLS": 34,
+          "ENV": 10,
+          "PHY": 8,
           "HSC": 15,
           "B/T": 6,
           "SOC": 5
@@ -1312,8 +1312,8 @@
       "United States": 167,
       "China": 112,
       "India": 31,
+      "Malaysia": 26,
       "Germany": 26,
-      "Malaysia": 25,
       "Spain": 23,
       "Saudi Arabia": 22,
       "Egypt": 19,
@@ -1322,11 +1322,11 @@
       "United Kingdom": 17,
       "France": 17,
       "Italy": 15,
+      "Taiwan": 14,
       "Canada": 14,
-      "Taiwan": 13,
+      "Indonesia": 10,
+      "Pakistan": 10,
       "Bangladesh": 9,
-      "Pakistan": 9,
-      "Indonesia": 9,
       "Sweden": 8,
       "Vietnam": 8,
       "Belgium": 8,
@@ -1353,6 +1353,7 @@
       "Serbia": 2,
       "Ghana": 2,
       "Portugal": 2,
+      "Chile": 1,
       "Guatemala": 1,
       "South Africa": 1,
       "Czech Republic": 1,
@@ -1377,8 +1378,8 @@
       "United States": 167,
       "China": 112,
       "India": 31,
+      "Malaysia": 26,
       "Germany": 26,
-      "Malaysia": 25,
       "Spain": 23,
       "Saudi Arabia": 22,
       "Egypt": 19,
@@ -1387,11 +1388,11 @@
       "United Kingdom": 17,
       "France": 17,
       "Italy": 15,
+      "Taiwan": 14,
       "Canada": 14,
-      "Taiwan": 13,
+      "Indonesia": 10,
+      "Pakistan": 10,
       "Bangladesh": 9,
-      "Pakistan": 9,
-      "Indonesia": 9,
       "Sweden": 8,
       "Vietnam": 8,
       "Belgium": 8,
@@ -1418,6 +1419,7 @@
       "Serbia": 2,
       "Ghana": 2,
       "Portugal": 2,
+      "Chile": 1,
       "Guatemala": 1,
       "South Africa": 1,
       "Czech Republic": 1,

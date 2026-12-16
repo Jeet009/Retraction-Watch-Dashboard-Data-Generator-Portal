@@ -2,10 +2,10 @@
   "retraction_rate_data": {
     "country": "Indonesia",
     "yearly_rates": {
+      "2022": 0.8141,
       "2025": 0.149,
       "2024": 0.385,
       "2023": 0.4374,
-      "2022": 0.7921,
       "2021": 0.7493,
       "2019": 0.3289,
       "2020": 0.2084,
@@ -41,13 +41,13 @@
       "2009": 0.4897,
       "2004": 3.0675
     },
-    "average_rate": 0.5321,
+    "average_rate": 0.534,
     "yearly_retractions": {
+      "2022": 37,
       "2025": 10,
       "2026": 4,
       "2024": 24,
       "2023": 26,
-      "2022": 36,
       "2021": 40,
       "2019": 16,
       "2020": 11,
@@ -65,7 +65,7 @@
       "1998": 1
     },
     "notice_yearly_retractions": {
-      "2026": 24,
+      "2026": 25,
       "2025": 48,
       "2024": 30,
       "2023": 32,
@@ -87,7 +87,7 @@
   },
   "domainwise_data": {
     "country": "Indonesia",
-    "total_retractions": 271,
+    "total_retractions": 272,
     "years": {
       "2026": {
         "total": 4,
@@ -158,19 +158,19 @@
         }
       },
       "2022": {
-        "total": 36,
+        "total": 37,
         "marks": {
+          "alterations": 12,
           "research": 9,
           "researcher_integrity": 15,
-          "alterations": 11,
           "supplemental": 1
         },
         "domain": {
-          "BLS": 29,
-          "PHY": 15,
+          "BLS": 30,
+          "ENV": 9,
+          "PHY": 16,
           "SOC": 14,
           "B/T": 21,
-          "ENV": 8,
           "HSC": 27,
           "HUM": 1
         }
@@ -372,21 +372,21 @@
     },
     "notice_years": {
       "2026": {
-        "total": 24,
+        "total": 25,
         "marks": {
+          "alterations": 10,
           "research": 9,
           "system": 2,
           "researcher_integrity": 3,
-          "alterations": 9,
           "supplemental": 1
         },
         "domain": {
+          "BLS": 8,
+          "ENV": 8,
+          "PHY": 13,
           "SOC": 4,
           "HSC": 13,
-          "BLS": 7,
           "B/T": 17,
-          "PHY": 12,
-          "ENV": 7,
           "HUM": 4
         }
       },
@@ -636,17 +636,17 @@
     "collaborations": {
       "India": 36,
       "Saudi Arabia": 36,
-      "Malaysia": 29,
+      "Malaysia": 30,
       "Iraq": 23,
-      "Pakistan": 21,
+      "Pakistan": 22,
+      "Taiwan": 20,
       "Iran": 19,
-      "Taiwan": 19,
       "Thailand": 17,
       "China": 16,
       "Egypt": 14,
       "Russia": 13,
+      "Japan": 10,
       "United States": 9,
-      "Japan": 9,
       "United Arab Emirates": 8,
       "Germany": 7,
       "Uzbekistan": 7,
@@ -675,6 +675,7 @@
       "Colombia": 2,
       "Vietnam": 2,
       "Canada": 2,
+      "Chile": 1,
       "Poland": 1,
       "Sweden": 1,
       "Azerbaijan": 1,
@@ -702,17 +703,17 @@
     "notice_collaborations": {
       "India": 36,
       "Saudi Arabia": 36,
-      "Malaysia": 29,
+      "Malaysia": 30,
       "Iraq": 23,
-      "Pakistan": 21,
+      "Pakistan": 22,
+      "Taiwan": 20,
       "Iran": 19,
-      "Taiwan": 19,
       "Thailand": 17,
       "China": 16,
       "Egypt": 14,
       "Russia": 13,
+      "Japan": 10,
       "United States": 9,
-      "Japan": 9,
       "United Arab Emirates": 8,
       "Germany": 7,
       "Uzbekistan": 7,
@@ -741,6 +742,7 @@
       "Colombia": 2,
       "Vietnam": 2,
       "Canada": 2,
+      "Chile": 1,
       "Poland": 1,
       "Sweden": 1,
       "Azerbaijan": 1,

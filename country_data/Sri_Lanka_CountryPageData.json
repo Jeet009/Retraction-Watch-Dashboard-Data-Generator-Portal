@@ -34,6 +34,7 @@
     },
     "average_rate": 0.6877,
     "yearly_retractions": {
+      "2026": 1,
       "2019": 3,
       "2022": 2,
       "2023": 3,
@@ -51,7 +52,7 @@
       "2011": 1
     },
     "notice_yearly_retractions": {
-      "2026": 3,
+      "2026": 4,
       "2025": 4,
       "2024": 4,
       "2023": 2,
@@ -68,8 +69,18 @@
   },
   "domainwise_data": {
     "country": "Sri Lanka",
-    "total_retractions": 31,
+    "total_retractions": 32,
     "years": {
+      "2026": {
+        "total": 1,
+        "marks": {
+          "research": 1
+        },
+        "domain": {
+          "BLS": 1,
+          "HSC": 3
+        }
+      },
       "2025": {
         "total": 1,
         "marks": {
@@ -241,13 +252,14 @@
     },
     "notice_years": {
       "2026": {
-        "total": 3,
+        "total": 4,
         "marks": {
-          "researcher_integrity": 2,
-          "research": 1
+          "research": 2,
+          "researcher_integrity": 2
         },
         "domain": {
-          "BLS": 5,
+          "BLS": 6,
+          "HSC": 3,
           "ENV": 4,
           "PHY": 2
         }

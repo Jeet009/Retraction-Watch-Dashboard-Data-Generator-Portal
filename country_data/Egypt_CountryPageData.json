@@ -2,6 +2,8 @@
   "retraction_rate_data": {
     "country": "Egypt",
     "yearly_rates": {
+      "2019": 2.6228,
+      "2023": 2.8024,
       "2024": 1.8856,
       "2021": 5.1603,
       "2020": 4.3602,
@@ -9,10 +11,8 @@
       "2017": 2.9891,
       "2016": 2.7066,
       "2022": 5.864,
-      "2019": 2.5824,
       "2014": 3.1692,
       "2025": 0.5873,
-      "2023": 2.7778,
       "2002": 0.5362,
       "2009": 1.9219,
       "2010": 2.6022,
@@ -54,8 +54,10 @@
       "2010": 0.5421,
       "1998": 0.3331
     },
-    "average_rate": 2.8168,
+    "average_rate": 2.8211,
     "yearly_retractions": {
+      "2019": 65,
+      "2023": 114,
       "2024": 79,
       "2021": 191,
       "2020": 136,
@@ -63,11 +65,9 @@
       "2017": 56,
       "2016": 51,
       "2022": 246,
-      "2019": 64,
       "2014": 48,
       "2026": 7,
       "2025": 27,
-      "2023": 113,
       "2002": 2,
       "2009": 16,
       "2010": 24,
@@ -85,8 +85,8 @@
       "1997": 1
     },
     "notice_yearly_retractions": {
+      "2026": 196,
       "2025": 285,
-      "2026": 194,
       "2024": 225,
       "2005": 1,
       "2007": 3,
@@ -113,7 +113,7 @@
   },
   "domainwise_data": {
     "country": "Egypt",
-    "total_retractions": 1312,
+    "total_retractions": 1314,
     "years": {
       "2026": {
         "total": 7,
@@ -166,18 +166,18 @@
         }
       },
       "2023": {
-        "total": 113,
+        "total": 114,
         "marks": {
-          "research": 36,
+          "research": 37,
           "alterations": 50,
           "system": 9,
           "researcher_integrity": 15,
           "supplemental": 3
         },
         "domain": {
+          "HSC": 98,
           "B/T": 33,
           "ENV": 13,
-          "HSC": 94,
           "PHY": 104,
           "BLS": 72,
           "SOC": 1
@@ -239,19 +239,19 @@
         }
       },
       "2019": {
-        "total": 64,
+        "total": 65,
         "marks": {
-          "alterations": 33,
+          "alterations": 34,
           "system": 3,
           "research": 20,
           "researcher_integrity": 5,
           "supplemental": 3
         },
         "domain": {
-          "PHY": 31,
+          "ENV": 5,
+          "PHY": 33,
           "BLS": 45,
           "HSC": 67,
-          "ENV": 4,
           "B/T": 16
         }
       },
@@ -524,18 +524,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 194,
+        "total": 196,
         "marks": {
-          "alterations": 94,
-          "research": 72,
+          "alterations": 95,
+          "research": 73,
           "system": 10,
           "researcher_integrity": 18
         },
         "domain": {
-          "PHY": 127,
-          "HSC": 215,
+          "ENV": 24,
+          "PHY": 129,
+          "HSC": 219,
           "BLS": 129,
-          "ENV": 23,
           "B/T": 31,
           "SOC": 2
         }
@@ -880,11 +880,11 @@
       }
     },
     "collaborations": {
-      "Saudi Arabia": 553,
+      "Saudi Arabia": 554,
       "China": 131,
       "India": 125,
       "Pakistan": 106,
-      "United States": 87,
+      "United States": 88,
       "Iraq": 55,
       "Germany": 50,
       "Turkey": 40,
@@ -968,11 +968,11 @@
       "Gaza Strip": 1
     },
     "notice_collaborations": {
-      "Saudi Arabia": 553,
+      "Saudi Arabia": 554,
       "China": 131,
       "India": 125,
       "Pakistan": 106,
-      "United States": 87,
+      "United States": 88,
       "Iraq": 55,
       "Germany": 50,
       "Turkey": 40,
