@@ -5,6 +5,7 @@
     "notice_yearly_rates": {},
     "average_rate": 0.0,
     "yearly_retractions": {
+      "2026": 3,
       "2024": 165,
       "2025": 13,
       "2016": 694,
@@ -14,7 +15,6 @@
       "2020": 216,
       "2019": 219,
       "2014": 32,
-      "2026": 2,
       "2018": 262,
       "2017": 310,
       "2009": 8,
@@ -33,7 +33,7 @@
       "2006": 2
     },
     "notice_yearly_retractions": {
-      "2026": 43,
+      "2026": 44,
       "2025": 400,
       "2023": 89,
       "2020": 465,
@@ -57,17 +57,17 @@
   },
   "domainwise_data": {
     "country": "Russia",
-    "total_retractions": 3158,
+    "total_retractions": 3159,
     "years": {
       "2026": {
-        "total": 2,
+        "total": 3,
         "marks": {
-          "alterations": 1,
+          "alterations": 2,
           "researcher_integrity": 1
         },
         "domain": {
-          "HSC": 2,
-          "PHY": 4
+          "PHY": 5,
+          "HSC": 2
         }
       },
       "2025": {
@@ -439,15 +439,15 @@
     },
     "notice_years": {
       "2026": {
-        "total": 43,
+        "total": 44,
         "marks": {
-          "alterations": 23,
+          "alterations": 24,
           "researcher_integrity": 11,
           "research": 6,
           "system": 3
         },
         "domain": {
-          "PHY": 54,
+          "PHY": 55,
           "BLS": 13,
           "HSC": 10,
           "B/T": 12,

@@ -64,7 +64,7 @@
     },
     "average_rate": 0.3085,
     "yearly_retractions": {
-      "2026": 2,
+      "2026": 3,
       "2025": 6,
       "2017": 18,
       "2015": 10,
@@ -99,7 +99,7 @@
       "1995": 1
     },
     "notice_yearly_retractions": {
-      "2026": 23,
+      "2026": 24,
       "2025": 21,
       "2024": 30,
       "2023": 16,
@@ -132,16 +132,18 @@
   },
   "domainwise_data": {
     "country": "Sweden",
-    "total_retractions": 291,
+    "total_retractions": 292,
     "years": {
       "2026": {
-        "total": 2,
+        "total": 3,
         "marks": {
+          "research": 1,
           "system": 2
         },
         "domain": {
-          "HSC": 1,
-          "PHY": 2
+          "ENV": 2,
+          "PHY": 3,
+          "HSC": 1
         }
       },
       "2025": {
@@ -588,22 +590,22 @@
     },
     "notice_years": {
       "2026": {
-        "total": 23,
+        "total": 24,
         "marks": {
+          "research": 9,
           "system": 2,
           "alterations": 9,
-          "research": 8,
           "researcher_integrity": 2,
           "supplemental": 2
         },
         "domain": {
+          "ENV": 4,
+          "PHY": 8,
           "HSC": 21,
-          "PHY": 7,
           "BLS": 23,
           "B/T": 4,
           "SOC": 2,
-          "HUM": 1,
-          "ENV": 2
+          "HUM": 1
         }
       },
       "2025": {
@@ -997,11 +999,11 @@
       }
     },
     "collaborations": {
-      "United States": 62,
-      "China": 47,
+      "United States": 63,
+      "China": 48,
       "United Kingdom": 34,
       "Germany": 26,
-      "India": 22,
+      "India": 23,
       "Spain": 20,
       "Italy": 17,
       "Saudi Arabia": 13,
@@ -1026,11 +1028,11 @@
       "Austria": 6,
       "South Africa": 5,
       "Belgium": 5,
+      "Taiwan": 4,
       "Chile": 4,
       "Mexico": 4,
       "Brazil": 3,
       "South Korea": 3,
-      "Taiwan": 3,
       "Ghana": 3,
       "Iraq": 3,
       "Czech Republic": 3,
@@ -1065,11 +1067,11 @@
       "Hungary": 1
     },
     "notice_collaborations": {
-      "United States": 62,
-      "China": 47,
+      "United States": 63,
+      "China": 48,
       "United Kingdom": 34,
       "Germany": 26,
-      "India": 22,
+      "India": 23,
       "Spain": 20,
       "Italy": 17,
       "Saudi Arabia": 13,
@@ -1094,11 +1096,11 @@
       "Austria": 6,
       "South Africa": 5,
       "Belgium": 5,
+      "Taiwan": 4,
       "Chile": 4,
       "Mexico": 4,
       "Brazil": 3,
       "South Korea": 3,
-      "Taiwan": 3,
       "Ghana": 3,
       "Iraq": 3,
       "Czech Republic": 3,

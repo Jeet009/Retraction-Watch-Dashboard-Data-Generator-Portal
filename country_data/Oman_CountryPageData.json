@@ -3,8 +3,8 @@
     "country": "Oman",
     "yearly_rates": {
       "2020": 2.381,
+      "2024": 2.0442,
       "2025": 0.5153,
-      "2024": 1.8584,
       "2023": 3.48,
       "2022": 8.6957,
       "2016": 2.3753,
@@ -32,11 +32,11 @@
       "2014": 2.2971,
       "2016": 1.1876
     },
-    "average_rate": 2.3213,
+    "average_rate": 2.3426,
     "yearly_retractions": {
       "2020": 6,
+      "2024": 11,
       "2025": 4,
-      "2024": 10,
       "2023": 14,
       "2022": 33,
       "2016": 4,
@@ -52,7 +52,7 @@
     },
     "notice_yearly_retractions": {
       "2020": 3,
-      "2026": 12,
+      "2026": 13,
       "2025": 21,
       "2024": 20,
       "2023": 22,
@@ -68,7 +68,7 @@
   },
   "domainwise_data": {
     "country": "Oman",
-    "total_retractions": 109,
+    "total_retractions": 110,
     "years": {
       "2025": {
         "total": 4,
@@ -86,16 +86,16 @@
         }
       },
       "2024": {
-        "total": 10,
+        "total": 11,
         "marks": {
+          "alterations": 5,
           "research": 2,
-          "alterations": 4,
           "researcher_integrity": 4
         },
         "domain": {
-          "PHY": 11,
+          "ENV": 4,
+          "PHY": 12,
           "B/T": 15,
-          "ENV": 1,
           "HSC": 4,
           "BLS": 1
         }
@@ -264,18 +264,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 12,
+        "total": 13,
         "marks": {
-          "alterations": 5,
+          "alterations": 6,
           "researcher_integrity": 2,
           "research": 5
         },
         "domain": {
+          "ENV": 5,
+          "PHY": 10,
           "B/T": 10,
-          "PHY": 9,
           "BLS": 6,
-          "HSC": 6,
-          "ENV": 2
+          "HSC": 6
         }
       },
       "2025": {
@@ -434,8 +434,8 @@
     "collaborations": {
       "India": 60,
       "Saudi Arabia": 33,
-      "Pakistan": 15,
-      "China": 15,
+      "China": 16,
+      "Pakistan": 16,
       "Iraq": 11,
       "Ethiopia": 11,
       "Egypt": 11,
@@ -480,8 +480,8 @@
     "notice_collaborations": {
       "India": 60,
       "Saudi Arabia": 33,
-      "Pakistan": 15,
-      "China": 15,
+      "China": 16,
+      "Pakistan": 16,
       "Iraq": 11,
       "Ethiopia": 11,
       "Egypt": 11,

@@ -2,6 +2,8 @@
   "retraction_rate_data": {
     "country": "Taiwan",
     "yearly_rates": {
+      "2012": 1.5524,
+      "2014": 0.3965,
       "2010": 2.2147,
       "2017": 0.7259,
       "2022": 2.164,
@@ -13,10 +15,8 @@
       "2011": 1.649,
       "2023": 1.1032,
       "2020": 0.6606,
-      "2014": 0.3717,
       "2013": 0.6386,
       "2015": 0.5654,
-      "2012": 1.4808,
       "2016": 0.7146,
       "2006": 0.2752,
       "2008": 0.3253,
@@ -56,24 +56,24 @@
       "1998": 0.2411,
       "2006": 0.0344
     },
-    "average_rate": 0.7772,
+    "average_rate": 0.7815,
     "yearly_retractions": {
+      "2012": 65,
+      "2026": 2,
+      "2014": 16,
       "2010": 87,
       "2017": 26,
       "2022": 97,
       "2025": 11,
       "2018": 14,
-      "2026": 1,
       "2024": 33,
       "2021": 76,
       "2019": 20,
       "2011": 69,
       "2023": 46,
       "2020": 26,
-      "2014": 15,
       "2013": 27,
       "2015": 21,
-      "2012": 62,
       "2016": 26,
       "2006": 8,
       "2008": 11,
@@ -90,7 +90,7 @@
       "1995": 1
     },
     "notice_yearly_retractions": {
-      "2026": 52,
+      "2026": 57,
       "2025": 76,
       "2024": 73,
       "2022": 31,
@@ -120,14 +120,17 @@
   },
   "domainwise_data": {
     "country": "Taiwan",
-    "total_retractions": 732,
+    "total_retractions": 737,
     "years": {
       "2026": {
-        "total": 1,
+        "total": 2,
         "marks": {
+          "research": 1,
           "system": 1
         },
         "domain": {
+          "ENV": 2,
+          "PHY": 1,
           "HSC": 1
         }
       },
@@ -328,16 +331,16 @@
         }
       },
       "2014": {
-        "total": 15,
+        "total": 16,
         "marks": {
-          "alterations": 9,
+          "alterations": 10,
           "research": 3,
           "system": 1,
           "supplemental": 2
         },
         "domain": {
-          "BLS": 35,
-          "HSC": 16,
+          "BLS": 36,
+          "HSC": 17,
           "B/T": 1,
           "SOC": 2
         }
@@ -361,19 +364,19 @@
         }
       },
       "2012": {
-        "total": 62,
+        "total": 65,
         "marks": {
-          "alterations": 12,
+          "alterations": 15,
           "supplemental": 1,
           "research": 6,
           "researcher_integrity": 32,
           "system": 11
         },
         "domain": {
-          "BLS": 33,
+          "BLS": 40,
+          "HSC": 9,
           "PHY": 38,
           "SOC": 9,
-          "HSC": 8,
           "B/T": 45,
           "ENV": 1
         }
@@ -578,19 +581,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 52,
+        "total": 57,
         "marks": {
-          "alterations": 21,
+          "alterations": 25,
+          "research": 14,
           "system": 3,
-          "research": 13,
           "researcher_integrity": 13,
           "supplemental": 2
         },
         "domain": {
-          "HSC": 20,
-          "BLS": 56,
-          "ENV": 18,
-          "PHY": 24,
+          "BLS": 64,
+          "ENV": 20,
+          "PHY": 25,
+          "HSC": 22,
           "B/T": 26,
           "SOC": 2
         }
@@ -976,10 +979,10 @@
       }
     },
     "collaborations": {
-      "China": 147,
+      "China": 148,
       "Saudi Arabia": 83,
-      "United States": 75,
-      "India": 63,
+      "United States": 77,
+      "India": 64,
       "Pakistan": 55,
       "Malaysia": 34,
       "Thailand": 28,
@@ -1004,6 +1007,7 @@
       "Tunisia": 7,
       "Russia": 6,
       "Spain": 5,
+      "Sweden": 4,
       "Philippines": 4,
       "Hong Kong": 4,
       "Kuwait": 4,
@@ -1013,7 +1017,6 @@
       "United Arab Emirates": 3,
       "Italy": 3,
       "France": 3,
-      "Sweden": 3,
       "Bangladesh": 3,
       "Colombia": 3,
       "Kazakhstan": 2,
@@ -1051,10 +1054,10 @@
       "Libya": 1
     },
     "notice_collaborations": {
-      "China": 147,
+      "China": 148,
       "Saudi Arabia": 83,
-      "United States": 75,
-      "India": 63,
+      "United States": 77,
+      "India": 64,
       "Pakistan": 55,
       "Malaysia": 34,
       "Thailand": 28,
@@ -1079,6 +1082,7 @@
       "Tunisia": 7,
       "Russia": 6,
       "Spain": 5,
+      "Sweden": 4,
       "Philippines": 4,
       "Hong Kong": 4,
       "Kuwait": 4,
@@ -1088,7 +1092,6 @@
       "United Arab Emirates": 3,
       "Italy": 3,
       "France": 3,
-      "Sweden": 3,
       "Bangladesh": 3,
       "Colombia": 3,
       "Kazakhstan": 2,

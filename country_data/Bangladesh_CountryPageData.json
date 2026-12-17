@@ -2,18 +2,18 @@
   "retraction_rate_data": {
     "country": "Bangladesh",
     "yearly_rates": {
-      "2019": 2.531,
+      "2016": 0.7057,
+      "2022": 11.0314,
+      "2017": 1.9975,
+      "2019": 2.6642,
       "2023": 3.584,
       "2025": 0.6822,
       "2021": 2.7989,
-      "2022": 10.9543,
       "2015": 1.0878,
       "2024": 2.6059,
       "2020": 2.7347,
-      "2017": 1.6343,
       "2011": 0.8026,
       "2007": 0.7047,
-      "2016": 0.4705,
       "2018": 0.9066,
       "2012": 0.6156,
       "2013": 0.9308,
@@ -38,21 +38,21 @@
       "2014": 0.5068,
       "2016": 0.7057
     },
-    "average_rate": 2.592,
+    "average_rate": 2.6287,
     "yearly_retractions": {
-      "2019": 19,
+      "2016": 3,
+      "2022": 143,
+      "2017": 11,
+      "2019": 20,
       "2023": 49,
       "2025": 13,
       "2026": 4,
       "2021": 35,
-      "2022": 142,
       "2015": 4,
       "2024": 39,
       "2020": 24,
-      "2017": 9,
       "2011": 2,
       "2007": 1,
-      "2016": 2,
       "2018": 5,
       "2012": 2,
       "2013": 3,
@@ -60,7 +60,7 @@
       "2014": 3
     },
     "notice_yearly_retractions": {
-      "2026": 49,
+      "2026": 54,
       "2025": 84,
       "2024": 67,
       "2020": 10,
@@ -81,7 +81,7 @@
   },
   "domainwise_data": {
     "country": "Bangladesh",
-    "total_retractions": 358,
+    "total_retractions": 363,
     "years": {
       "2026": {
         "total": 4,
@@ -150,19 +150,19 @@
         }
       },
       "2022": {
-        "total": 142,
+        "total": 143,
         "marks": {
-          "alterations": 72,
+          "alterations": 73,
           "research": 57,
           "researcher_integrity": 8,
           "system": 5
         },
         "domain": {
+          "BLS": 75,
+          "PHY": 49,
           "B/T": 117,
           "ENV": 32,
-          "PHY": 48,
           "HSC": 150,
-          "BLS": 72,
           "SOC": 12
         }
       },
@@ -202,17 +202,17 @@
         }
       },
       "2019": {
-        "total": 19,
+        "total": 20,
         "marks": {
+          "alterations": 15,
           "system": 1,
           "researcher_integrity": 3,
-          "alterations": 14,
           "supplemental": 1
         },
         "domain": {
+          "BLS": 7,
           "PHY": 3,
           "B/T": 8,
-          "BLS": 4,
           "HSC": 15,
           "ENV": 3,
           "SOC": 1
@@ -234,29 +234,29 @@
         }
       },
       "2017": {
-        "total": 9,
+        "total": 11,
         "marks": {
-          "alterations": 5,
+          "alterations": 7,
           "research": 2,
           "researcher_integrity": 2
         },
         "domain": {
-          "BLS": 17,
+          "BLS": 22,
+          "HSC": 6,
           "B/T": 1,
-          "HSC": 4,
           "ENV": 1,
           "PHY": 3
         }
       },
       "2016": {
-        "total": 2,
+        "total": 3,
         "marks": {
-          "alterations": 1,
+          "alterations": 2,
           "research": 1
         },
         "domain": {
-          "BLS": 5,
-          "HSC": 2
+          "BLS": 7,
+          "HSC": 4
         }
       },
       "2015": {
@@ -340,20 +340,20 @@
     },
     "notice_years": {
       "2026": {
-        "total": 49,
+        "total": 54,
         "marks": {
+          "alterations": 23,
           "system": 7,
-          "alterations": 18,
           "researcher_integrity": 10,
           "supplemental": 1,
           "research": 13
         },
         "domain": {
-          "PHY": 29,
-          "BLS": 21,
+          "BLS": 34,
+          "HSC": 45,
+          "PHY": 30,
           "ENV": 18,
           "B/T": 31,
-          "HSC": 41,
           "SOC": 4
         }
       },
@@ -574,14 +574,14 @@
       }
     },
     "collaborations": {
-      "Saudi Arabia": 136,
-      "India": 117,
-      "Pakistan": 51,
-      "China": 44,
-      "Egypt": 31,
+      "Saudi Arabia": 137,
+      "India": 118,
+      "Pakistan": 52,
+      "China": 45,
+      "Egypt": 32,
+      "Malaysia": 31,
       "United States": 27,
-      "Malaysia": 26,
-      "Australia": 23,
+      "Australia": 24,
       "South Korea": 21,
       "Iraq": 18,
       "Brazil": 16,
@@ -647,14 +647,14 @@
       "Cambodia": 1
     },
     "notice_collaborations": {
-      "Saudi Arabia": 136,
-      "India": 117,
-      "Pakistan": 51,
-      "China": 44,
-      "Egypt": 31,
+      "Saudi Arabia": 137,
+      "India": 118,
+      "Pakistan": 52,
+      "China": 45,
+      "Egypt": 32,
+      "Malaysia": 31,
       "United States": 27,
-      "Malaysia": 26,
-      "Australia": 23,
+      "Australia": 24,
       "South Korea": 21,
       "Iraq": 18,
       "Brazil": 16,

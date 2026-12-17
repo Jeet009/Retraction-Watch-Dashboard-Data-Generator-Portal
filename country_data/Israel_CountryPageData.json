@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Israel",
     "yearly_rates": {
+      "2017": 0.3041,
       "2022": 0.37,
       "2023": 0.1667,
       "2024": 0.1631,
@@ -12,7 +13,6 @@
       "2025": 0.037,
       "1998": 0.091,
       "2020": 0.1774,
-      "2017": 0.2534,
       "2007": 0.5201,
       "2018": 0.1938,
       "2016": 0.5173,
@@ -54,9 +54,10 @@
       "1996": 0.0933,
       "1998": 0.091
     },
-    "average_rate": 0.2439,
+    "average_rate": 0.2458,
     "yearly_retractions": {
       "2026": 1,
+      "2017": 6,
       "2022": 9,
       "2023": 4,
       "2024": 4,
@@ -67,7 +68,6 @@
       "2025": 1,
       "1998": 1,
       "2020": 4,
-      "2017": 5,
       "2007": 8,
       "2018": 4,
       "2016": 10,
@@ -91,7 +91,7 @@
       "2002": 1
     },
     "notice_yearly_retractions": {
-      "2026": 4,
+      "2026": 5,
       "2023": 4,
       "2025": 14,
       "2024": 11,
@@ -119,7 +119,7 @@
   },
   "domainwise_data": {
     "country": "Israel",
-    "total_retractions": 133,
+    "total_retractions": 134,
     "years": {
       "2026": {
         "total": 1,
@@ -235,15 +235,16 @@
         }
       },
       "2017": {
-        "total": 5,
+        "total": 6,
         "marks": {
+          "alterations": 2,
           "researcher_integrity": 2,
           "research": 1,
-          "alterations": 1,
           "system": 1
         },
         "domain": {
-          "BLS": 8,
+          "BLS": 11,
+          "PHY": 1,
           "HSC": 2,
           "ENV": 1
         }
@@ -510,17 +511,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 4,
+        "total": 5,
         "marks": {
           "supplemental": 1,
+          "alterations": 1,
           "research": 1,
           "researcher_integrity": 1,
           "system": 1
         },
         "domain": {
-          "PHY": 2,
+          "PHY": 3,
+          "BLS": 8,
           "B/T": 1,
-          "BLS": 5,
           "ENV": 1
         }
       },
@@ -808,9 +810,9 @@
       }
     },
     "collaborations": {
-      "United States": 26,
+      "United States": 27,
       "Italy": 10,
-      "India": 8,
+      "India": 9,
       "Germany": 8,
       "United Kingdom": 7,
       "Spain": 6,
@@ -851,9 +853,9 @@
       "Norway": 1
     },
     "notice_collaborations": {
-      "United States": 26,
+      "United States": 27,
       "Italy": 10,
-      "India": 8,
+      "India": 9,
       "Germany": 8,
       "United Kingdom": 7,
       "Spain": 6,

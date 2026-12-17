@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Czech Republic",
     "yearly_rates": {
+      "2012": 0.2669,
       "2022": 0.8972,
       "2020": 0.3098,
       "2023": 0.6006,
@@ -12,7 +13,6 @@
       "2019": 0.3079,
       "2010": 0.9137,
       "2000": 0.1501,
-      "2012": 0.2135,
       "2007": 0.306,
       "2008": 0.2874,
       "2017": 0.1604,
@@ -48,8 +48,9 @@
       "2007": 0.0765,
       "2003": 0.117
     },
-    "average_rate": 0.3325,
+    "average_rate": 0.3345,
     "yearly_retractions": {
+      "2012": 5,
       "2026": 1,
       "2022": 23,
       "2020": 8,
@@ -61,7 +62,6 @@
       "2019": 8,
       "2010": 15,
       "2000": 1,
-      "2012": 4,
       "2007": 4,
       "2008": 4,
       "2017": 4,
@@ -80,7 +80,7 @@
       "1997": 1
     },
     "notice_yearly_retractions": {
-      "2026": 11,
+      "2026": 12,
       "2025": 41,
       "2024": 12,
       "2023": 10,
@@ -102,7 +102,7 @@
   },
   "domainwise_data": {
     "country": "Czech Republic",
-    "total_retractions": 169,
+    "total_retractions": 170,
     "years": {
       "2026": {
         "total": 1,
@@ -309,15 +309,15 @@
         }
       },
       "2012": {
-        "total": 4,
+        "total": 5,
         "marks": {
-          "research": 2,
-          "alterations": 2
+          "alterations": 3,
+          "research": 2
         },
         "domain": {
-          "BLS": 4,
-          "PHY": 3,
-          "HSC": 2
+          "BLS": 6,
+          "HSC": 3,
+          "PHY": 3
         }
       },
       "2011": {
@@ -462,17 +462,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 11,
+        "total": 12,
         "marks": {
+          "alterations": 5,
           "system": 1,
           "researcher_integrity": 4,
-          "alterations": 4,
           "research": 2
         },
         "domain": {
+          "BLS": 9,
+          "HSC": 1,
           "ENV": 7,
           "PHY": 12,
-          "BLS": 7,
           "B/T": 5,
           "SOC": 1
         }
@@ -730,14 +731,15 @@
       "France": 8,
       "Spain": 7,
       "Malaysia": 7,
+      "Italy": 6,
       "Poland": 6,
       "Turkey": 5,
       "Uzbekistan": 5,
-      "Italy": 5,
       "Netherlands": 4,
       "South Africa": 4,
       "Denmark": 4,
       "Russia": 4,
+      "South Korea": 3,
       "Belgium": 3,
       "Canada": 3,
       "Bangladesh": 3,
@@ -747,7 +749,6 @@
       "Sweden": 3,
       "Singapore": 3,
       "Vietnam": 2,
-      "South Korea": 2,
       "Australia": 2,
       "Chile": 2,
       "Taiwan": 2,
@@ -790,14 +791,15 @@
       "France": 8,
       "Spain": 7,
       "Malaysia": 7,
+      "Italy": 6,
       "Poland": 6,
       "Turkey": 5,
       "Uzbekistan": 5,
-      "Italy": 5,
       "Netherlands": 4,
       "South Africa": 4,
       "Denmark": 4,
       "Russia": 4,
+      "South Korea": 3,
       "Belgium": 3,
       "Canada": 3,
       "Bangladesh": 3,
@@ -807,7 +809,6 @@
       "Sweden": 3,
       "Singapore": 3,
       "Vietnam": 2,
-      "South Korea": 2,
       "Australia": 2,
       "Chile": 2,
       "Taiwan": 2,
