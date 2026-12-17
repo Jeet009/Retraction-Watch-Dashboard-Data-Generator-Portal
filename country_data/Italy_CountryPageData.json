@@ -2,9 +2,9 @@
   "retraction_rate_data": {
     "country": "Italy",
     "yearly_rates": {
+      "2025": 0.0595,
       "2012": 0.7634,
       "2004": 0.4127,
-      "2025": 0.0535,
       "2014": 0.6819,
       "2022": 0.3886,
       "2015": 0.3869,
@@ -60,11 +60,11 @@
       "2003": 0.0952,
       "1998": 0.0742
     },
-    "average_rate": 0.3972,
+    "average_rate": 0.3976,
     "yearly_retractions": {
+      "2025": 10,
       "2012": 67,
       "2004": 23,
-      "2025": 9,
       "2026": 8,
       "2014": 66,
       "2022": 54,
@@ -99,7 +99,7 @@
       "1997": 2
     },
     "notice_yearly_retractions": {
-      "2026": 83,
+      "2026": 84,
       "2015": 43,
       "2025": 79,
       "2024": 119,
@@ -131,7 +131,7 @@
   },
   "domainwise_data": {
     "country": "Italy",
-    "total_retractions": 1041,
+    "total_retractions": 1042,
     "years": {
       "2026": {
         "total": 8,
@@ -150,19 +150,19 @@
         }
       },
       "2025": {
-        "total": 9,
+        "total": 10,
         "marks": {
+          "alterations": 3,
           "supplemental": 1,
           "research": 2,
-          "researcher_integrity": 4,
-          "alterations": 2
+          "researcher_integrity": 4
         },
         "domain": {
+          "BLS": 9,
           "PHY": 3,
           "HSC": 10,
           "B/T": 1,
-          "ENV": 2,
-          "BLS": 6
+          "ENV": 2
         }
       },
       "2024": {
@@ -662,16 +662,16 @@
     },
     "notice_years": {
       "2026": {
-        "total": 83,
+        "total": 84,
         "marks": {
-          "alterations": 40,
+          "alterations": 41,
           "supplemental": 4,
           "system": 7,
           "research": 13,
           "researcher_integrity": 19
         },
         "domain": {
-          "BLS": 105,
+          "BLS": 108,
           "HSC": 99,
           "PHY": 10,
           "B/T": 11,
@@ -1112,16 +1112,16 @@
       "China": 56,
       "Germany": 54,
       "Spain": 48,
-      "Saudi Arabia": 38,
+      "Saudi Arabia": 39,
       "India": 32,
       "Switzerland": 31,
       "Pakistan": 29,
       "Iran": 27,
       "Canada": 24,
       "Netherlands": 19,
+      "Egypt": 17,
       "Australia": 17,
       "Sweden": 17,
-      "Egypt": 16,
       "Greece": 16,
       "Japan": 15,
       "Denmark": 15,
@@ -1137,17 +1137,17 @@
       "Finland": 7,
       "Hong Kong": 7,
       "Vietnam": 7,
+      "Iraq": 6,
       "Czech Republic": 6,
       "South Korea": 6,
       "Bangladesh": 6,
       "Romania": 6,
       "Belgium": 6,
       "Austria": 6,
+      "United Arab Emirates": 5,
       "Tunisia": 5,
-      "Iraq": 5,
       "Ireland": 5,
       "South Africa": 4,
-      "United Arab Emirates": 4,
       "Chile": 4,
       "Norway": 4,
       "Qatar": 4,
@@ -1197,16 +1197,16 @@
       "China": 56,
       "Germany": 54,
       "Spain": 48,
-      "Saudi Arabia": 38,
+      "Saudi Arabia": 39,
       "India": 32,
       "Switzerland": 31,
       "Pakistan": 29,
       "Iran": 27,
       "Canada": 24,
       "Netherlands": 19,
+      "Egypt": 17,
       "Australia": 17,
       "Sweden": 17,
-      "Egypt": 16,
       "Greece": 16,
       "Japan": 15,
       "Denmark": 15,
@@ -1222,17 +1222,17 @@
       "Finland": 7,
       "Hong Kong": 7,
       "Vietnam": 7,
+      "Iraq": 6,
       "Czech Republic": 6,
       "South Korea": 6,
       "Bangladesh": 6,
       "Romania": 6,
       "Belgium": 6,
       "Austria": 6,
+      "United Arab Emirates": 5,
       "Tunisia": 5,
-      "Iraq": 5,
       "Ireland": 5,
       "South Africa": 4,
-      "United Arab Emirates": 4,
       "Chile": 4,
       "Norway": 4,
       "Qatar": 4,

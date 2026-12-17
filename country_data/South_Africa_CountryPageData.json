@@ -2,9 +2,9 @@
   "retraction_rate_data": {
     "country": "South Africa",
     "yearly_rates": {
+      "2024": 1.4043,
       "2025": 0.2252,
       "2021": 1.1579,
-      "2024": 1.3731,
       "2023": 1.3682,
       "2022": 0.9968,
       "2016": 0.4308,
@@ -49,12 +49,12 @@
       "2001": 0.1877,
       "2005": 0.1322
     },
-    "average_rate": 0.6194,
+    "average_rate": 0.6215,
     "yearly_retractions": {
+      "2024": 45,
       "2026": 4,
       "2025": 9,
       "2021": 35,
-      "2024": 44,
       "2023": 41,
       "2022": 31,
       "2016": 9,
@@ -80,7 +80,7 @@
       "2006": 1
     },
     "notice_yearly_retractions": {
-      "2026": 49,
+      "2026": 50,
       "2023": 19,
       "2025": 83,
       "2024": 25,
@@ -105,7 +105,7 @@
   },
   "domainwise_data": {
     "country": "South Africa",
-    "total_retractions": 299,
+    "total_retractions": 300,
     "years": {
       "2026": {
         "total": 4,
@@ -138,21 +138,21 @@
         }
       },
       "2024": {
-        "total": 44,
+        "total": 45,
         "marks": {
-          "alterations": 10,
+          "alterations": 11,
           "research": 20,
           "researcher_integrity": 6,
           "supplemental": 6,
           "system": 2
         },
         "domain": {
-          "B/T": 22,
+          "B/T": 23,
+          "ENV": 6,
+          "PHY": 49,
           "HSC": 11,
-          "PHY": 48,
           "SOC": 5,
-          "BLS": 4,
-          "ENV": 5
+          "BLS": 4
         }
       },
       "2023": {
@@ -498,22 +498,22 @@
     },
     "notice_years": {
       "2026": {
-        "total": 49,
+        "total": 50,
         "marks": {
+          "alterations": 21,
           "system": 6,
           "supplemental": 10,
           "researcher_integrity": 7,
-          "alterations": 20,
           "research": 6
         },
         "domain": {
+          "B/T": 21,
+          "ENV": 6,
+          "PHY": 52,
           "SOC": 18,
-          "PHY": 51,
           "HSC": 12,
-          "B/T": 20,
           "BLS": 18,
-          "HUM": 3,
-          "ENV": 5
+          "HUM": 3
         }
       },
       "2025": {
