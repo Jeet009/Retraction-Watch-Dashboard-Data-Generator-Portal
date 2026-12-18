@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Iran",
     "yearly_rates": {
+      "2014": 2.7789,
       "2023": 1.9921,
       "2022": 2.6882,
       "2021": 2.4745,
@@ -16,7 +17,6 @@
       "2013": 1.7371,
       "2007": 1.5364,
       "2019": 1.5869,
-      "2014": 2.7561,
       "2018": 1.9265,
       "2015": 3.1881,
       "2011": 3.0558,
@@ -52,8 +52,9 @@
       "2017": 1.2359,
       "2005": 0.2413
     },
-    "average_rate": 2.0429,
+    "average_rate": 2.0439,
     "yearly_retractions": {
+      "2014": 122,
       "2023": 141,
       "2022": 202,
       "2021": 185,
@@ -69,7 +70,6 @@
       "2013": 71,
       "2007": 23,
       "2019": 104,
-      "2014": 121,
       "2018": 111,
       "2015": 143,
       "2011": 119,
@@ -82,7 +82,7 @@
       "2005": 4
     },
     "notice_yearly_retractions": {
-      "2026": 132,
+      "2026": 133,
       "2024": 266,
       "2023": 205,
       "2021": 107,
@@ -109,7 +109,7 @@
   },
   "domainwise_data": {
     "country": "Iran",
-    "total_retractions": 2069,
+    "total_retractions": 2070,
     "years": {
       "2026": {
         "total": 5,
@@ -327,21 +327,21 @@
         }
       },
       "2014": {
-        "total": 121,
+        "total": 122,
         "marks": {
+          "research": 9,
           "alterations": 80,
-          "research": 8,
           "supplemental": 9,
           "researcher_integrity": 19,
           "system": 5
         },
         "domain": {
+          "HSC": 85,
+          "SOC": 7,
           "B/T": 32,
           "PHY": 110,
           "BLS": 83,
           "ENV": 11,
-          "HSC": 84,
-          "SOC": 5,
           "HUM": 1
         }
       },
@@ -543,21 +543,21 @@
     },
     "notice_years": {
       "2026": {
-        "total": 132,
+        "total": 133,
         "marks": {
-          "research": 54,
+          "research": 55,
           "researcher_integrity": 19,
           "alterations": 42,
           "supplemental": 4,
           "system": 13
         },
         "domain": {
-          "HSC": 90,
+          "HSC": 91,
+          "SOC": 28,
           "BLS": 73,
           "PHY": 110,
           "ENV": 19,
           "B/T": 46,
-          "SOC": 26,
           "HUM": 1
         }
       },

@@ -43,9 +43,9 @@
     },
     "average_rate": 0.534,
     "yearly_retractions": {
+      "2026": 5,
       "2022": 37,
       "2025": 10,
-      "2026": 4,
       "2024": 24,
       "2023": 26,
       "2021": 40,
@@ -65,7 +65,7 @@
       "1998": 1
     },
     "notice_yearly_retractions": {
-      "2026": 25,
+      "2026": 26,
       "2025": 48,
       "2024": 30,
       "2023": 32,
@@ -87,18 +87,20 @@
   },
   "domainwise_data": {
     "country": "Indonesia",
-    "total_retractions": 272,
+    "total_retractions": 273,
     "years": {
       "2026": {
-        "total": 4,
+        "total": 5,
         "marks": {
+          "alterations": 1,
           "researcher_integrity": 1,
           "research": 2,
           "system": 1
         },
         "domain": {
+          "HSC": 5,
+          "SOC": 1,
           "BLS": 1,
-          "HSC": 3,
           "B/T": 5,
           "PHY": 1,
           "ENV": 1,
@@ -372,20 +374,20 @@
     },
     "notice_years": {
       "2026": {
-        "total": 25,
+        "total": 26,
         "marks": {
-          "alterations": 10,
+          "alterations": 11,
           "research": 9,
           "system": 2,
           "researcher_integrity": 3,
           "supplemental": 1
         },
         "domain": {
+          "HSC": 15,
+          "SOC": 5,
           "BLS": 8,
           "ENV": 8,
           "PHY": 13,
-          "SOC": 4,
-          "HSC": 13,
           "B/T": 17,
           "HUM": 4
         }
@@ -665,6 +667,7 @@
       "Argentina": 3,
       "Brazil": 3,
       "France": 3,
+      "Poland": 2,
       "Hungary": 2,
       "Hong Kong": 2,
       "Czech Republic": 2,
@@ -676,7 +679,6 @@
       "Vietnam": 2,
       "Canada": 2,
       "Chile": 1,
-      "Poland": 1,
       "Sweden": 1,
       "Azerbaijan": 1,
       "Belgium": 1,
@@ -732,6 +734,7 @@
       "Argentina": 3,
       "Brazil": 3,
       "France": 3,
+      "Poland": 2,
       "Hungary": 2,
       "Hong Kong": 2,
       "Czech Republic": 2,
@@ -743,7 +746,6 @@
       "Vietnam": 2,
       "Canada": 2,
       "Chile": 1,
-      "Poland": 1,
       "Sweden": 1,
       "Azerbaijan": 1,
       "Belgium": 1,

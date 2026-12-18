@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Israel",
     "yearly_rates": {
+      "2025": 0.074,
       "2017": 0.3041,
       "2022": 0.37,
       "2023": 0.1667,
@@ -10,7 +11,6 @@
       "2011": 0.4238,
       "2012": 0.347,
       "2013": 0.4039,
-      "2025": 0.037,
       "1998": 0.091,
       "2020": 0.1774,
       "2007": 0.5201,
@@ -54,8 +54,9 @@
       "1996": 0.0933,
       "1998": 0.091
     },
-    "average_rate": 0.2458,
+    "average_rate": 0.2477,
     "yearly_retractions": {
+      "2025": 2,
       "2026": 1,
       "2017": 6,
       "2022": 9,
@@ -65,7 +66,6 @@
       "2011": 7,
       "2012": 6,
       "2013": 7,
-      "2025": 1,
       "1998": 1,
       "2020": 4,
       "2007": 8,
@@ -91,7 +91,7 @@
       "2002": 1
     },
     "notice_yearly_retractions": {
-      "2026": 5,
+      "2026": 6,
       "2023": 4,
       "2025": 14,
       "2024": 11,
@@ -119,7 +119,7 @@
   },
   "domainwise_data": {
     "country": "Israel",
-    "total_retractions": 134,
+    "total_retractions": 135,
     "years": {
       "2026": {
         "total": 1,
@@ -131,11 +131,13 @@
         }
       },
       "2025": {
-        "total": 1,
+        "total": 2,
         "marks": {
-          "alterations": 1
+          "alterations": 2
         },
         "domain": {
+          "BLS": 1,
+          "HSC": 2,
           "B/T": 1,
           "SOC": 2
         }
@@ -511,17 +513,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 5,
+        "total": 6,
         "marks": {
+          "alterations": 2,
           "supplemental": 1,
-          "alterations": 1,
           "research": 1,
           "researcher_integrity": 1,
           "system": 1
         },
         "domain": {
+          "BLS": 9,
+          "HSC": 2,
           "PHY": 3,
-          "BLS": 8,
           "B/T": 1,
           "ENV": 1
         }
