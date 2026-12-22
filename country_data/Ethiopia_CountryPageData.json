@@ -2,12 +2,12 @@
   "retraction_rate_data": {
     "country": "Ethiopia",
     "yearly_rates": {
+      "2024": 2.0435,
       "2023": 5.1446,
       "2022": 28.1328,
       "2025": 1.0212,
       "2021": 12.6074,
       "2020": 2.1328,
-      "2024": 1.9617,
       "2018": 1.4053,
       "2014": 1.1105,
       "2019": 1.3109,
@@ -32,15 +32,15 @@
       "2016": 0.9465,
       "2004": 2.6882
     },
-    "average_rate": 6.213,
+    "average_rate": 6.2242,
     "yearly_retractions": {
+      "2024": 25,
       "2026": 1,
       "2023": 53,
       "2022": 317,
       "2025": 14,
       "2021": 110,
       "2020": 14,
-      "2024": 24,
       "2018": 5,
       "2014": 2,
       "2019": 6,
@@ -51,7 +51,7 @@
       "2003": 1
     },
     "notice_yearly_retractions": {
-      "2026": 34,
+      "2026": 35,
       "2025": 45,
       "2024": 88,
       "2023": 342,
@@ -69,7 +69,7 @@
   },
   "domainwise_data": {
     "country": "Ethiopia",
-    "total_retractions": 557,
+    "total_retractions": 558,
     "years": {
       "2026": {
         "total": 1,
@@ -99,18 +99,18 @@
         }
       },
       "2024": {
-        "total": 24,
+        "total": 25,
         "marks": {
+          "researcher_integrity": 6,
           "alterations": 11,
           "research": 7,
-          "researcher_integrity": 5,
           "supplemental": 1
         },
         "domain": {
-          "B/T": 13,
+          "B/T": 14,
+          "ENV": 8,
+          "PHY": 27,
           "HSC": 21,
-          "PHY": 25,
-          "ENV": 7,
           "BLS": 4,
           "SOC": 3
         }
@@ -291,18 +291,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 34,
+        "total": 35,
         "marks": {
+          "researcher_integrity": 6,
           "research": 12,
           "alterations": 16,
-          "researcher_integrity": 5,
           "system": 1
         },
         "domain": {
-          "B/T": 13,
+          "B/T": 14,
+          "ENV": 11,
+          "PHY": 28,
           "SOC": 11,
-          "PHY": 26,
-          "ENV": 10,
           "BLS": 7,
           "HSC": 31
         }
@@ -494,7 +494,7 @@
       }
     },
     "collaborations": {
-      "India": 403,
+      "India": 404,
       "Saudi Arabia": 127,
       "China": 35,
       "Iraq": 33,
@@ -508,6 +508,7 @@
       "Peru": 8,
       "Russia": 7,
       "Australia": 7,
+      "Jordan": 6,
       "Kazakhstan": 6,
       "Belgium": 6,
       "Norway": 5,
@@ -515,12 +516,12 @@
       "Spain": 5,
       "Germany": 5,
       "Indonesia": 5,
-      "Jordan": 5,
       "Canada": 4,
       "Malaysia": 4,
       "Nigeria": 4,
       "Kuwait": 4,
       "United Arab Emirates": 4,
+      "Cameroon": 3,
       "Ghana": 3,
       "Morocco": 3,
       "Nepal": 2,
@@ -529,7 +530,6 @@
       "Lebanon": 2,
       "Kenya": 2,
       "Zambia": 2,
-      "Cameroon": 2,
       "Bangladesh": 2,
       "Philippines": 2,
       "Japan": 2,
@@ -537,6 +537,7 @@
       "Austria": 2,
       "Finland": 2,
       "Sweden": 2,
+      "Afghanistan": 1,
       "Slovakia": 1,
       "Hong Kong": 1,
       "Mexico": 1,
@@ -573,7 +574,7 @@
       "Netherlands": 1
     },
     "notice_collaborations": {
-      "India": 403,
+      "India": 404,
       "Saudi Arabia": 127,
       "China": 35,
       "Iraq": 33,
@@ -587,6 +588,7 @@
       "Peru": 8,
       "Russia": 7,
       "Australia": 7,
+      "Jordan": 6,
       "Kazakhstan": 6,
       "Belgium": 6,
       "Norway": 5,
@@ -594,12 +596,12 @@
       "Spain": 5,
       "Germany": 5,
       "Indonesia": 5,
-      "Jordan": 5,
       "Canada": 4,
       "Malaysia": 4,
       "Nigeria": 4,
       "Kuwait": 4,
       "United Arab Emirates": 4,
+      "Cameroon": 3,
       "Ghana": 3,
       "Morocco": 3,
       "Nepal": 2,
@@ -608,7 +610,6 @@
       "Lebanon": 2,
       "Kenya": 2,
       "Zambia": 2,
-      "Cameroon": 2,
       "Bangladesh": 2,
       "Philippines": 2,
       "Japan": 2,
@@ -616,6 +617,7 @@
       "Austria": 2,
       "Finland": 2,
       "Sweden": 2,
+      "Afghanistan": 1,
       "Slovakia": 1,
       "Hong Kong": 1,
       "Mexico": 1,

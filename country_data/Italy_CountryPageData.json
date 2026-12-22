@@ -5,6 +5,7 @@
       "2025": 0.0595,
       "2012": 0.7634,
       "2004": 0.4127,
+      "2023": 0.2956,
       "2014": 0.6819,
       "2022": 0.3886,
       "2015": 0.3869,
@@ -18,7 +19,6 @@
       "2016": 0.4666,
       "2019": 0.4,
       "2000": 0.1394,
-      "2023": 0.2884,
       "2003": 0.2094,
       "2017": 0.7594,
       "2010": 0.6778,
@@ -60,11 +60,12 @@
       "2003": 0.0952,
       "1998": 0.0742
     },
-    "average_rate": 0.3976,
+    "average_rate": 0.398,
     "yearly_retractions": {
       "2025": 10,
       "2012": 67,
       "2004": 23,
+      "2023": 41,
       "2026": 8,
       "2014": 66,
       "2022": 54,
@@ -79,7 +80,6 @@
       "2016": 48,
       "2019": 47,
       "2000": 6,
-      "2023": 40,
       "2003": 11,
       "2017": 81,
       "2010": 53,
@@ -99,7 +99,7 @@
       "1997": 2
     },
     "notice_yearly_retractions": {
-      "2026": 84,
+      "2026": 85,
       "2015": 43,
       "2025": 79,
       "2024": 119,
@@ -131,7 +131,7 @@
   },
   "domainwise_data": {
     "country": "Italy",
-    "total_retractions": 1042,
+    "total_retractions": 1043,
     "years": {
       "2026": {
         "total": 8,
@@ -184,17 +184,17 @@
         }
       },
       "2023": {
-        "total": 40,
+        "total": 41,
         "marks": {
-          "research": 7,
+          "research": 8,
           "alterations": 9,
           "researcher_integrity": 17,
           "system": 5,
           "supplemental": 2
         },
         "domain": {
-          "BLS": 37,
-          "HSC": 53,
+          "BLS": 40,
+          "HSC": 55,
           "ENV": 4,
           "SOC": 2,
           "B/T": 13,
@@ -662,17 +662,17 @@
     },
     "notice_years": {
       "2026": {
-        "total": 84,
+        "total": 85,
         "marks": {
           "alterations": 41,
           "supplemental": 4,
+          "research": 14,
           "system": 7,
-          "research": 13,
           "researcher_integrity": 19
         },
         "domain": {
-          "BLS": 108,
-          "HSC": 99,
+          "BLS": 111,
+          "HSC": 101,
           "PHY": 10,
           "B/T": 11,
           "ENV": 8,
@@ -1110,7 +1110,7 @@
       "United Kingdom": 88,
       "France": 68,
       "China": 56,
-      "Germany": 54,
+      "Germany": 55,
       "Spain": 48,
       "Saudi Arabia": 39,
       "India": 32,
@@ -1195,7 +1195,7 @@
       "United Kingdom": 88,
       "France": 68,
       "China": 56,
-      "Germany": 54,
+      "Germany": 55,
       "Spain": 48,
       "Saudi Arabia": 39,
       "India": 32,
