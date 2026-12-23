@@ -2,11 +2,11 @@
   "retraction_rate_data": {
     "country": "Australia",
     "yearly_rates": {
+      "2021": 0.6308,
       "2016": 0.5254,
       "2023": 0.6199,
       "2017": 0.2984,
       "2020": 0.6796,
-      "2021": 0.6217,
       "2024": 0.255,
       "2019": 0.4307,
       "2014": 0.4801,
@@ -58,14 +58,14 @@
       "2005": 0.0701,
       "1998": 0.037
     },
-    "average_rate": 0.4182,
+    "average_rate": 0.4187,
     "yearly_retractions": {
+      "2021": 70,
       "2016": 46,
       "2023": 64,
       "2017": 27,
       "2020": 71,
       "2026": 5,
-      "2021": 69,
       "2024": 28,
       "2019": 43,
       "2014": 39,
@@ -98,7 +98,7 @@
       "1990": 1
     },
     "notice_yearly_retractions": {
-      "2026": 61,
+      "2026": 62,
       "2025": 83,
       "2024": 78,
       "2023": 102,
@@ -130,7 +130,7 @@
   },
   "domainwise_data": {
     "country": "Australia",
-    "total_retractions": 851,
+    "total_retractions": 852,
     "years": {
       "2026": {
         "total": 5,
@@ -219,20 +219,20 @@
         }
       },
       "2021": {
-        "total": 69,
+        "total": 70,
         "marks": {
+          "researcher_integrity": 10,
           "alterations": 27,
-          "researcher_integrity": 9,
           "research": 26,
           "supplemental": 3,
           "system": 4
         },
         "domain": {
-          "B/T": 36,
+          "B/T": 37,
+          "HSC": 68,
           "BLS": 38,
           "ENV": 12,
           "PHY": 16,
-          "HSC": 65,
           "SOC": 11,
           "HUM": 6
         }
@@ -680,21 +680,21 @@
     },
     "notice_years": {
       "2026": {
-        "total": 61,
+        "total": 62,
         "marks": {
+          "researcher_integrity": 18,
           "alterations": 24,
-          "researcher_integrity": 17,
           "supplemental": 3,
           "system": 4,
           "research": 13
         },
         "domain": {
+          "B/T": 23,
+          "HSC": 51,
           "BLS": 55,
-          "HSC": 48,
           "SOC": 4,
           "ENV": 21,
           "PHY": 21,
-          "B/T": 22,
           "HUM": 1
         }
       },
@@ -1126,8 +1126,8 @@
     "collaborations": {
       "China": 192,
       "United States": 123,
-      "United Kingdom": 76,
-      "India": 76,
+      "India": 77,
+      "United Kingdom": 77,
       "Saudi Arabia": 51,
       "Pakistan": 40,
       "Malaysia": 38,
@@ -1146,14 +1146,14 @@
       "Egypt": 17,
       "Spain": 15,
       "Vietnam": 14,
+      "Turkey": 12,
       "Hong Kong": 12,
+      "Taiwan": 11,
       "Russia": 11,
-      "Turkey": 11,
-      "Taiwan": 10,
+      "Singapore": 10,
       "United Arab Emirates": 10,
       "Chile": 10,
       "Switzerland": 9,
-      "Singapore": 9,
       "South Africa": 9,
       "Brazil": 8,
       "Austria": 8,
@@ -1175,6 +1175,7 @@
       "Greece": 3,
       "Qatar": 3,
       "Macau": 3,
+      "Jordan": 2,
       "Argentina": 2,
       "Sri Lanka": 2,
       "Guyana": 2,
@@ -1190,7 +1191,6 @@
       "Somalia": 1,
       "Azerbaijan": 1,
       "Morocco": 1,
-      "Jordan": 1,
       "Cayman Islands": 1,
       "Kazakhstan": 1,
       "Armenia": 1,
@@ -1211,8 +1211,8 @@
     "notice_collaborations": {
       "China": 192,
       "United States": 123,
-      "United Kingdom": 76,
-      "India": 76,
+      "India": 77,
+      "United Kingdom": 77,
       "Saudi Arabia": 51,
       "Pakistan": 40,
       "Malaysia": 38,
@@ -1231,14 +1231,14 @@
       "Egypt": 17,
       "Spain": 15,
       "Vietnam": 14,
+      "Turkey": 12,
       "Hong Kong": 12,
+      "Taiwan": 11,
       "Russia": 11,
-      "Turkey": 11,
-      "Taiwan": 10,
+      "Singapore": 10,
       "United Arab Emirates": 10,
       "Chile": 10,
       "Switzerland": 9,
-      "Singapore": 9,
       "South Africa": 9,
       "Brazil": 8,
       "Austria": 8,
@@ -1260,6 +1260,7 @@
       "Greece": 3,
       "Qatar": 3,
       "Macau": 3,
+      "Jordan": 2,
       "Argentina": 2,
       "Sri Lanka": 2,
       "Guyana": 2,
@@ -1275,7 +1276,6 @@
       "Somalia": 1,
       "Azerbaijan": 1,
       "Morocco": 1,
-      "Jordan": 1,
       "Cayman Islands": 1,
       "Kazakhstan": 1,
       "Armenia": 1,

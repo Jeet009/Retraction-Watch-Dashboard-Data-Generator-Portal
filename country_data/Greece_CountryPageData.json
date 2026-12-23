@@ -2,13 +2,13 @@
   "retraction_rate_data": {
     "country": "Greece",
     "yearly_rates": {
+      "2022": 0.3748,
       "2025": 0.0677,
       "2006": 0.5763,
       "2016": 0.744,
       "2020": 0.6756,
       "2023": 0.6638,
       "2018": 0.9324,
-      "2022": 0.3332,
       "2014": 0.6379,
       "2024": 0.0809,
       "2021": 0.5052,
@@ -52,8 +52,9 @@
       "2011": 0.2403,
       "2015": 0.2329
     },
-    "average_rate": 0.4598,
+    "average_rate": 0.462,
     "yearly_retractions": {
+      "2022": 9,
       "2026": 1,
       "2025": 2,
       "2006": 8,
@@ -61,7 +62,6 @@
       "2020": 14,
       "2023": 16,
       "2018": 17,
-      "2022": 8,
       "2014": 11,
       "2024": 2,
       "2021": 12,
@@ -82,7 +82,7 @@
       "2000": 2
     },
     "notice_yearly_retractions": {
-      "2026": 7,
+      "2026": 8,
       "2025": 16,
       "2018": 8,
       "2024": 10,
@@ -109,7 +109,7 @@
   },
   "domainwise_data": {
     "country": "Greece",
-    "total_retractions": 211,
+    "total_retractions": 212,
     "years": {
       "2026": {
         "total": 1,
@@ -159,19 +159,20 @@
         }
       },
       "2022": {
-        "total": 8,
+        "total": 9,
         "marks": {
-          "researcher_integrity": 2,
+          "researcher_integrity": 3,
           "alterations": 4,
           "supplemental": 1,
           "research": 1
         },
         "domain": {
+          "BLS": 3,
+          "ENV": 1,
+          "PHY": 6,
           "HSC": 7,
           "HUM": 1,
-          "B/T": 2,
-          "PHY": 5,
-          "BLS": 1
+          "B/T": 2
         }
       },
       "2021": {
@@ -479,19 +480,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 7,
+        "total": 8,
         "marks": {
+          "researcher_integrity": 2,
           "system": 1,
           "research": 3,
-          "alterations": 2,
-          "researcher_integrity": 1
+          "alterations": 2
         },
         "domain": {
-          "PHY": 2,
+          "BLS": 7,
+          "ENV": 2,
+          "PHY": 3,
           "B/T": 4,
-          "BLS": 5,
-          "HSC": 9,
-          "ENV": 1
+          "HSC": 9
         }
       },
       "2025": {
@@ -812,22 +813,23 @@
     },
     "collaborations": {
       "United States": 32,
-      "China": 19,
+      "China": 20,
       "Iran": 17,
       "Italy": 16,
       "United Kingdom": 15,
-      "Pakistan": 11,
+      "Pakistan": 12,
+      "Saudi Arabia": 8,
       "Spain": 8,
       "Denmark": 8,
-      "Saudi Arabia": 7,
       "Turkey": 7,
+      "Germany": 6,
       "India": 6,
-      "Germany": 5,
+      "Egypt": 5,
       "Japan": 5,
-      "Egypt": 4,
       "Cyprus": 4,
       "France": 4,
       "Poland": 4,
+      "South Korea": 3,
       "Brazil": 3,
       "Lebanon": 3,
       "Thailand": 3,
@@ -835,8 +837,8 @@
       "Serbia": 3,
       "Switzerland": 3,
       "Netherlands": 3,
+      "Qatar": 2,
       "United Arab Emirates": 2,
-      "South Korea": 2,
       "Russia": 2,
       "Libya": 2,
       "Tunisia": 2,
@@ -848,9 +850,9 @@
       "Romania": 2,
       "Colombia": 2,
       "Mexico": 2,
+      "Slovakia": 1,
       "Hong Kong": 1,
       "Macau": 1,
-      "Qatar": 1,
       "Kazakhstan": 1,
       "Iraq": 1,
       "Ecuador": 1,
@@ -868,22 +870,23 @@
     },
     "notice_collaborations": {
       "United States": 32,
-      "China": 19,
+      "China": 20,
       "Iran": 17,
       "Italy": 16,
       "United Kingdom": 15,
-      "Pakistan": 11,
+      "Pakistan": 12,
+      "Saudi Arabia": 8,
       "Spain": 8,
       "Denmark": 8,
-      "Saudi Arabia": 7,
       "Turkey": 7,
+      "Germany": 6,
       "India": 6,
-      "Germany": 5,
+      "Egypt": 5,
       "Japan": 5,
-      "Egypt": 4,
       "Cyprus": 4,
       "France": 4,
       "Poland": 4,
+      "South Korea": 3,
       "Brazil": 3,
       "Lebanon": 3,
       "Thailand": 3,
@@ -891,8 +894,8 @@
       "Serbia": 3,
       "Switzerland": 3,
       "Netherlands": 3,
+      "Qatar": 2,
       "United Arab Emirates": 2,
-      "South Korea": 2,
       "Russia": 2,
       "Libya": 2,
       "Tunisia": 2,
@@ -904,9 +907,9 @@
       "Romania": 2,
       "Colombia": 2,
       "Mexico": 2,
+      "Slovakia": 1,
       "Hong Kong": 1,
       "Macau": 1,
-      "Qatar": 1,
       "Kazakhstan": 1,
       "Iraq": 1,
       "Ecuador": 1,

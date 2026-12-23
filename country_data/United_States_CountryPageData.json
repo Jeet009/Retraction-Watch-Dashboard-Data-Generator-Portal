@@ -2,6 +2,9 @@
   "retraction_rate_data": {
     "country": "United States",
     "yearly_rates": {
+      "2018": 0.5005,
+      "2021": 0.4992,
+      "2020": 0.571,
       "2017": 0.472,
       "2016": 0.469,
       "2025": 0.0987,
@@ -12,15 +15,12 @@
       "2012": 0.5615,
       "2014": 0.518,
       "2024": 0.2169,
-      "2020": 0.5694,
       "2015": 0.481,
       "2022": 0.4657,
       "2013": 0.5293,
-      "2018": 0.4972,
       "2006": 0.438,
       "2007": 0.4243,
       "2004": 0.3515,
-      "2021": 0.4977,
       "2008": 0.4727,
       "2010": 0.5569,
       "2001": 0.2552,
@@ -34,7 +34,7 @@
       "1996": 0.0651
     },
     "notice_yearly_rates": {
-      "2025": 0.4947,
+      "2025": 0.496,
       "2024": 0.7418,
       "2023": 0.8297,
       "2017": 0.4937,
@@ -65,8 +65,12 @@
       "2000": 0.0421,
       "1999": 0.0522
     },
-    "average_rate": 0.3984,
+    "average_rate": 0.3987,
     "yearly_retractions": {
+      "2018": 306,
+      "2021": 328,
+      "2020": 362,
+      "1975": 1,
       "2017": 282,
       "2016": 275,
       "2025": 74,
@@ -74,19 +78,16 @@
       "2005": 167,
       "2011": 321,
       "2019": 345,
-      "2026": 58,
+      "2026": 61,
       "2012": 311,
       "2014": 295,
       "2024": 138,
-      "2020": 361,
       "2015": 278,
       "2022": 292,
       "2013": 299,
-      "2018": 304,
       "2006": 209,
       "2007": 199,
       "2004": 152,
-      "2021": 327,
       "2008": 224,
       "2010": 290,
       "2001": 91,
@@ -126,8 +127,8 @@
       "1959": 1
     },
     "notice_yearly_retractions": {
-      "2026": 346,
-      "2025": 371,
+      "2026": 353,
+      "2025": 372,
       "2024": 472,
       "2023": 507,
       "2017": 295,
@@ -185,24 +186,24 @@
   },
   "domainwise_data": {
     "country": "United States",
-    "total_retractions": 6447,
+    "total_retractions": 6455,
     "years": {
       "2026": {
-        "total": 58,
+        "total": 61,
         "marks": {
           "research": 8,
           "system": 18,
           "supplemental": 6,
-          "alterations": 22,
+          "alterations": 25,
           "researcher_integrity": 4
         },
         "domain": {
           "ENV": 7,
-          "PHY": 26,
+          "PHY": 28,
           "SOC": 14,
-          "HSC": 57,
+          "HSC": 58,
           "B/T": 17,
-          "BLS": 6,
+          "BLS": 7,
           "HUM": 1
         }
       },
@@ -283,18 +284,18 @@
         }
       },
       "2021": {
-        "total": 327,
+        "total": 328,
         "marks": {
-          "alterations": 115,
+          "alterations": 116,
           "system": 25,
           "researcher_integrity": 79,
           "research": 102,
           "supplemental": 6
         },
         "domain": {
-          "BLS": 289,
-          "HSC": 315,
-          "B/T": 120,
+          "B/T": 121,
+          "BLS": 292,
+          "HSC": 316,
           "ENV": 17,
           "PHY": 93,
           "SOC": 41,
@@ -302,19 +303,19 @@
         }
       },
       "2020": {
-        "total": 361,
+        "total": 362,
         "marks": {
+          "researcher_integrity": 75,
           "alterations": 125,
-          "researcher_integrity": 74,
           "system": 33,
           "research": 100,
           "supplemental": 29
         },
         "domain": {
-          "BLS": 323,
+          "BLS": 324,
+          "ENV": 30,
+          "PHY": 110,
           "HSC": 322,
-          "ENV": 29,
-          "PHY": 109,
           "B/T": 82,
           "SOC": 53,
           "HUM": 9
@@ -340,19 +341,19 @@
         }
       },
       "2018": {
-        "total": 304,
+        "total": 306,
         "marks": {
+          "research": 115,
+          "researcher_integrity": 56,
           "alterations": 97,
-          "research": 114,
-          "researcher_integrity": 55,
           "supplemental": 15,
           "system": 23
         },
         "domain": {
-          "BLS": 318,
+          "BLS": 322,
+          "ENV": 12,
           "HSC": 221,
           "PHY": 97,
-          "ENV": 10,
           "B/T": 61,
           "SOC": 55,
           "HUM": 5
@@ -1013,6 +1014,15 @@
           "HSC": 3
         }
       },
+      "1975": {
+        "total": 1,
+        "marks": {
+          "research": 1
+        },
+        "domain": {
+          "BLS": 2
+        }
+      },
       "1973": {
         "total": 1,
         "marks": {
@@ -1079,35 +1089,35 @@
     },
     "notice_years": {
       "2026": {
-        "total": 346,
+        "total": 353,
         "marks": {
-          "research": 78,
-          "alterations": 184,
-          "researcher_integrity": 47,
+          "research": 79,
+          "alterations": 188,
+          "researcher_integrity": 49,
           "system": 26,
           "supplemental": 11
         },
         "domain": {
-          "BLS": 403,
-          "HSC": 319,
+          "BLS": 412,
+          "B/T": 96,
+          "HSC": 321,
+          "ENV": 43,
+          "PHY": 122,
           "SOC": 39,
-          "ENV": 40,
-          "PHY": 119,
-          "HUM": 5,
-          "B/T": 95
+          "HUM": 5
         }
       },
       "2025": {
-        "total": 371,
+        "total": 372,
         "marks": {
+          "research": 83,
           "alterations": 209,
           "researcher_integrity": 56,
-          "research": 82,
           "system": 15,
           "supplemental": 9
         },
         "domain": {
-          "BLS": 558,
+          "BLS": 560,
           "HSC": 295,
           "B/T": 155,
           "PHY": 111,
@@ -1912,31 +1922,31 @@
       }
     },
     "collaborations": {
-      "China": 870,
+      "China": 873,
       "India": 275,
       "United Kingdom": 237,
-      "Germany": 205,
+      "Germany": 207,
       "Canada": 189,
-      "Saudi Arabia": 174,
+      "Saudi Arabia": 175,
       "Italy": 170,
       "Japan": 167,
       "Australia": 123,
       "Iran": 113,
       "France": 109,
+      "Pakistan": 108,
       "South Korea": 108,
-      "Pakistan": 107,
       "Netherlands": 106,
       "Spain": 101,
-      "Egypt": 88,
+      "Egypt": 89,
       "Taiwan": 77,
-      "Sweden": 63,
+      "Sweden": 64,
       "Switzerland": 63,
       "Turkey": 39,
       "Singapore": 39,
       "Denmark": 37,
       "Russia": 36,
+      "South Africa": 35,
       "Brazil": 35,
-      "South Africa": 34,
       "Malaysia": 33,
       "Belgium": 33,
       "Iraq": 32,
@@ -2048,31 +2058,31 @@
       "Burkina Faso": 1
     },
     "notice_collaborations": {
-      "China": 870,
+      "China": 873,
       "India": 275,
       "United Kingdom": 237,
-      "Germany": 205,
+      "Germany": 207,
       "Canada": 189,
-      "Saudi Arabia": 174,
+      "Saudi Arabia": 175,
       "Italy": 170,
       "Japan": 167,
       "Australia": 123,
       "Iran": 113,
       "France": 109,
+      "Pakistan": 108,
       "South Korea": 108,
-      "Pakistan": 107,
       "Netherlands": 106,
       "Spain": 101,
-      "Egypt": 88,
+      "Egypt": 89,
       "Taiwan": 77,
-      "Sweden": 63,
+      "Sweden": 64,
       "Switzerland": 63,
       "Turkey": 39,
       "Singapore": 39,
       "Denmark": 37,
       "Russia": 36,
+      "South Africa": 35,
       "Brazil": 35,
-      "South Africa": 34,
       "Malaysia": 33,
       "Belgium": 33,
       "Iraq": 32,

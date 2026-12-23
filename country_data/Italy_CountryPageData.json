@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Italy",
     "yearly_rates": {
+      "2018": 0.544,
       "2025": 0.0595,
       "2012": 0.7634,
       "2004": 0.4127,
@@ -23,7 +24,6 @@
       "2017": 0.7594,
       "2010": 0.6778,
       "1999": 0.0976,
-      "2018": 0.5349,
       "2008": 0.403,
       "2005": 0.1978,
       "1998": 0.0742,
@@ -60,8 +60,9 @@
       "2003": 0.0952,
       "1998": 0.0742
     },
-    "average_rate": 0.398,
+    "average_rate": 0.3983,
     "yearly_retractions": {
+      "2018": 60,
       "2025": 10,
       "2012": 67,
       "2004": 23,
@@ -84,7 +85,6 @@
       "2017": 81,
       "2010": 53,
       "1999": 4,
-      "2018": 59,
       "2008": 29,
       "2005": 12,
       "1998": 3,
@@ -99,7 +99,7 @@
       "1997": 2
     },
     "notice_yearly_retractions": {
-      "2026": 85,
+      "2026": 86,
       "2015": 43,
       "2025": 79,
       "2024": 119,
@@ -131,7 +131,7 @@
   },
   "domainwise_data": {
     "country": "Italy",
-    "total_retractions": 1043,
+    "total_retractions": 1044,
     "years": {
       "2026": {
         "total": 8,
@@ -277,18 +277,18 @@
         }
       },
       "2018": {
-        "total": 59,
+        "total": 60,
         "marks": {
-          "alterations": 20,
+          "alterations": 21,
           "research": 13,
           "researcher_integrity": 8,
           "system": 13,
           "supplemental": 5
         },
         "domain": {
-          "BLS": 51,
+          "BLS": 52,
+          "HSC": 31,
           "PHY": 20,
-          "HSC": 29,
           "B/T": 13,
           "SOC": 5,
           "HUM": 2
@@ -662,17 +662,17 @@
     },
     "notice_years": {
       "2026": {
-        "total": 85,
+        "total": 86,
         "marks": {
-          "alterations": 41,
+          "alterations": 42,
           "supplemental": 4,
           "research": 14,
           "system": 7,
           "researcher_integrity": 19
         },
         "domain": {
-          "BLS": 111,
-          "HSC": 101,
+          "BLS": 112,
+          "HSC": 103,
           "PHY": 10,
           "B/T": 11,
           "ENV": 8,

@@ -2,10 +2,10 @@
   "retraction_rate_data": {
     "country": "South Africa",
     "yearly_rates": {
+      "2021": 1.1909,
+      "2023": 1.4016,
       "2024": 1.4043,
       "2025": 0.2252,
-      "2021": 1.1579,
-      "2023": 1.3682,
       "2022": 0.9968,
       "2016": 0.4308,
       "2020": 0.5243,
@@ -49,13 +49,13 @@
       "2001": 0.1877,
       "2005": 0.1322
     },
-    "average_rate": 0.6215,
+    "average_rate": 0.6257,
     "yearly_retractions": {
+      "2021": 36,
+      "2023": 42,
       "2024": 45,
       "2026": 4,
       "2025": 9,
-      "2021": 35,
-      "2023": 41,
       "2022": 31,
       "2016": 9,
       "2020": 15,
@@ -80,7 +80,7 @@
       "2006": 1
     },
     "notice_yearly_retractions": {
-      "2026": 50,
+      "2026": 52,
       "2023": 19,
       "2025": 83,
       "2024": 25,
@@ -105,7 +105,7 @@
   },
   "domainwise_data": {
     "country": "South Africa",
-    "total_retractions": 300,
+    "total_retractions": 302,
     "years": {
       "2026": {
         "total": 4,
@@ -156,20 +156,20 @@
         }
       },
       "2023": {
-        "total": 41,
+        "total": 42,
         "marks": {
+          "research": 7,
           "alterations": 23,
           "supplemental": 4,
-          "research": 6,
           "researcher_integrity": 6,
           "system": 2
         },
         "domain": {
-          "PHY": 47,
-          "BLS": 15,
+          "BLS": 16,
+          "HSC": 11,
+          "PHY": 48,
           "ENV": 5,
           "B/T": 16,
-          "HSC": 10,
           "SOC": 4
         }
       },
@@ -191,20 +191,20 @@
         }
       },
       "2021": {
-        "total": 35,
+        "total": 36,
         "marks": {
+          "alterations": 17,
           "research": 6,
           "researcher_integrity": 9,
-          "alterations": 16,
           "supplemental": 1,
           "system": 3
         },
         "domain": {
-          "B/T": 20,
+          "B/T": 21,
+          "BLS": 17,
+          "HSC": 21,
           "PHY": 25,
-          "HSC": 20,
           "SOC": 6,
-          "BLS": 14,
           "HUM": 1,
           "ENV": 3
         }
@@ -498,21 +498,21 @@
     },
     "notice_years": {
       "2026": {
-        "total": 50,
+        "total": 52,
         "marks": {
-          "alterations": 21,
+          "alterations": 22,
+          "research": 7,
           "system": 6,
           "supplemental": 10,
-          "researcher_integrity": 7,
-          "research": 6
+          "researcher_integrity": 7
         },
         "domain": {
-          "B/T": 21,
+          "B/T": 22,
+          "BLS": 22,
+          "HSC": 14,
+          "PHY": 53,
           "ENV": 6,
-          "PHY": 52,
           "SOC": 18,
-          "HSC": 12,
-          "BLS": 18,
           "HUM": 3
         }
       },
@@ -818,12 +818,12 @@
       }
     },
     "collaborations": {
-      "Nigeria": 81,
+      "Nigeria": 82,
       "India": 39,
-      "United States": 34,
-      "Saudi Arabia": 28,
-      "China": 24,
-      "Pakistan": 23,
+      "United States": 35,
+      "Saudi Arabia": 29,
+      "China": 25,
+      "Pakistan": 24,
       "United Kingdom": 20,
       "Canada": 16,
       "Turkey": 14,
@@ -831,19 +831,19 @@
       "Netherlands": 12,
       "Tunisia": 10,
       "Taiwan": 10,
+      "Germany": 9,
       "France": 9,
       "Australia": 9,
       "South Korea": 9,
-      "Germany": 8,
       "Hungary": 8,
       "Iraq": 8,
       "Kenya": 8,
+      "Egypt": 7,
       "Poland": 7,
+      "Sweden": 6,
       "Malaysia": 6,
       "Russia": 6,
-      "Egypt": 6,
       "Cameroon": 5,
-      "Sweden": 5,
       "Italy": 4,
       "Belgium": 4,
       "Thailand": 4,
@@ -911,12 +911,12 @@
       "Spain": 1
     },
     "notice_collaborations": {
-      "Nigeria": 81,
+      "Nigeria": 82,
       "India": 39,
-      "United States": 34,
-      "Saudi Arabia": 28,
-      "China": 24,
-      "Pakistan": 23,
+      "United States": 35,
+      "Saudi Arabia": 29,
+      "China": 25,
+      "Pakistan": 24,
       "United Kingdom": 20,
       "Canada": 16,
       "Turkey": 14,
@@ -924,19 +924,19 @@
       "Netherlands": 12,
       "Tunisia": 10,
       "Taiwan": 10,
+      "Germany": 9,
       "France": 9,
       "Australia": 9,
       "South Korea": 9,
-      "Germany": 8,
       "Hungary": 8,
       "Iraq": 8,
       "Kenya": 8,
+      "Egypt": 7,
       "Poland": 7,
+      "Sweden": 6,
       "Malaysia": 6,
       "Russia": 6,
-      "Egypt": 6,
       "Cameroon": 5,
-      "Sweden": 5,
       "Italy": 4,
       "Belgium": 4,
       "Thailand": 4,

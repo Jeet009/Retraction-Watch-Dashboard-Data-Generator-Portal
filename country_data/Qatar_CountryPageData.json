@@ -2,9 +2,9 @@
   "retraction_rate_data": {
     "country": "Qatar",
     "yearly_rates": {
+      "2022": 2.2371,
       "2025": 0.3703,
       "2024": 1.2336,
-      "2022": 2.065,
       "2020": 0.972,
       "2021": 1.3838,
       "2023": 1.2038,
@@ -35,12 +35,12 @@
       "2015": 1.3055,
       "2016": 0.8294
     },
-    "average_rate": 1.0039,
+    "average_rate": 1.0191,
     "yearly_retractions": {
+      "2022": 13,
       "2025": 3,
       "2024": 8,
       "2026": 1,
-      "2022": 12,
       "2020": 5,
       "2021": 8,
       "2023": 7,
@@ -57,7 +57,7 @@
       "2008": 1
     },
     "notice_yearly_retractions": {
-      "2026": 6,
+      "2026": 7,
       "2025": 13,
       "2024": 8,
       "2023": 9,
@@ -75,7 +75,7 @@
   },
   "domainwise_data": {
     "country": "Qatar",
-    "total_retractions": 67,
+    "total_retractions": 68,
     "years": {
       "2026": {
         "total": 1,
@@ -129,17 +129,18 @@
         }
       },
       "2022": {
-        "total": 12,
+        "total": 13,
         "marks": {
-          "researcher_integrity": 2,
+          "researcher_integrity": 3,
           "research": 6,
           "alterations": 2,
           "supplemental": 2
         },
         "domain": {
+          "BLS": 2,
+          "ENV": 2,
+          "PHY": 6,
           "B/T": 15,
-          "ENV": 1,
-          "PHY": 5,
           "SOC": 1,
           "HSC": 11
         }
@@ -300,19 +301,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 6,
+        "total": 7,
         "marks": {
+          "researcher_integrity": 2,
           "alterations": 3,
-          "researcher_integrity": 1,
           "system": 2
         },
         "domain": {
+          "BLS": 4,
+          "ENV": 3,
+          "PHY": 3,
           "SOC": 5,
-          "ENV": 2,
-          "PHY": 2,
           "HSC": 6,
-          "B/T": 3,
-          "BLS": 2
+          "B/T": 3
         }
       },
       "2025": {
@@ -484,35 +485,36 @@
       }
     },
     "collaborations": {
-      "Saudi Arabia": 15,
+      "Saudi Arabia": 16,
+      "Pakistan": 11,
       "Iraq": 11,
       "United Kingdom": 11,
       "India": 11,
       "United States": 10,
-      "Pakistan": 10,
-      "China": 7,
+      "China": 8,
       "Poland": 6,
+      "Egypt": 5,
       "Spain": 5,
       "Malaysia": 5,
       "Turkey": 5,
       "United Arab Emirates": 4,
-      "Egypt": 4,
       "France": 4,
       "Italy": 4,
+      "Germany": 3,
+      "South Korea": 3,
       "Belgium": 3,
       "Jordan": 3,
       "Bangladesh": 3,
       "Iran": 3,
       "Australia": 3,
       "Tunisia": 3,
+      "Greece": 2,
       "Hungary": 2,
       "Austria": 2,
       "Canada": 2,
-      "Germany": 2,
       "Russia": 2,
-      "South Korea": 2,
       "Kuwait": 2,
-      "Greece": 1,
+      "Slovakia": 1,
       "Hong Kong": 1,
       "Macau": 1,
       "Oman": 1,
@@ -538,35 +540,36 @@
       "Denmark": 1
     },
     "notice_collaborations": {
-      "Saudi Arabia": 15,
+      "Saudi Arabia": 16,
+      "Pakistan": 11,
       "Iraq": 11,
       "United Kingdom": 11,
       "India": 11,
       "United States": 10,
-      "Pakistan": 10,
-      "China": 7,
+      "China": 8,
       "Poland": 6,
+      "Egypt": 5,
       "Spain": 5,
       "Malaysia": 5,
       "Turkey": 5,
       "United Arab Emirates": 4,
-      "Egypt": 4,
       "France": 4,
       "Italy": 4,
+      "Germany": 3,
+      "South Korea": 3,
       "Belgium": 3,
       "Jordan": 3,
       "Bangladesh": 3,
       "Iran": 3,
       "Australia": 3,
       "Tunisia": 3,
+      "Greece": 2,
       "Hungary": 2,
       "Austria": 2,
       "Canada": 2,
-      "Germany": 2,
       "Russia": 2,
-      "South Korea": 2,
       "Kuwait": 2,
-      "Greece": 1,
+      "Slovakia": 1,
       "Hong Kong": 1,
       "Macau": 1,
       "Oman": 1,
