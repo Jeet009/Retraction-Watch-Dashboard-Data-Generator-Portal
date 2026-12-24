@@ -2,11 +2,11 @@
   "retraction_rate_data": {
     "country": "Hong Kong",
     "yearly_rates": {
+      "2014": 0.5794,
       "2025": 0.1137,
       "2023": 0.1228,
       "2018": 0.3682,
       "2022": 0.3939,
-      "2014": 0.5214,
       "2020": 0.6284,
       "2015": 0.0566,
       "2019": 0.2609,
@@ -53,14 +53,14 @@
       "2015": 0.1697,
       "2009": 0.0713
     },
-    "average_rate": 0.2479,
+    "average_rate": 0.2499,
     "yearly_retractions": {
+      "2014": 10,
       "2026": 3,
       "2025": 5,
       "2023": 4,
       "2018": 8,
       "2022": 12,
-      "2014": 9,
       "2020": 15,
       "2015": 1,
       "2019": 6,
@@ -85,7 +85,7 @@
       "2005": 1
     },
     "notice_yearly_retractions": {
-      "2026": 16,
+      "2026": 17,
       "2025": 16,
       "2024": 15,
       "2023": 7,
@@ -111,7 +111,7 @@
   },
   "domainwise_data": {
     "country": "Hong Kong",
-    "total_retractions": 129,
+    "total_retractions": 130,
     "years": {
       "2026": {
         "total": 3,
@@ -287,17 +287,17 @@
         }
       },
       "2014": {
-        "total": 9,
+        "total": 10,
         "marks": {
+          "research": 3,
           "researcher_integrity": 1,
           "alterations": 4,
           "supplemental": 1,
-          "system": 1,
-          "research": 2
+          "system": 1
         },
         "domain": {
+          "BLS": 8,
           "HSC": 11,
-          "BLS": 5,
           "B/T": 1,
           "SOC": 1,
           "PHY": 2
@@ -465,17 +465,17 @@
     },
     "notice_years": {
       "2026": {
-        "total": 16,
+        "total": 17,
         "marks": {
-          "research": 6,
+          "research": 7,
           "supplemental": 2,
           "alterations": 5,
           "researcher_integrity": 3
         },
         "domain": {
+          "BLS": 16,
           "B/T": 7,
           "HSC": 12,
-          "BLS": 13,
           "ENV": 5,
           "PHY": 2,
           "SOC": 5
@@ -745,7 +745,7 @@
       }
     },
     "collaborations": {
-      "China": 69,
+      "China": 70,
       "United States": 20,
       "Australia": 12,
       "United Kingdom": 12,
@@ -792,7 +792,7 @@
       "Grenada": 1
     },
     "notice_collaborations": {
-      "China": 69,
+      "China": 70,
       "United States": 20,
       "Australia": 12,
       "United Kingdom": 12,

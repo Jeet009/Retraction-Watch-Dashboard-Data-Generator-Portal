@@ -4,6 +4,7 @@
     "yearly_rates": {
       "2021": 0.5547,
       "1998": 0.1179,
+      "2022": 0.8528,
       "2024": 0.2695,
       "2023": 0.5417,
       "2018": 0.4136,
@@ -11,7 +12,6 @@
       "2025": 0.1727,
       "2020": 0.4453,
       "2016": 0.2646,
-      "2022": 0.8479,
       "2019": 0.3875,
       "2006": 0.3974,
       "2009": 0.6173,
@@ -65,12 +65,13 @@
       "2003": 0.0194,
       "2000": 0.0303
     },
-    "average_rate": 0.3971,
+    "average_rate": 0.3973,
     "yearly_retractions": {
       "2021": 117,
       "1998": 11,
       "1995": 5,
       "1989": 7,
+      "2022": 174,
       "2024": 57,
       "2023": 108,
       "2018": 76,
@@ -79,7 +80,6 @@
       "2020": 88,
       "2016": 46,
       "2026": 11,
-      "2022": 173,
       "2019": 73,
       "2006": 50,
       "2009": 86,
@@ -116,7 +116,7 @@
       "1975": 4
     },
     "notice_yearly_retractions": {
-      "2026": 108,
+      "2026": 109,
       "2025": 135,
       "1990": 2,
       "2020": 101,
@@ -162,7 +162,7 @@
   },
   "domainwise_data": {
     "country": "United Kingdom",
-    "total_retractions": 1842,
+    "total_retractions": 1843,
     "years": {
       "2026": {
         "total": 11,
@@ -238,19 +238,19 @@
         }
       },
       "2022": {
-        "total": 173,
+        "total": 174,
         "marks": {
+          "alterations": 62,
           "system": 8,
           "research": 60,
-          "alterations": 61,
           "researcher_integrity": 32,
           "supplemental": 12
         },
         "domain": {
+          "SOC": 54,
           "B/T": 193,
           "ENV": 23,
           "HSC": 117,
-          "SOC": 53,
           "PHY": 53,
           "BLS": 63,
           "HUM": 3
@@ -884,18 +884,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 108,
+        "total": 109,
         "marks": {
           "researcher_integrity": 20,
+          "alterations": 37,
           "research": 39,
-          "alterations": 36,
           "system": 10,
           "supplemental": 3
         },
         "domain": {
           "B/T": 69,
           "HSC": 91,
-          "SOC": 21,
+          "SOC": 22,
           "BLS": 74,
           "HUM": 2,
           "PHY": 36,
@@ -1519,10 +1519,10 @@
       "Germany": 94,
       "Pakistan": 88,
       "Italy": 88,
-      "Canada": 86,
+      "Canada": 87,
       "Australia": 77,
       "Saudi Arabia": 74,
-      "Iran": 53,
+      "Iran": 54,
       "Netherlands": 51,
       "France": 50,
       "Spain": 44,
@@ -1637,10 +1637,10 @@
       "Germany": 94,
       "Pakistan": 88,
       "Italy": 88,
-      "Canada": 86,
+      "Canada": 87,
       "Australia": 77,
       "Saudi Arabia": 74,
-      "Iran": 53,
+      "Iran": 54,
       "Netherlands": 51,
       "France": 50,
       "Spain": 44,

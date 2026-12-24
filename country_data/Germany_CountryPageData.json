@@ -3,6 +3,7 @@
     "country": "Germany",
     "yearly_rates": {
       "2018": 0.3032,
+      "2011": 0.3349,
       "2021": 0.3793,
       "2022": 0.3579,
       "2023": 0.2978,
@@ -26,7 +27,6 @@
       "2016": 0.2112,
       "2015": 0.3543,
       "2000": 0.2864,
-      "2011": 0.3279,
       "1996": 0.3283,
       "1998": 0.1061,
       "1999": 0.1888,
@@ -64,9 +64,10 @@
       "1997": 0.0953,
       "2001": 0.0223
     },
-    "average_rate": 0.3065,
+    "average_rate": 0.3067,
     "yearly_retractions": {
       "2018": 52,
+      "2011": 48,
       "2021": 73,
       "2022": 67,
       "2023": 54,
@@ -94,7 +95,6 @@
       "2016": 35,
       "2015": 57,
       "2000": 25,
-      "2011": 47,
       "1994": 21,
       "1993": 11,
       "1996": 25,
@@ -115,7 +115,7 @@
       "1984": 1
     },
     "notice_yearly_retractions": {
-      "2026": 85,
+      "2026": 86,
       "2025": 85,
       "2014": 105,
       "2023": 103,
@@ -156,7 +156,7 @@
   },
   "domainwise_data": {
     "country": "Germany",
-    "total_retractions": 1397,
+    "total_retractions": 1398,
     "years": {
       "2026": {
         "total": 14,
@@ -431,16 +431,16 @@
         }
       },
       "2011": {
-        "total": 47,
+        "total": 48,
         "marks": {
+          "alterations": 12,
           "research": 13,
           "supplemental": 10,
           "system": 5,
-          "researcher_integrity": 8,
-          "alterations": 11
+          "researcher_integrity": 8
         },
         "domain": {
-          "BLS": 47,
+          "BLS": 49,
           "HSC": 37,
           "PHY": 7,
           "ENV": 11,
@@ -875,16 +875,16 @@
     },
     "notice_years": {
       "2026": {
-        "total": 85,
+        "total": 86,
         "marks": {
           "research": 31,
-          "alterations": 21,
+          "alterations": 22,
           "researcher_integrity": 20,
           "supplemental": 3,
           "system": 10
         },
         "domain": {
-          "BLS": 86,
+          "BLS": 88,
           "B/T": 19,
           "HSC": 83,
           "ENV": 27,
@@ -1427,15 +1427,15 @@
       }
     },
     "collaborations": {
-      "United States": 207,
+      "United States": 208,
       "China": 130,
       "United Kingdom": 94,
       "India": 68,
       "Italy": 55,
+      "France": 54,
       "Saudi Arabia": 54,
       "Switzerland": 54,
       "Iran": 54,
-      "France": 53,
       "Egypt": 52,
       "Netherlands": 42,
       "Canada": 33,
@@ -1545,15 +1545,15 @@
       "Moldova": 1
     },
     "notice_collaborations": {
-      "United States": 207,
+      "United States": 208,
       "China": 130,
       "United Kingdom": 94,
       "India": 68,
       "Italy": 55,
+      "France": 54,
       "Saudi Arabia": 54,
       "Switzerland": 54,
       "Iran": 54,
-      "France": 53,
       "Egypt": 52,
       "Netherlands": 42,
       "Canada": 33,
