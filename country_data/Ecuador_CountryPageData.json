@@ -2,7 +2,7 @@
   "retraction_rate_data": {
     "country": "Ecuador",
     "yearly_rates": {
-      "2024": 1.1182,
+      "2024": 1.2424,
       "2023": 1.2658,
       "2022": 1.7689,
       "2021": 1.1589,
@@ -21,10 +21,10 @@
       "2014": 1.032,
       "2019": 0.196
     },
-    "average_rate": 0.6481,
+    "average_rate": 0.6632,
     "yearly_retractions": {
+      "2024": 10,
       "2026": 2,
-      "2024": 9,
       "2023": 9,
       "2022": 12,
       "2021": 7,
@@ -34,7 +34,7 @@
       "2011": 1
     },
     "notice_yearly_retractions": {
-      "2026": 5,
+      "2026": 6,
       "2025": 16,
       "2023": 4,
       "2024": 10,
@@ -47,7 +47,7 @@
   },
   "domainwise_data": {
     "country": "Ecuador",
-    "total_retractions": 45,
+    "total_retractions": 46,
     "years": {
       "2026": {
         "total": 2,
@@ -64,18 +64,18 @@
         }
       },
       "2024": {
-        "total": 9,
+        "total": 10,
         "marks": {
+          "research": 2,
           "researcher_integrity": 6,
-          "research": 1,
           "alterations": 2
         },
         "domain": {
-          "B/T": 4,
+          "B/T": 5,
+          "SOC": 5,
           "ENV": 3,
           "PHY": 10,
           "HSC": 8,
-          "SOC": 3,
           "BLS": 1
         }
       },
@@ -174,19 +174,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 5,
+        "total": 6,
         "marks": {
+          "research": 3,
           "system": 1,
-          "researcher_integrity": 2,
-          "research": 2
+          "researcher_integrity": 2
         },
         "domain": {
-          "B/T": 5,
+          "B/T": 6,
+          "SOC": 3,
           "BLS": 1,
           "PHY": 4,
           "ENV": 2,
-          "HSC": 2,
-          "SOC": 1
+          "HSC": 2
         }
       },
       "2025": {
@@ -295,10 +295,10 @@
       "China": 12,
       "Saudi Arabia": 12,
       "Pakistan": 10,
+      "Spain": 7,
       "Iraq": 7,
       "Vietnam": 7,
       "Germany": 6,
-      "Spain": 6,
       "Iran": 6,
       "Turkey": 6,
       "Colombia": 5,
@@ -344,10 +344,10 @@
       "China": 12,
       "Saudi Arabia": 12,
       "Pakistan": 10,
+      "Spain": 7,
       "Iraq": 7,
       "Vietnam": 7,
       "Germany": 6,
-      "Spain": 6,
       "Iran": 6,
       "Turkey": 6,
       "Colombia": 5,

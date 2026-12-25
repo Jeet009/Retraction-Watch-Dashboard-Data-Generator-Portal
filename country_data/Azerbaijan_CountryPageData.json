@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Azerbaijan",
     "yearly_rates": {
+      "2021": 0.5105,
       "2024": 8.8838,
       "2025": 1.5191,
       "2023": 4.4248,
@@ -30,8 +31,9 @@
       "2017": 0.878,
       "2018": 1.4815
     },
-    "average_rate": 2.4692,
+    "average_rate": 2.4973,
     "yearly_retractions": {
+      "2021": 1,
       "2024": 39,
       "2026": 2,
       "2025": 11,
@@ -47,8 +49,8 @@
       "2017": 1
     },
     "notice_yearly_retractions": {
+      "2026": 23,
       "2025": 37,
-      "2026": 22,
       "2024": 6,
       "2023": 2,
       "2022": 4,
@@ -65,7 +67,7 @@
   },
   "domainwise_data": {
     "country": "Azerbaijan",
-    "total_retractions": 90,
+    "total_retractions": 91,
     "years": {
       "2026": {
         "total": 2,
@@ -137,6 +139,15 @@
         "domain": {
           "B/T": 1,
           "HSC": 1
+        }
+      },
+      "2021": {
+        "total": 1,
+        "marks": {
+          "research": 1
+        },
+        "domain": {
+          "B/T": 2
         }
       },
       "2020": {
@@ -235,15 +246,15 @@
     },
     "notice_years": {
       "2026": {
-        "total": 22,
+        "total": 23,
         "marks": {
+          "research": 14,
           "alterations": 6,
-          "researcher_integrity": 3,
-          "research": 13
+          "researcher_integrity": 3
         },
         "domain": {
+          "B/T": 8,
           "PHY": 11,
-          "B/T": 6,
           "ENV": 3,
           "BLS": 25,
           "HSC": 9,

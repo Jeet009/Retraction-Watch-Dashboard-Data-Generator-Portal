@@ -2,12 +2,12 @@
   "retraction_rate_data": {
     "country": "Ethiopia",
     "yearly_rates": {
-      "2024": 2.0435,
+      "2025": 1.0941,
+      "2024": 2.1252,
+      "2020": 2.2852,
       "2023": 5.1446,
       "2022": 28.1328,
-      "2025": 1.0212,
       "2021": 12.6074,
-      "2020": 2.1328,
       "2018": 1.4053,
       "2014": 1.1105,
       "2019": 1.3109,
@@ -18,6 +18,7 @@
       "2003": 2.8329
     },
     "notice_yearly_rates": {
+      "2020": 1.0664,
       "2025": 3.2823,
       "2024": 7.1931,
       "2023": 33.1974,
@@ -25,22 +26,21 @@
       "2017": 1.0468,
       "2021": 1.1461,
       "2010": 1.2453,
-      "2020": 0.9141,
       "2019": 0.8739,
       "2018": 0.8432,
       "2013": 0.6949,
       "2016": 0.9465,
       "2004": 2.6882
     },
-    "average_rate": 6.2242,
+    "average_rate": 6.2577,
     "yearly_retractions": {
-      "2024": 25,
+      "2025": 15,
+      "2024": 26,
+      "2020": 15,
       "2026": 1,
       "2023": 53,
       "2022": 317,
-      "2025": 14,
       "2021": 110,
-      "2020": 14,
       "2018": 5,
       "2014": 2,
       "2019": 6,
@@ -51,7 +51,8 @@
       "2003": 1
     },
     "notice_yearly_retractions": {
-      "2026": 35,
+      "2026": 37,
+      "2020": 7,
       "2025": 45,
       "2024": 88,
       "2023": 342,
@@ -59,7 +60,6 @@
       "2017": 3,
       "2021": 10,
       "2010": 1,
-      "2020": 6,
       "2019": 4,
       "2018": 3,
       "2013": 1,
@@ -69,7 +69,7 @@
   },
   "domainwise_data": {
     "country": "Ethiopia",
-    "total_retractions": 558,
+    "total_retractions": 561,
     "years": {
       "2026": {
         "total": 1,
@@ -82,36 +82,36 @@
         }
       },
       "2025": {
-        "total": 14,
+        "total": 15,
         "marks": {
-          "alterations": 9,
+          "alterations": 10,
           "research": 3,
           "system": 1,
           "researcher_integrity": 1
         },
         "domain": {
+          "BLS": 6,
+          "HSC": 12,
           "SOC": 4,
           "B/T": 3,
           "ENV": 4,
-          "HSC": 11,
-          "PHY": 8,
-          "BLS": 5
+          "PHY": 8
         }
       },
       "2024": {
-        "total": 25,
+        "total": 26,
         "marks": {
+          "alterations": 12,
           "researcher_integrity": 6,
-          "alterations": 11,
           "research": 7,
           "supplemental": 1
         },
         "domain": {
+          "BLS": 5,
+          "HSC": 22,
           "B/T": 14,
           "ENV": 8,
           "PHY": 27,
-          "HSC": 21,
-          "BLS": 4,
           "SOC": 3
         }
       },
@@ -170,20 +170,20 @@
         }
       },
       "2020": {
-        "total": 14,
+        "total": 15,
         "marks": {
-          "alterations": 6,
+          "alterations": 7,
           "research": 1,
           "researcher_integrity": 3,
           "system": 3,
           "supplemental": 1
         },
         "domain": {
+          "B/T": 9,
           "HSC": 19,
           "SOC": 6,
           "BLS": 1,
           "ENV": 1,
-          "B/T": 7,
           "HUM": 1,
           "PHY": 1
         }
@@ -291,20 +291,20 @@
     },
     "notice_years": {
       "2026": {
-        "total": 35,
+        "total": 37,
         "marks": {
+          "alterations": 18,
           "researcher_integrity": 6,
           "research": 12,
-          "alterations": 16,
           "system": 1
         },
         "domain": {
+          "BLS": 9,
+          "HSC": 33,
           "B/T": 14,
           "ENV": 11,
           "PHY": 28,
-          "SOC": 11,
-          "BLS": 7,
-          "HSC": 31
+          "SOC": 11
         }
       },
       "2025": {
@@ -394,15 +394,15 @@
         }
       },
       "2020": {
-        "total": 6,
+        "total": 7,
         "marks": {
+          "alterations": 4,
           "supplemental": 1,
           "researcher_integrity": 1,
-          "alterations": 3,
           "research": 1
         },
         "domain": {
-          "B/T": 2,
+          "B/T": 4,
           "HUM": 1,
           "SOC": 2,
           "PHY": 1,
@@ -494,7 +494,7 @@
       }
     },
     "collaborations": {
-      "India": 404,
+      "India": 405,
       "Saudi Arabia": 127,
       "China": 35,
       "Iraq": 33,
@@ -508,13 +508,13 @@
       "Peru": 8,
       "Russia": 7,
       "Australia": 7,
+      "Germany": 6,
       "Jordan": 6,
       "Kazakhstan": 6,
       "Belgium": 6,
       "Norway": 5,
       "Poland": 5,
       "Spain": 5,
-      "Germany": 5,
       "Indonesia": 5,
       "Canada": 4,
       "Malaysia": 4,
@@ -524,6 +524,7 @@
       "Cameroon": 3,
       "Ghana": 3,
       "Morocco": 3,
+      "South Africa": 2,
       "Nepal": 2,
       "Taiwan": 2,
       "Bahrain": 2,
@@ -566,7 +567,6 @@
       "Namibia": 1,
       "Niger": 1,
       "Senegal": 1,
-      "South Africa": 1,
       "Togo": 1,
       "Uganda": 1,
       "Zimbabwe": 1,
@@ -574,7 +574,7 @@
       "Netherlands": 1
     },
     "notice_collaborations": {
-      "India": 404,
+      "India": 405,
       "Saudi Arabia": 127,
       "China": 35,
       "Iraq": 33,
@@ -588,13 +588,13 @@
       "Peru": 8,
       "Russia": 7,
       "Australia": 7,
+      "Germany": 6,
       "Jordan": 6,
       "Kazakhstan": 6,
       "Belgium": 6,
       "Norway": 5,
       "Poland": 5,
       "Spain": 5,
-      "Germany": 5,
       "Indonesia": 5,
       "Canada": 4,
       "Malaysia": 4,
@@ -604,6 +604,7 @@
       "Cameroon": 3,
       "Ghana": 3,
       "Morocco": 3,
+      "South Africa": 2,
       "Nepal": 2,
       "Taiwan": 2,
       "Bahrain": 2,
@@ -646,7 +647,6 @@
       "Namibia": 1,
       "Niger": 1,
       "Senegal": 1,
-      "South Africa": 1,
       "Togo": 1,
       "Uganda": 1,
       "Zimbabwe": 1,
