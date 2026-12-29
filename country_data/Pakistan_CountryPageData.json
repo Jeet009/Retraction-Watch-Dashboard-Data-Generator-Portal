@@ -2,11 +2,11 @@
   "retraction_rate_data": {
     "country": "Pakistan",
     "yearly_rates": {
-      "2025": 1.141,
+      "2025": 1.1629,
+      "2022": 14.0955,
       "2024": 5.0306,
       "2023": 5.3297,
       "2021": 8.8319,
-      "2022": 14.0695,
       "2020": 3.4168,
       "2018": 2.3266,
       "2016": 1.7604,
@@ -50,13 +50,13 @@
       "2008": 0.5901,
       "2014": 0.4398
     },
-    "average_rate": 4.2437,
+    "average_rate": 4.2488,
     "yearly_retractions": {
-      "2025": 52,
+      "2025": 53,
+      "2022": 542,
       "2024": 199,
       "2023": 198,
       "2021": 306,
-      "2022": 541,
       "2020": 100,
       "2018": 46,
       "2026": 9,
@@ -79,7 +79,7 @@
       "2004": 1
     },
     "notice_yearly_retractions": {
-      "2026": 214,
+      "2026": 216,
       "2023": 355,
       "2025": 375,
       "2006": 1,
@@ -105,7 +105,7 @@
   },
   "domainwise_data": {
     "country": "Pakistan",
-    "total_retractions": 1686,
+    "total_retractions": 1688,
     "years": {
       "2026": {
         "total": 9,
@@ -123,17 +123,17 @@
         }
       },
       "2025": {
-        "total": 52,
+        "total": 53,
         "marks": {
+          "researcher_integrity": 18,
           "research": 17,
           "system": 4,
-          "alterations": 14,
-          "researcher_integrity": 17
+          "alterations": 14
         },
         "domain": {
+          "BLS": 38,
           "PHY": 27,
           "HSC": 70,
-          "BLS": 35,
           "B/T": 19,
           "SOC": 3,
           "ENV": 7
@@ -177,19 +177,19 @@
         }
       },
       "2022": {
-        "total": 541,
+        "total": 542,
         "marks": {
+          "alterations": 254,
           "researcher_integrity": 156,
-          "alterations": 253,
           "research": 112,
           "supplemental": 12,
           "system": 8
         },
         "domain": {
-          "BLS": 321,
+          "BLS": 323,
+          "HSC": 254,
           "ENV": 110,
           "PHY": 345,
-          "HSC": 253,
           "B/T": 429,
           "HUM": 3,
           "SOC": 76
@@ -497,18 +497,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 214,
+        "total": 216,
         "marks": {
+          "researcher_integrity": 40,
+          "alterations": 73,
           "research": 94,
-          "alterations": 72,
-          "researcher_integrity": 39,
           "system": 9
         },
         "domain": {
+          "BLS": 130,
+          "HSC": 116,
           "PHY": 168,
-          "HSC": 115,
           "SOC": 19,
-          "BLS": 125,
           "B/T": 122,
           "ENV": 58,
           "HUM": 3
@@ -844,11 +844,11 @@
       }
     },
     "collaborations": {
-      "Saudi Arabia": 629,
-      "China": 607,
+      "Saudi Arabia": 630,
+      "China": 608,
       "India": 153,
       "Malaysia": 122,
-      "Egypt": 110,
+      "Egypt": 111,
       "United States": 108,
       "United Kingdom": 88,
       "South Korea": 77,
@@ -856,7 +856,7 @@
       "Taiwan": 55,
       "Bangladesh": 52,
       "United Arab Emirates": 49,
-      "Iraq": 46,
+      "Iraq": 47,
       "Poland": 41,
       "Spain": 40,
       "Australia": 40,
@@ -868,8 +868,8 @@
       "Germany": 29,
       "Italy": 29,
       "Canada": 26,
+      "Yemen": 25,
       "South Africa": 24,
-      "Yemen": 24,
       "Indonesia": 22,
       "Romania": 21,
       "France": 21,
@@ -972,11 +972,11 @@
       "Croatia": 1
     },
     "notice_collaborations": {
-      "Saudi Arabia": 629,
-      "China": 607,
+      "Saudi Arabia": 630,
+      "China": 608,
       "India": 153,
       "Malaysia": 122,
-      "Egypt": 110,
+      "Egypt": 111,
       "United States": 108,
       "United Kingdom": 88,
       "South Korea": 77,
@@ -984,7 +984,7 @@
       "Taiwan": 55,
       "Bangladesh": 52,
       "United Arab Emirates": 49,
-      "Iraq": 46,
+      "Iraq": 47,
       "Poland": 41,
       "Spain": 40,
       "Australia": 40,
@@ -996,8 +996,8 @@
       "Germany": 29,
       "Italy": 29,
       "Canada": 26,
+      "Yemen": 25,
       "South Africa": 24,
-      "Yemen": 24,
       "Indonesia": 22,
       "Romania": 21,
       "France": 21,

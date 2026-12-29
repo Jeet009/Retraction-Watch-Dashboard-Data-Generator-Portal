@@ -2,10 +2,10 @@
   "retraction_rate_data": {
     "country": "Ethiopia",
     "yearly_rates": {
+      "2023": 5.4358,
       "2025": 1.0941,
       "2024": 2.1252,
       "2020": 2.2852,
-      "2023": 5.1446,
       "2022": 28.1328,
       "2021": 12.6074,
       "2018": 1.4053,
@@ -32,13 +32,13 @@
       "2016": 0.9465,
       "2004": 2.6882
     },
-    "average_rate": 6.2577,
+    "average_rate": 6.2912,
     "yearly_retractions": {
+      "2023": 56,
       "2025": 15,
       "2024": 26,
       "2020": 15,
       "2026": 1,
-      "2023": 53,
       "2022": 317,
       "2021": 110,
       "2018": 5,
@@ -51,7 +51,7 @@
       "2003": 1
     },
     "notice_yearly_retractions": {
-      "2026": 37,
+      "2026": 40,
       "2020": 7,
       "2025": 45,
       "2024": 88,
@@ -69,7 +69,7 @@
   },
   "domainwise_data": {
     "country": "Ethiopia",
-    "total_retractions": 561,
+    "total_retractions": 564,
     "years": {
       "2026": {
         "total": 1,
@@ -116,19 +116,19 @@
         }
       },
       "2023": {
-        "total": 53,
+        "total": 56,
         "marks": {
-          "alterations": 21,
+          "alterations": 23,
+          "research": 20,
           "researcher_integrity": 11,
-          "research": 19,
           "system": 1,
           "supplemental": 1
         },
         "domain": {
-          "PHY": 38,
-          "B/T": 38,
+          "B/T": 39,
+          "ENV": 5,
+          "PHY": 43,
           "BLS": 16,
-          "ENV": 4,
           "HSC": 48,
           "SOC": 10,
           "HUM": 1
@@ -291,19 +291,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 37,
+        "total": 40,
         "marks": {
-          "alterations": 18,
+          "alterations": 20,
+          "research": 13,
           "researcher_integrity": 6,
-          "research": 12,
           "system": 1
         },
         "domain": {
+          "B/T": 15,
+          "ENV": 12,
+          "PHY": 33,
           "BLS": 9,
           "HSC": 33,
-          "B/T": 14,
-          "ENV": 11,
-          "PHY": 28,
           "SOC": 11
         }
       },
@@ -494,7 +494,7 @@
       }
     },
     "collaborations": {
-      "India": 405,
+      "India": 406,
       "Saudi Arabia": 127,
       "China": 35,
       "Iraq": 33,
@@ -508,12 +508,12 @@
       "Peru": 8,
       "Russia": 7,
       "Australia": 7,
+      "Poland": 6,
       "Germany": 6,
       "Jordan": 6,
       "Kazakhstan": 6,
       "Belgium": 6,
       "Norway": 5,
-      "Poland": 5,
       "Spain": 5,
       "Indonesia": 5,
       "Canada": 4,
@@ -574,7 +574,7 @@
       "Netherlands": 1
     },
     "notice_collaborations": {
-      "India": 405,
+      "India": 406,
       "Saudi Arabia": 127,
       "China": 35,
       "Iraq": 33,
@@ -588,12 +588,12 @@
       "Peru": 8,
       "Russia": 7,
       "Australia": 7,
+      "Poland": 6,
       "Germany": 6,
       "Jordan": 6,
       "Kazakhstan": 6,
       "Belgium": 6,
       "Norway": 5,
-      "Poland": 5,
       "Spain": 5,
       "Indonesia": 5,
       "Canada": 4,

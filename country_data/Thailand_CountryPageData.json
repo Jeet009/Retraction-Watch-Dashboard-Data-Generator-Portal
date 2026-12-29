@@ -2,8 +2,8 @@
   "retraction_rate_data": {
     "country": "Thailand",
     "yearly_rates": {
+      "2023": 0.974,
       "2021": 2.1337,
-      "2023": 0.9351,
       "2020": 0.8961,
       "2022": 3.618,
       "2024": 0.7854,
@@ -49,10 +49,10 @@
       "2004": 0.5133,
       "2007": 0.1547
     },
-    "average_rate": 0.9905,
+    "average_rate": 0.9933,
     "yearly_retractions": {
+      "2023": 25,
       "2021": 52,
-      "2023": 24,
       "2020": 19,
       "2022": 98,
       "2026": 2,
@@ -78,7 +78,7 @@
       "1996": 1
     },
     "notice_yearly_retractions": {
-      "2026": 35,
+      "2026": 36,
       "2020": 11,
       "2024": 50,
       "2025": 57,
@@ -103,7 +103,7 @@
   },
   "domainwise_data": {
     "country": "Thailand",
-    "total_retractions": 353,
+    "total_retractions": 354,
     "years": {
       "2026": {
         "total": 2,
@@ -149,19 +149,19 @@
         }
       },
       "2023": {
-        "total": 24,
+        "total": 25,
         "marks": {
+          "research": 10,
           "researcher_integrity": 3,
-          "research": 9,
           "alterations": 10,
           "supplemental": 1,
           "system": 1
         },
         "domain": {
-          "ENV": 7,
+          "ENV": 8,
+          "HSC": 12,
           "PHY": 14,
           "B/T": 19,
-          "HSC": 10,
           "BLS": 9,
           "SOC": 13
         }
@@ -466,21 +466,21 @@
     },
     "notice_years": {
       "2026": {
-        "total": 35,
+        "total": 36,
         "marks": {
+          "research": 11,
           "researcher_integrity": 14,
           "alterations": 9,
-          "research": 10,
           "system": 1,
           "supplemental": 1
         },
         "domain": {
+          "ENV": 8,
+          "HSC": 22,
           "BLS": 33,
-          "ENV": 7,
           "PHY": 22,
           "B/T": 14,
-          "SOC": 5,
-          "HSC": 20
+          "SOC": 5
         }
       },
       "2025": {
@@ -822,6 +822,7 @@
       "Ecuador": 2,
       "Grenada": 2,
       "Samoa": 2,
+      "Netherlands": 1,
       "Hungary": 1,
       "Norway": 1,
       "Qatar": 1,
@@ -889,6 +890,7 @@
       "Ecuador": 2,
       "Grenada": 2,
       "Samoa": 2,
+      "Netherlands": 1,
       "Hungary": 1,
       "Norway": 1,
       "Qatar": 1,

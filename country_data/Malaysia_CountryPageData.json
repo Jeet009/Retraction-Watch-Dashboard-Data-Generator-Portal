@@ -2,6 +2,7 @@
   "retraction_rate_data": {
     "country": "Malaysia",
     "yearly_rates": {
+      "2025": 0.523,
       "2024": 1.437,
       "2023": 1.8768,
       "2022": 4.4727,
@@ -12,7 +13,6 @@
       "2019": 0.987,
       "2014": 1.7494,
       "2018": 5.8124,
-      "2025": 0.5049,
       "2020": 1.0492,
       "2021": 2.6682,
       "2004": 0.357,
@@ -45,8 +45,9 @@
       "2010": 2.6625,
       "2007": 0.1935
     },
-    "average_rate": 1.7831,
+    "average_rate": 1.7848,
     "yearly_retractions": {
+      "2025": 29,
       "2024": 67,
       "2023": 80,
       "2022": 188,
@@ -58,7 +59,6 @@
       "2014": 49,
       "2026": 4,
       "2018": 191,
-      "2025": 28,
       "2020": 39,
       "2021": 107,
       "2004": 1,
@@ -71,7 +71,7 @@
       "2005": 1
     },
     "notice_yearly_retractions": {
-      "2026": 94,
+      "2026": 95,
       "2025": 146,
       "2024": 114,
       "2023": 160,
@@ -95,7 +95,7 @@
   },
   "domainwise_data": {
     "country": "Malaysia",
-    "total_retractions": 1038,
+    "total_retractions": 1039,
     "years": {
       "2026": {
         "total": 4,
@@ -112,16 +112,16 @@
         }
       },
       "2025": {
-        "total": 28,
+        "total": 29,
         "marks": {
+          "system": 2,
           "researcher_integrity": 5,
           "research": 6,
           "alterations": 13,
-          "system": 1,
           "supplemental": 3
         },
         "domain": {
-          "B/T": 26,
+          "B/T": 29,
           "PHY": 14,
           "HSC": 15,
           "HUM": 1,
@@ -455,18 +455,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 94,
+        "total": 95,
         "marks": {
+          "system": 6,
           "alterations": 44,
           "researcher_integrity": 18,
           "research": 17,
-          "system": 5,
           "supplemental": 10
         },
         "domain": {
+          "B/T": 56,
           "HSC": 53,
           "SOC": 26,
-          "B/T": 53,
           "BLS": 54,
           "ENV": 27,
           "PHY": 56,
@@ -853,6 +853,7 @@
       "Peru": 2,
       "Afghanistan": 2,
       "Bosnia & Herzegovina": 2,
+      "Nepal": 1,
       "Iceland": 1,
       "Uganda": 1,
       "Somalia": 1,
@@ -943,6 +944,7 @@
       "Peru": 2,
       "Afghanistan": 2,
       "Bosnia & Herzegovina": 2,
+      "Nepal": 1,
       "Iceland": 1,
       "Uganda": 1,
       "Somalia": 1,

@@ -2,14 +2,14 @@
   "retraction_rate_data": {
     "country": "United Kingdom",
     "yearly_rates": {
+      "2025": 0.1766,
+      "2022": 0.8577,
       "2021": 0.5547,
       "1998": 0.1179,
-      "2022": 0.8528,
       "2024": 0.2695,
       "2023": 0.5417,
       "2018": 0.4136,
       "2013": 0.2623,
-      "2025": 0.1727,
       "2020": 0.4453,
       "2016": 0.2646,
       "2019": 0.3875,
@@ -65,18 +65,18 @@
       "2003": 0.0194,
       "2000": 0.0303
     },
-    "average_rate": 0.3973,
+    "average_rate": 0.3978,
     "yearly_retractions": {
+      "2025": 46,
+      "2022": 175,
       "2021": 117,
       "1998": 11,
       "1995": 5,
       "1989": 7,
-      "2022": 174,
       "2024": 57,
       "2023": 108,
       "2018": 76,
       "2013": 42,
-      "2025": 45,
       "2020": 88,
       "2016": 46,
       "2026": 11,
@@ -116,7 +116,7 @@
       "1975": 4
     },
     "notice_yearly_retractions": {
-      "2026": 109,
+      "2026": 111,
       "2025": 135,
       "1990": 2,
       "2020": 101,
@@ -162,7 +162,7 @@
   },
   "domainwise_data": {
     "country": "United Kingdom",
-    "total_retractions": 1843,
+    "total_retractions": 1845,
     "years": {
       "2026": {
         "total": 11,
@@ -182,20 +182,20 @@
         }
       },
       "2025": {
-        "total": 45,
+        "total": 46,
         "marks": {
+          "researcher_integrity": 18,
           "research": 16,
-          "researcher_integrity": 17,
           "system": 4,
           "alterations": 7,
           "supplemental": 1
         },
         "domain": {
+          "B/T": 24,
+          "HSC": 55,
           "BLS": 26,
           "HUM": 2,
-          "B/T": 23,
           "SOC": 9,
-          "HSC": 54,
           "PHY": 11,
           "ENV": 4
         }
@@ -238,17 +238,17 @@
         }
       },
       "2022": {
-        "total": 174,
+        "total": 175,
         "marks": {
-          "alterations": 62,
+          "alterations": 63,
           "system": 8,
           "research": 60,
           "researcher_integrity": 32,
           "supplemental": 12
         },
         "domain": {
+          "B/T": 194,
           "SOC": 54,
-          "B/T": 193,
           "ENV": 23,
           "HSC": 117,
           "PHY": 53,
@@ -884,17 +884,17 @@
     },
     "notice_years": {
       "2026": {
-        "total": 109,
+        "total": 111,
         "marks": {
-          "researcher_integrity": 20,
-          "alterations": 37,
+          "researcher_integrity": 21,
+          "alterations": 38,
           "research": 39,
           "system": 10,
           "supplemental": 3
         },
         "domain": {
-          "B/T": 69,
-          "HSC": 91,
+          "B/T": 71,
+          "HSC": 92,
           "SOC": 22,
           "BLS": 74,
           "HUM": 2,
@@ -1521,7 +1521,7 @@
       "Italy": 88,
       "Canada": 87,
       "Australia": 77,
-      "Saudi Arabia": 74,
+      "Saudi Arabia": 76,
       "Iran": 54,
       "Netherlands": 51,
       "France": 50,
@@ -1551,11 +1551,11 @@
       "Taiwan": 14,
       "Nigeria": 13,
       "Hong Kong": 12,
+      "United Arab Emirates": 11,
       "Qatar": 11,
       "Portugal": 11,
       "Jordan": 10,
       "Ukraine": 10,
-      "United Arab Emirates": 10,
       "Oman": 9,
       "Czech Republic": 9,
       "Unknown": 9,
@@ -1564,6 +1564,7 @@
       "Bangladesh": 8,
       "Argentina": 7,
       "Israel": 7,
+      "Tunisia": 6,
       "Lebanon": 6,
       "Indonesia": 6,
       "Chile": 6,
@@ -1572,7 +1573,6 @@
       "Palestine": 5,
       "Cyprus": 5,
       "Kenya": 5,
-      "Tunisia": 5,
       "Bahrain": 5,
       "Uganda": 4,
       "Serbia": 4,
@@ -1595,6 +1595,7 @@
       "Slovenia": 2,
       "Botswana": 2,
       "Zimbabwe": 2,
+      "Afghanistan": 1,
       "Maldives": 1,
       "Kuwait": 1,
       "Malta": 1,
@@ -1639,7 +1640,7 @@
       "Italy": 88,
       "Canada": 87,
       "Australia": 77,
-      "Saudi Arabia": 74,
+      "Saudi Arabia": 76,
       "Iran": 54,
       "Netherlands": 51,
       "France": 50,
@@ -1669,11 +1670,11 @@
       "Taiwan": 14,
       "Nigeria": 13,
       "Hong Kong": 12,
+      "United Arab Emirates": 11,
       "Qatar": 11,
       "Portugal": 11,
       "Jordan": 10,
       "Ukraine": 10,
-      "United Arab Emirates": 10,
       "Oman": 9,
       "Czech Republic": 9,
       "Unknown": 9,
@@ -1682,6 +1683,7 @@
       "Bangladesh": 8,
       "Argentina": 7,
       "Israel": 7,
+      "Tunisia": 6,
       "Lebanon": 6,
       "Indonesia": 6,
       "Chile": 6,
@@ -1690,7 +1692,6 @@
       "Palestine": 5,
       "Cyprus": 5,
       "Kenya": 5,
-      "Tunisia": 5,
       "Bahrain": 5,
       "Uganda": 4,
       "Serbia": 4,
@@ -1713,6 +1714,7 @@
       "Slovenia": 2,
       "Botswana": 2,
       "Zimbabwe": 2,
+      "Afghanistan": 1,
       "Maldives": 1,
       "Kuwait": 1,
       "Malta": 1,

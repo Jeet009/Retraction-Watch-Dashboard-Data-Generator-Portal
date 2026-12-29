@@ -2,10 +2,10 @@
   "retraction_rate_data": {
     "country": "Egypt",
     "yearly_rates": {
+      "2023": 2.8516,
+      "2025": 0.6743,
       "2020": 4.4564,
       "2021": 5.2144,
-      "2025": 0.6525,
-      "2023": 2.827,
       "2022": 5.9117,
       "2024": 1.9333,
       "2008": 3.053,
@@ -54,12 +54,12 @@
       "2010": 0.5421,
       "1998": 0.3331
     },
-    "average_rate": 2.8535,
+    "average_rate": 2.8578,
     "yearly_retractions": {
+      "2023": 116,
+      "2025": 31,
       "2020": 139,
       "2021": 193,
-      "2025": 30,
-      "2023": 115,
       "2022": 248,
       "2024": 81,
       "2008": 20,
@@ -85,7 +85,7 @@
       "1997": 1
     },
     "notice_yearly_retractions": {
-      "2026": 210,
+      "2026": 212,
       "2025": 286,
       "2024": 225,
       "2005": 1,
@@ -113,7 +113,7 @@
   },
   "domainwise_data": {
     "country": "Egypt",
-    "total_retractions": 1329,
+    "total_retractions": 1331,
     "years": {
       "2026": {
         "total": 7,
@@ -131,16 +131,16 @@
         }
       },
       "2025": {
-        "total": 30,
+        "total": 31,
         "marks": {
+          "researcher_integrity": 8,
           "alterations": 15,
-          "researcher_integrity": 7,
           "research": 7,
           "system": 1
         },
         "domain": {
+          "BLS": 32,
           "HSC": 38,
-          "BLS": 29,
           "PHY": 10,
           "B/T": 12,
           "SOC": 3,
@@ -166,19 +166,19 @@
         }
       },
       "2023": {
-        "total": 115,
+        "total": 116,
         "marks": {
-          "alterations": 51,
+          "alterations": 52,
           "research": 37,
           "system": 9,
           "researcher_integrity": 15,
           "supplemental": 3
         },
         "domain": {
+          "B/T": 34,
+          "PHY": 106,
           "BLS": 74,
-          "PHY": 105,
           "HSC": 98,
-          "B/T": 33,
           "ENV": 13,
           "SOC": 1
         }
@@ -524,18 +524,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 210,
+        "total": 212,
         "marks": {
-          "alterations": 106,
-          "researcher_integrity": 20,
+          "alterations": 107,
+          "researcher_integrity": 21,
           "research": 74,
           "system": 10
         },
         "domain": {
+          "B/T": 33,
+          "PHY": 133,
+          "BLS": 152,
           "HSC": 232,
-          "BLS": 149,
-          "PHY": 132,
-          "B/T": 32,
           "ENV": 25,
           "SOC": 2
         }
@@ -880,12 +880,12 @@
       }
     },
     "collaborations": {
-      "Saudi Arabia": 564,
-      "China": 135,
-      "India": 127,
-      "Pakistan": 110,
+      "Saudi Arabia": 566,
+      "China": 136,
+      "India": 128,
+      "Pakistan": 111,
       "United States": 89,
-      "Iraq": 57,
+      "Iraq": 58,
       "Germany": 52,
       "Turkey": 40,
       "Russia": 36,
@@ -904,8 +904,8 @@
       "Kuwait": 15,
       "Taiwan": 14,
       "Indonesia": 14,
+      "Yemen": 13,
       "Ethiopia": 13,
-      "Yemen": 12,
       "Oman": 11,
       "Spain": 10,
       "Brazil": 10,
@@ -929,6 +929,7 @@
       "Qatar": 5,
       "Algeria": 5,
       "Ecuador": 5,
+      "Cameroon": 4,
       "Switzerland": 4,
       "Lebanon": 4,
       "Belarus": 4,
@@ -937,7 +938,6 @@
       "Azerbaijan": 3,
       "Bahrain": 3,
       "Hong Kong": 3,
-      "Cameroon": 3,
       "Palestine": 3,
       "Georgia": 3,
       "Cyprus": 3,
@@ -969,12 +969,12 @@
       "Gaza Strip": 1
     },
     "notice_collaborations": {
-      "Saudi Arabia": 564,
-      "China": 135,
-      "India": 127,
-      "Pakistan": 110,
+      "Saudi Arabia": 566,
+      "China": 136,
+      "India": 128,
+      "Pakistan": 111,
       "United States": 89,
-      "Iraq": 57,
+      "Iraq": 58,
       "Germany": 52,
       "Turkey": 40,
       "Russia": 36,
@@ -993,8 +993,8 @@
       "Kuwait": 15,
       "Taiwan": 14,
       "Indonesia": 14,
+      "Yemen": 13,
       "Ethiopia": 13,
-      "Yemen": 12,
       "Oman": 11,
       "Spain": 10,
       "Brazil": 10,
@@ -1018,6 +1018,7 @@
       "Qatar": 5,
       "Algeria": 5,
       "Ecuador": 5,
+      "Cameroon": 4,
       "Switzerland": 4,
       "Lebanon": 4,
       "Belarus": 4,
@@ -1026,7 +1027,6 @@
       "Azerbaijan": 3,
       "Bahrain": 3,
       "Hong Kong": 3,
-      "Cameroon": 3,
       "Palestine": 3,
       "Georgia": 3,
       "Cyprus": 3,

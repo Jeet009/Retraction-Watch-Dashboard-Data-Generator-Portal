@@ -2,13 +2,13 @@
   "retraction_rate_data": {
     "country": "Netherlands",
     "yearly_rates": {
+      "2023": 0.2498,
       "2021": 0.3123,
       "2025": 0.0764,
       "2022": 0.2289,
       "2014": 0.2866,
       "2024": 0.2221,
       "2020": 0.4998,
-      "2023": 0.2342,
       "2000": 0.0807,
       "2017": 0.4866,
       "2011": 0.8418,
@@ -60,8 +60,9 @@
       "1997": 0.0423,
       "1999": 0.0432
     },
-    "average_rate": 0.3244,
+    "average_rate": 0.3252,
     "yearly_retractions": {
+      "2023": 16,
       "2021": 21,
       "2026": 3,
       "2025": 6,
@@ -69,7 +70,6 @@
       "2014": 15,
       "2024": 15,
       "2020": 31,
-      "2023": 15,
       "2000": 2,
       "2017": 27,
       "2011": 39,
@@ -99,7 +99,7 @@
       "1923": 2
     },
     "notice_yearly_retractions": {
-      "2026": 27,
+      "2026": 28,
       "2024": 22,
       "2025": 13,
       "2023": 20,
@@ -131,7 +131,7 @@
   },
   "domainwise_data": {
     "country": "Netherlands",
-    "total_retractions": 451,
+    "total_retractions": 452,
     "years": {
       "2026": {
         "total": 3,
@@ -179,21 +179,21 @@
         }
       },
       "2023": {
-        "total": 15,
+        "total": 16,
         "marks": {
+          "research": 3,
           "supplemental": 2,
-          "research": 2,
           "alterations": 3,
           "system": 7,
           "researcher_integrity": 1
         },
         "domain": {
+          "ENV": 3,
+          "HSC": 17,
           "B/T": 7,
           "PHY": 4,
           "BLS": 5,
-          "HSC": 15,
-          "SOC": 8,
-          "ENV": 2
+          "SOC": 8
         }
       },
       "2022": {
@@ -666,19 +666,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 27,
+        "total": 28,
         "marks": {
+          "research": 5,
           "alterations": 8,
           "system": 4,
-          "research": 4,
           "researcher_integrity": 3,
           "supplemental": 8
         },
         "domain": {
-          "HSC": 14,
+          "ENV": 5,
+          "HSC": 16,
           "PHY": 10,
           "B/T": 16,
-          "ENV": 4,
           "SOC": 11,
           "BLS": 5
         }
@@ -1127,6 +1127,7 @@
       "Iraq": 2,
       "South Korea": 2,
       "Pakistan": 2,
+      "Thailand": 1,
       "Guatemala": 1,
       "Lebanon": 1,
       "Lithuania": 1,
@@ -1194,6 +1195,7 @@
       "Iraq": 2,
       "South Korea": 2,
       "Pakistan": 2,
+      "Thailand": 1,
       "Guatemala": 1,
       "Lebanon": 1,
       "Lithuania": 1,
