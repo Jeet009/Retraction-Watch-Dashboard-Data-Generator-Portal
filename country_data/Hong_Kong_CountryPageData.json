@@ -3,7 +3,7 @@
     "country": "Hong Kong",
     "yearly_rates": {
       "2014": 0.5794,
-      "2025": 0.1137,
+      "2025": 0.1364,
       "2023": 0.1228,
       "2018": 0.3682,
       "2022": 0.3939,
@@ -53,11 +53,11 @@
       "2015": 0.1697,
       "2009": 0.0713
     },
-    "average_rate": 0.2499,
+    "average_rate": 0.2519,
     "yearly_retractions": {
       "2014": 10,
+      "2025": 6,
       "2026": 3,
-      "2025": 5,
       "2023": 4,
       "2018": 8,
       "2022": 12,
@@ -85,7 +85,7 @@
       "2005": 1
     },
     "notice_yearly_retractions": {
-      "2026": 17,
+      "2026": 18,
       "2025": 16,
       "2024": 15,
       "2023": 7,
@@ -111,7 +111,7 @@
   },
   "domainwise_data": {
     "country": "Hong Kong",
-    "total_retractions": 130,
+    "total_retractions": 131,
     "years": {
       "2026": {
         "total": 3,
@@ -125,16 +125,17 @@
         }
       },
       "2025": {
-        "total": 5,
+        "total": 6,
         "marks": {
+          "system": 1,
           "research": 2,
           "alterations": 2,
           "supplemental": 1
         },
         "domain": {
+          "PHY": 3,
           "BLS": 4,
           "ENV": 2,
-          "PHY": 1,
           "B/T": 3,
           "SOC": 5
         }
@@ -465,19 +466,20 @@
     },
     "notice_years": {
       "2026": {
-        "total": 17,
+        "total": 18,
         "marks": {
           "research": 7,
+          "system": 1,
           "supplemental": 2,
           "alterations": 5,
           "researcher_integrity": 3
         },
         "domain": {
           "BLS": 16,
+          "PHY": 4,
           "B/T": 7,
           "HSC": 12,
           "ENV": 5,
-          "PHY": 2,
           "SOC": 5
         }
       },
@@ -745,7 +747,7 @@
       }
     },
     "collaborations": {
-      "China": 70,
+      "China": 71,
       "United States": 20,
       "Australia": 12,
       "United Kingdom": 12,
@@ -792,7 +794,7 @@
       "Grenada": 1
     },
     "notice_collaborations": {
-      "China": 70,
+      "China": 71,
       "United States": 20,
       "Australia": 12,
       "United Kingdom": 12,
