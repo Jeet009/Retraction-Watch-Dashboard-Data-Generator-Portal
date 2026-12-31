@@ -7,8 +7,8 @@
       "2023": 1.4016,
       "2024": 1.4043,
       "2022": 0.9968,
+      "2020": 0.5593,
       "2016": 0.4308,
-      "2020": 0.5243,
       "2018": 0.4567,
       "2019": 0.7473,
       "2015": 0.5282,
@@ -49,7 +49,7 @@
       "2001": 0.1877,
       "2005": 0.1322
     },
-    "average_rate": 0.6278,
+    "average_rate": 0.6299,
     "yearly_retractions": {
       "2025": 10,
       "2021": 36,
@@ -57,8 +57,8 @@
       "2024": 45,
       "2026": 4,
       "2022": 31,
+      "2020": 16,
       "2016": 9,
-      "2020": 15,
       "2018": 11,
       "2019": 20,
       "2015": 10,
@@ -80,7 +80,7 @@
       "2006": 1
     },
     "notice_yearly_retractions": {
-      "2026": 53,
+      "2026": 54,
       "2023": 19,
       "2025": 83,
       "2024": 25,
@@ -105,7 +105,7 @@
   },
   "domainwise_data": {
     "country": "South Africa",
-    "total_retractions": 303,
+    "total_retractions": 304,
     "years": {
       "2026": {
         "total": 4,
@@ -211,18 +211,18 @@
         }
       },
       "2020": {
-        "total": 15,
+        "total": 16,
         "marks": {
+          "alterations": 10,
           "researcher_integrity": 4,
-          "alterations": 9,
           "supplemental": 1,
           "research": 1
         },
         "domain": {
-          "BLS": 11,
+          "BLS": 12,
+          "ENV": 3,
           "PHY": 16,
           "HSC": 5,
-          "ENV": 2,
           "SOC": 1
         }
       },
@@ -499,20 +499,20 @@
     },
     "notice_years": {
       "2026": {
-        "total": 53,
+        "total": 54,
         "marks": {
-          "alterations": 23,
+          "alterations": 24,
           "research": 7,
           "system": 6,
           "supplemental": 10,
           "researcher_integrity": 7
         },
         "domain": {
-          "BLS": 23,
+          "BLS": 24,
           "HSC": 15,
           "B/T": 22,
           "PHY": 53,
-          "ENV": 6,
+          "ENV": 7,
           "SOC": 18,
           "HUM": 3
         }

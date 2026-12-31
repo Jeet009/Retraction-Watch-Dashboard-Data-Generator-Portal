@@ -3,8 +3,8 @@
     "country": "France",
     "yearly_rates": {
       "2011": 0.3508,
+      "2025": 0.1421,
       "2018": 0.5199,
-      "2025": 0.1342,
       "2014": 0.387,
       "2024": 0.1241,
       "2004": 0.1636,
@@ -60,12 +60,12 @@
       "2004": 0.0409,
       "1997": 0.0167
     },
-    "average_rate": 0.2606,
+    "average_rate": 0.261,
     "yearly_retractions": {
       "2011": 36,
+      "2025": 18,
       "2018": 59,
       "2026": 14,
-      "2025": 17,
       "2014": 43,
       "2024": 14,
       "2004": 12,
@@ -101,7 +101,7 @@
       "1988": 1
     },
     "notice_yearly_retractions": {
-      "2026": 66,
+      "2026": 67,
       "2025": 68,
       "2022": 35,
       "2024": 75,
@@ -138,7 +138,7 @@
   },
   "domainwise_data": {
     "country": "France",
-    "total_retractions": 758,
+    "total_retractions": 759,
     "years": {
       "2026": {
         "total": 14,
@@ -157,16 +157,16 @@
         }
       },
       "2025": {
-        "total": 17,
+        "total": 18,
         "marks": {
+          "alterations": 4,
           "supplemental": 4,
-          "alterations": 3,
           "system": 2,
           "researcher_integrity": 6,
           "research": 2
         },
         "domain": {
-          "PHY": 15,
+          "PHY": 18,
           "HSC": 12,
           "B/T": 5,
           "SOC": 1,
@@ -697,9 +697,9 @@
     },
     "notice_years": {
       "2026": {
-        "total": 66,
+        "total": 67,
         "marks": {
-          "alterations": 15,
+          "alterations": 16,
           "researcher_integrity": 25,
           "system": 9,
           "supplemental": 7,
@@ -707,8 +707,8 @@
         },
         "domain": {
           "BLS": 62,
+          "PHY": 30,
           "HSC": 57,
-          "PHY": 27,
           "SOC": 7,
           "B/T": 9,
           "ENV": 4,
@@ -1192,8 +1192,8 @@
       "China": 51,
       "United Kingdom": 50,
       "Spain": 34,
+      "India": 33,
       "Switzerland": 33,
-      "India": 32,
       "Netherlands": 31,
       "Saudi Arabia": 28,
       "Pakistan": 21,
@@ -1294,8 +1294,8 @@
       "China": 51,
       "United Kingdom": 50,
       "Spain": 34,
+      "India": 33,
       "Switzerland": 33,
-      "India": 32,
       "Netherlands": 31,
       "Saudi Arabia": 28,
       "Pakistan": 21,

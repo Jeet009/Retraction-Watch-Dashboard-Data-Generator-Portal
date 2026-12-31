@@ -3,7 +3,7 @@
     "country": "Italy",
     "yearly_rates": {
       "2018": 0.544,
-      "2025": 0.0595,
+      "2025": 0.0535,
       "2012": 0.752,
       "2004": 0.4127,
       "2023": 0.2956,
@@ -11,6 +11,7 @@
       "2022": 0.3886,
       "2015": 0.3869,
       "2021": 0.369,
+      "2017": 0.7687,
       "2009": 0.653,
       "2020": 0.3981,
       "2024": 0.1862,
@@ -21,7 +22,6 @@
       "2019": 0.4,
       "2000": 0.1394,
       "2003": 0.2094,
-      "2017": 0.7594,
       "2010": 0.6778,
       "1999": 0.0976,
       "2008": 0.403,
@@ -34,7 +34,7 @@
     },
     "notice_yearly_rates": {
       "2015": 0.4266,
-      "2025": 0.47,
+      "2025": 0.464,
       "2024": 0.8208,
       "2017": 0.5437,
       "2022": 0.4317,
@@ -63,7 +63,7 @@
     "average_rate": 0.398,
     "yearly_retractions": {
       "2018": 60,
-      "2025": 10,
+      "2025": 9,
       "2012": 66,
       "2004": 23,
       "2023": 41,
@@ -72,6 +72,7 @@
       "2022": 54,
       "2015": 39,
       "2021": 52,
+      "2017": 82,
       "2009": 50,
       "2020": 52,
       "2024": 27,
@@ -82,7 +83,6 @@
       "2019": 47,
       "2000": 6,
       "2003": 11,
-      "2017": 81,
       "2010": 53,
       "1999": 4,
       "2008": 29,
@@ -99,9 +99,9 @@
       "1997": 2
     },
     "notice_yearly_retractions": {
-      "2026": 86,
+      "2026": 87,
       "2015": 43,
-      "2025": 79,
+      "2025": 78,
       "2024": 119,
       "2017": 58,
       "2022": 60,
@@ -150,19 +150,17 @@
         }
       },
       "2025": {
-        "total": 10,
+        "total": 9,
         "marks": {
           "alterations": 3,
           "supplemental": 1,
           "research": 2,
-          "researcher_integrity": 4
+          "researcher_integrity": 3
         },
         "domain": {
           "BLS": 9,
           "PHY": 3,
-          "HSC": 10,
-          "B/T": 1,
-          "ENV": 2
+          "HSC": 10
         }
       },
       "2024": {
@@ -295,16 +293,16 @@
         }
       },
       "2017": {
-        "total": 81,
+        "total": 82,
         "marks": {
-          "alterations": 28,
+          "alterations": 29,
           "research": 33,
           "researcher_integrity": 9,
           "system": 10,
           "supplemental": 1
         },
         "domain": {
-          "BLS": 63,
+          "BLS": 67,
           "HSC": 58,
           "PHY": 40,
           "ENV": 1,
@@ -662,16 +660,16 @@
     },
     "notice_years": {
       "2026": {
-        "total": 86,
+        "total": 87,
         "marks": {
-          "alterations": 42,
+          "alterations": 43,
           "supplemental": 4,
           "research": 14,
           "system": 7,
           "researcher_integrity": 19
         },
         "domain": {
-          "BLS": 112,
+          "BLS": 116,
           "HSC": 103,
           "PHY": 10,
           "B/T": 11,
@@ -681,20 +679,20 @@
         }
       },
       "2025": {
-        "total": 79,
+        "total": 78,
         "marks": {
-          "researcher_integrity": 23,
           "alterations": 37,
+          "researcher_integrity": 22,
           "system": 7,
           "research": 10,
           "supplemental": 2
         },
         "domain": {
-          "B/T": 15,
-          "ENV": 9,
           "BLS": 95,
           "PHY": 30,
           "HSC": 80,
+          "ENV": 7,
+          "B/T": 14,
           "HUM": 1,
           "SOC": 1
         }
@@ -1106,7 +1104,7 @@
       }
     },
     "collaborations": {
-      "United States": 170,
+      "United States": 169,
       "United Kingdom": 88,
       "France": 68,
       "China": 56,
@@ -1167,7 +1165,6 @@
       "Morocco": 2,
       "Guatemala": 1,
       "Kenya": 1,
-      "Nepal": 1,
       "Peru": 1,
       "Kuwait": 1,
       "Lithuania": 1,
@@ -1191,7 +1188,7 @@
       "Bulgaria": 1
     },
     "notice_collaborations": {
-      "United States": 170,
+      "United States": 169,
       "United Kingdom": 88,
       "France": 68,
       "China": 56,
@@ -1252,7 +1249,6 @@
       "Morocco": 2,
       "Guatemala": 1,
       "Kenya": 1,
-      "Nepal": 1,
       "Peru": 1,
       "Kuwait": 1,
       "Lithuania": 1,

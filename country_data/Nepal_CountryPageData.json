@@ -21,7 +21,7 @@
       "2002": 4.9751
     },
     "notice_yearly_rates": {
-      "2025": 1.0934,
+      "2025": 0.8747,
       "2024": 2.5331,
       "2023": 9.6184,
       "2022": 1.4413,
@@ -60,8 +60,8 @@
       "2002": 1
     },
     "notice_yearly_retractions": {
-      "2026": 12,
-      "2025": 5,
+      "2026": 13,
+      "2025": 4,
       "2024": 9,
       "2023": 31,
       "2022": 5,
@@ -96,14 +96,14 @@
         "total": 6,
         "marks": {
           "system": 1,
-          "researcher_integrity": 1,
-          "research": 2,
+          "research": 3,
           "alterations": 2
         },
         "domain": {
-          "B/T": 6,
-          "ENV": 3,
-          "HSC": 8,
+          "B/T": 5,
+          "BLS": 5,
+          "HSC": 9,
+          "ENV": 1,
           "PHY": 2
         }
       },
@@ -294,16 +294,16 @@
     },
     "notice_years": {
       "2026": {
-        "total": 12,
+        "total": 13,
         "marks": {
           "alterations": 6,
           "system": 1,
-          "researcher_integrity": 1,
-          "research": 4
+          "research": 5,
+          "researcher_integrity": 1
         },
         "domain": {
-          "BLS": 3,
-          "HSC": 17,
+          "BLS": 8,
+          "HSC": 18,
           "B/T": 7,
           "PHY": 5,
           "ENV": 3,
@@ -311,16 +311,15 @@
         }
       },
       "2025": {
-        "total": 5,
+        "total": 4,
         "marks": {
-          "researcher_integrity": 2,
           "research": 1,
-          "alterations": 2
+          "alterations": 2,
+          "researcher_integrity": 1
         },
         "domain": {
-          "B/T": 3,
-          "ENV": 2,
           "PHY": 5,
+          "B/T": 2,
           "BLS": 1,
           "HSC": 4
         }
@@ -493,8 +492,8 @@
     "collaborations": {
       "India": 43,
       "Saudi Arabia": 18,
-      "Pakistan": 14,
-      "United States": 8,
+      "Pakistan": 15,
+      "United States": 7,
       "South Korea": 6,
       "China": 4,
       "Thailand": 4,
@@ -506,7 +505,6 @@
       "United Arab Emirates": 2,
       "Iraq": 2,
       "Malaysia": 1,
-      "Italy": 1,
       "Philippines": 1,
       "Russia": 1,
       "Morocco": 1,
@@ -538,8 +536,8 @@
     "notice_collaborations": {
       "India": 43,
       "Saudi Arabia": 18,
-      "Pakistan": 14,
-      "United States": 8,
+      "Pakistan": 15,
+      "United States": 7,
       "South Korea": 6,
       "China": 4,
       "Thailand": 4,
@@ -551,7 +549,6 @@
       "United Arab Emirates": 2,
       "Iraq": 2,
       "Malaysia": 1,
-      "Italy": 1,
       "Philippines": 1,
       "Russia": 1,
       "Morocco": 1,

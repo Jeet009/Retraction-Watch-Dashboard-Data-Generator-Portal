@@ -2,7 +2,7 @@
   "retraction_rate_data": {
     "country": "United Kingdom",
     "yearly_rates": {
-      "2025": 0.1766,
+      "2025": 0.1842,
       "2022": 0.8577,
       "2021": 0.5547,
       "1998": 0.1179,
@@ -10,7 +10,7 @@
       "2023": 0.5417,
       "2018": 0.4136,
       "2013": 0.2623,
-      "2020": 0.4453,
+      "2020": 0.4504,
       "2016": 0.2646,
       "2019": 0.3875,
       "2006": 0.3974,
@@ -65,9 +65,9 @@
       "2003": 0.0194,
       "2000": 0.0303
     },
-    "average_rate": 0.3978,
+    "average_rate": 0.3985,
     "yearly_retractions": {
-      "2025": 46,
+      "2025": 48,
       "2022": 175,
       "2021": 117,
       "1998": 11,
@@ -77,7 +77,7 @@
       "2023": 108,
       "2018": 76,
       "2013": 42,
-      "2020": 88,
+      "2020": 89,
       "2016": 46,
       "2026": 11,
       "2019": 73,
@@ -116,7 +116,7 @@
       "1975": 4
     },
     "notice_yearly_retractions": {
-      "2026": 111,
+      "2026": 114,
       "2025": 135,
       "1990": 2,
       "2020": 101,
@@ -162,7 +162,7 @@
   },
   "domainwise_data": {
     "country": "United Kingdom",
-    "total_retractions": 1845,
+    "total_retractions": 1848,
     "years": {
       "2026": {
         "total": 11,
@@ -182,17 +182,17 @@
         }
       },
       "2025": {
-        "total": 46,
+        "total": 48,
         "marks": {
           "researcher_integrity": 18,
           "research": 16,
+          "alterations": 9,
           "system": 4,
-          "alterations": 7,
           "supplemental": 1
         },
         "domain": {
           "B/T": 24,
-          "HSC": 55,
+          "HSC": 58,
           "BLS": 26,
           "HUM": 2,
           "SOC": 9,
@@ -276,19 +276,19 @@
         }
       },
       "2020": {
-        "total": 88,
+        "total": 89,
         "marks": {
           "system": 13,
+          "alterations": 21,
           "researcher_integrity": 22,
-          "alterations": 20,
           "research": 28,
           "supplemental": 5
         },
         "domain": {
-          "B/T": 35,
+          "B/T": 36,
+          "ENV": 10,
+          "PHY": 30,
           "BLS": 54,
-          "ENV": 9,
-          "PHY": 29,
           "HSC": 95,
           "SOC": 10,
           "HUM": 3
@@ -884,22 +884,22 @@
     },
     "notice_years": {
       "2026": {
-        "total": 111,
+        "total": 114,
         "marks": {
           "researcher_integrity": 21,
-          "alterations": 38,
+          "alterations": 41,
           "research": 39,
           "system": 10,
           "supplemental": 3
         },
         "domain": {
-          "B/T": 71,
-          "HSC": 92,
+          "B/T": 72,
+          "HSC": 95,
           "SOC": 22,
           "BLS": 74,
           "HUM": 2,
-          "PHY": 36,
-          "ENV": 13
+          "PHY": 37,
+          "ENV": 14
         }
       },
       "2025": {
@@ -1513,11 +1513,11 @@
       }
     },
     "collaborations": {
-      "China": 267,
+      "China": 268,
       "United States": 237,
-      "India": 119,
+      "India": 121,
       "Germany": 94,
-      "Pakistan": 88,
+      "Pakistan": 89,
       "Italy": 88,
       "Canada": 87,
       "Australia": 77,
@@ -1579,6 +1579,7 @@
       "Iceland": 4,
       "Sudan": 4,
       "Sri Lanka": 4,
+      "Armenia": 3,
       "Morocco": 3,
       "Lithuania": 3,
       "Yemen": 3,
@@ -1603,7 +1604,6 @@
       "Uzbekistan": 1,
       "Tajikistan": 1,
       "Kyrgyzstan": 1,
-      "Armenia": 1,
       "Montenegro": 1,
       "Papua New Guinea": 1,
       "Angola": 1,
@@ -1632,11 +1632,11 @@
       "Vietnam": 1
     },
     "notice_collaborations": {
-      "China": 267,
+      "China": 268,
       "United States": 237,
-      "India": 119,
+      "India": 121,
       "Germany": 94,
-      "Pakistan": 88,
+      "Pakistan": 89,
       "Italy": 88,
       "Canada": 87,
       "Australia": 77,
@@ -1698,6 +1698,7 @@
       "Iceland": 4,
       "Sudan": 4,
       "Sri Lanka": 4,
+      "Armenia": 3,
       "Morocco": 3,
       "Lithuania": 3,
       "Yemen": 3,
@@ -1722,7 +1723,6 @@
       "Uzbekistan": 1,
       "Tajikistan": 1,
       "Kyrgyzstan": 1,
-      "Armenia": 1,
       "Montenegro": 1,
       "Papua New Guinea": 1,
       "Angola": 1,

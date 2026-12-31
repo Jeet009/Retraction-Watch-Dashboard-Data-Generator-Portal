@@ -2,9 +2,9 @@
   "retraction_rate_data": {
     "country": "Uzbekistan",
     "yearly_rates": {
+      "2023": 9.6096,
+      "2025": 0.2973,
       "2024": 22.0158,
-      "2023": 9.4595,
-      "2025": 0.1982,
       "2022": 7.0067,
       "2021": 2.3945,
       "2020": 2.8694,
@@ -25,12 +25,12 @@
       "2018": 6.2016,
       "2019": 1.9268
     },
-    "average_rate": 6.112,
+    "average_rate": 6.1538,
     "yearly_retractions": {
       "2026": 1,
+      "2023": 64,
+      "2025": 3,
       "2024": 173,
-      "2023": 63,
-      "2025": 2,
       "2022": 25,
       "2021": 8,
       "2020": 10,
@@ -41,7 +41,7 @@
       "2019": 2
     },
     "notice_yearly_retractions": {
-      "2026": 4,
+      "2026": 6,
       "2025": 238,
       "2024": 13,
       "2023": 12,
@@ -55,7 +55,7 @@
   },
   "domainwise_data": {
     "country": "Uzbekistan",
-    "total_retractions": 293,
+    "total_retractions": 295,
     "years": {
       "2026": {
         "total": 1,
@@ -67,12 +67,14 @@
         }
       },
       "2025": {
-        "total": 2,
+        "total": 3,
         "marks": {
+          "alterations": 1,
           "research": 1,
           "researcher_integrity": 1
         },
         "domain": {
+          "HSC": 2,
           "B/T": 2,
           "ENV": 1,
           "PHY": 2
@@ -98,15 +100,15 @@
         }
       },
       "2023": {
-        "total": 63,
+        "total": 64,
         "marks": {
+          "alterations": 4,
           "research": 58,
-          "researcher_integrity": 2,
-          "alterations": 3
+          "researcher_integrity": 2
         },
         "domain": {
-          "B/T": 35,
-          "ENV": 13,
+          "B/T": 37,
+          "ENV": 14,
           "PHY": 21,
           "HUM": 6,
           "SOC": 39,
@@ -214,17 +216,18 @@
     },
     "notice_years": {
       "2026": {
-        "total": 4,
+        "total": 6,
         "marks": {
           "researcher_integrity": 1,
-          "alterations": 1,
+          "alterations": 3,
           "system": 1,
           "research": 1
         },
         "domain": {
           "PHY": 4,
-          "B/T": 1,
-          "HSC": 6
+          "B/T": 3,
+          "ENV": 1,
+          "HSC": 8
         }
       },
       "2025": {
@@ -352,12 +355,12 @@
     "collaborations": {
       "Iraq": 28,
       "India": 25,
-      "China": 20,
-      "Saudi Arabia": 17,
+      "China": 21,
+      "Saudi Arabia": 18,
       "United Arab Emirates": 16,
       "Russia": 15,
       "Iran": 13,
-      "Pakistan": 9,
+      "Pakistan": 10,
       "Egypt": 9,
       "Turkey": 7,
       "Indonesia": 7,
@@ -365,16 +368,17 @@
       "Vietnam": 6,
       "Czech Republic": 5,
       "Hungary": 5,
+      "Oman": 3,
       "South Korea": 3,
       "South Africa": 3,
       "Malaysia": 3,
+      "Bangladesh": 2,
       "Jordan": 2,
       "Tajikistan": 2,
       "Peru": 2,
       "Nigeria": 2,
       "Taiwan": 2,
       "Poland": 2,
-      "Oman": 2,
       "Sri Lanka": 2,
       "United States": 2,
       "Japan": 2,
@@ -390,7 +394,6 @@
       "Sweden": 1,
       "Philippines": 1,
       "Lebanon": 1,
-      "Bangladesh": 1,
       "Ghana": 1,
       "Brazil": 1,
       "Australia": 1,
@@ -400,12 +403,12 @@
     "notice_collaborations": {
       "Iraq": 28,
       "India": 25,
-      "China": 20,
-      "Saudi Arabia": 17,
+      "China": 21,
+      "Saudi Arabia": 18,
       "United Arab Emirates": 16,
       "Russia": 15,
       "Iran": 13,
-      "Pakistan": 9,
+      "Pakistan": 10,
       "Egypt": 9,
       "Turkey": 7,
       "Indonesia": 7,
@@ -413,16 +416,17 @@
       "Vietnam": 6,
       "Czech Republic": 5,
       "Hungary": 5,
+      "Oman": 3,
       "South Korea": 3,
       "South Africa": 3,
       "Malaysia": 3,
+      "Bangladesh": 2,
       "Jordan": 2,
       "Tajikistan": 2,
       "Peru": 2,
       "Nigeria": 2,
       "Taiwan": 2,
       "Poland": 2,
-      "Oman": 2,
       "Sri Lanka": 2,
       "United States": 2,
       "Japan": 2,
@@ -438,7 +442,6 @@
       "Sweden": 1,
       "Philippines": 1,
       "Lebanon": 1,
-      "Bangladesh": 1,
       "Ghana": 1,
       "Brazil": 1,
       "Australia": 1,
