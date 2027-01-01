@@ -8,6 +8,7 @@
       "2004": 0.4127,
       "2023": 0.2956,
       "2014": 0.6819,
+      "2016": 0.4763,
       "2022": 0.3886,
       "2015": 0.3869,
       "2021": 0.369,
@@ -18,7 +19,6 @@
       "2007": 0.3044,
       "2013": 0.6739,
       "2011": 0.7596,
-      "2016": 0.4666,
       "2019": 0.4,
       "2000": 0.1394,
       "2003": 0.2094,
@@ -60,7 +60,7 @@
       "2003": 0.0952,
       "1998": 0.0742
     },
-    "average_rate": 0.398,
+    "average_rate": 0.3983,
     "yearly_retractions": {
       "2018": 60,
       "2025": 9,
@@ -69,6 +69,7 @@
       "2023": 41,
       "2026": 8,
       "2014": 66,
+      "2016": 49,
       "2022": 54,
       "2015": 39,
       "2021": 52,
@@ -79,7 +80,6 @@
       "2007": 21,
       "2013": 63,
       "2011": 62,
-      "2016": 48,
       "2019": 47,
       "2000": 6,
       "2003": 11,
@@ -99,7 +99,7 @@
       "1997": 2
     },
     "notice_yearly_retractions": {
-      "2026": 87,
+      "2026": 88,
       "2015": 43,
       "2025": 78,
       "2024": 119,
@@ -131,7 +131,7 @@
   },
   "domainwise_data": {
     "country": "Italy",
-    "total_retractions": 1043,
+    "total_retractions": 1044,
     "years": {
       "2026": {
         "total": 8,
@@ -312,22 +312,22 @@
         }
       },
       "2016": {
-        "total": 48,
+        "total": 49,
         "marks": {
+          "research": 11,
           "alterations": 20,
-          "research": 10,
           "system": 6,
           "supplemental": 7,
           "researcher_integrity": 5
         },
         "domain": {
-          "BLS": 38,
-          "HSC": 53,
+          "BLS": 40,
+          "ENV": 3,
+          "HSC": 54,
           "PHY": 13,
           "B/T": 5,
           "SOC": 2,
-          "HUM": 2,
-          "ENV": 2
+          "HUM": 2
         }
       },
       "2015": {
@@ -660,20 +660,20 @@
     },
     "notice_years": {
       "2026": {
-        "total": 87,
+        "total": 88,
         "marks": {
           "alterations": 43,
           "supplemental": 4,
-          "research": 14,
+          "research": 15,
           "system": 7,
           "researcher_integrity": 19
         },
         "domain": {
-          "BLS": 116,
-          "HSC": 103,
+          "BLS": 118,
+          "HSC": 104,
           "PHY": 10,
           "B/T": 11,
-          "ENV": 8,
+          "ENV": 9,
           "SOC": 6,
           "HUM": 1
         }
@@ -1110,8 +1110,8 @@
       "China": 56,
       "Germany": 55,
       "Spain": 48,
-      "Saudi Arabia": 39,
-      "India": 32,
+      "Saudi Arabia": 40,
+      "India": 33,
       "Switzerland": 31,
       "Pakistan": 29,
       "Iran": 27,
@@ -1194,8 +1194,8 @@
       "China": 56,
       "Germany": 55,
       "Spain": 48,
-      "Saudi Arabia": 39,
-      "India": 32,
+      "Saudi Arabia": 40,
+      "India": 33,
       "Switzerland": 31,
       "Pakistan": 29,
       "Iran": 27,

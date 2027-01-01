@@ -6,10 +6,10 @@
       "2025": 0.0433,
       "2017": 0.4621,
       "2015": 0.359,
+      "2023": 0.2683,
       "2024": 0.1999,
       "2020": 0.6187,
       "2019": 0.0646,
-      "2023": 0.2146,
       "2021": 0.5149,
       "2016": 0.3963,
       "2013": 0.454,
@@ -38,17 +38,17 @@
       "2004": 0.2848,
       "2009": 0.1566
     },
-    "average_rate": 0.2592,
+    "average_rate": 0.2628,
     "yearly_retractions": {
       "2022": 11,
       "2025": 1,
       "2026": 1,
       "2017": 6,
       "2015": 4,
+      "2023": 5,
       "2024": 4,
       "2020": 11,
       "2019": 1,
-      "2023": 4,
       "2021": 10,
       "2016": 5,
       "2013": 4,
@@ -62,7 +62,7 @@
       "2003": 1
     },
     "notice_yearly_retractions": {
-      "2026": 12,
+      "2026": 13,
       "2025": 13,
       "2024": 12,
       "2023": 6,
@@ -82,7 +82,7 @@
   },
   "domainwise_data": {
     "country": "Chile",
-    "total_retractions": 73,
+    "total_retractions": 74,
     "years": {
       "2026": {
         "total": 1,
@@ -118,15 +118,15 @@
         }
       },
       "2023": {
-        "total": 4,
+        "total": 5,
         "marks": {
-          "research": 1,
+          "research": 2,
           "researcher_integrity": 3
         },
         "domain": {
-          "B/T": 1,
+          "B/T": 2,
+          "PHY": 8,
           "HSC": 1,
-          "PHY": 7,
           "ENV": 3
         }
       },
@@ -321,17 +321,19 @@
     },
     "notice_years": {
       "2026": {
-        "total": 12,
+        "total": 13,
         "marks": {
           "supplemental": 1,
           "alterations": 7,
+          "research": 1,
           "researcher_integrity": 4
         },
         "domain": {
-          "PHY": 13,
+          "PHY": 14,
           "BLS": 7,
           "ENV": 5,
-          "HSC": 10
+          "HSC": 10,
+          "B/T": 1
         }
       },
       "2025": {
@@ -517,11 +519,11 @@
       }
     },
     "collaborations": {
-      "India": 18,
+      "India": 19,
       "Spain": 18,
       "Pakistan": 15,
+      "United States": 11,
       "China": 10,
-      "United States": 10,
       "Saudi Arabia": 10,
       "Australia": 10,
       "Taiwan": 8,
@@ -567,11 +569,11 @@
       "Serbia": 1
     },
     "notice_collaborations": {
-      "India": 18,
+      "India": 19,
       "Spain": 18,
       "Pakistan": 15,
+      "United States": 11,
       "China": 10,
-      "United States": 10,
       "Saudi Arabia": 10,
       "Australia": 10,
       "Taiwan": 8,

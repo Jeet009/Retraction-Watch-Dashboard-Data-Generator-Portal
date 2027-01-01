@@ -7,10 +7,10 @@
       "2023": 1.4016,
       "2024": 1.4043,
       "2022": 0.9968,
+      "2019": 0.7847,
       "2020": 0.5593,
       "2016": 0.4308,
       "2018": 0.4567,
-      "2019": 0.7473,
       "2015": 0.5282,
       "2003": 0.6534,
       "2011": 0.3048,
@@ -49,7 +49,7 @@
       "2001": 0.1877,
       "2005": 0.1322
     },
-    "average_rate": 0.6299,
+    "average_rate": 0.632,
     "yearly_retractions": {
       "2025": 10,
       "2021": 36,
@@ -57,10 +57,10 @@
       "2024": 45,
       "2026": 4,
       "2022": 31,
+      "2019": 21,
       "2020": 16,
       "2016": 9,
       "2018": 11,
-      "2019": 20,
       "2015": 10,
       "2003": 4,
       "2011": 4,
@@ -80,7 +80,7 @@
       "2006": 1
     },
     "notice_yearly_retractions": {
-      "2026": 54,
+      "2026": 55,
       "2023": 19,
       "2025": 83,
       "2024": 25,
@@ -105,7 +105,7 @@
   },
   "domainwise_data": {
     "country": "South Africa",
-    "total_retractions": 304,
+    "total_retractions": 305,
     "years": {
       "2026": {
         "total": 4,
@@ -227,18 +227,18 @@
         }
       },
       "2019": {
-        "total": 20,
+        "total": 21,
         "marks": {
+          "system": 2,
           "researcher_integrity": 2,
           "alterations": 7,
           "supplemental": 1,
-          "research": 9,
-          "system": 1
+          "research": 9
         },
         "domain": {
+          "PHY": 18,
           "BLS": 3,
           "ENV": 4,
-          "PHY": 17,
           "B/T": 5,
           "SOC": 3,
           "HSC": 11
@@ -499,11 +499,11 @@
     },
     "notice_years": {
       "2026": {
-        "total": 54,
+        "total": 55,
         "marks": {
           "alterations": 24,
           "research": 7,
-          "system": 6,
+          "system": 7,
           "supplemental": 10,
           "researcher_integrity": 7
         },
@@ -511,7 +511,7 @@
           "BLS": 24,
           "HSC": 15,
           "B/T": 22,
-          "PHY": 53,
+          "PHY": 54,
           "ENV": 7,
           "SOC": 18,
           "HUM": 3
@@ -822,13 +822,13 @@
       "Nigeria": 82,
       "India": 39,
       "United States": 35,
-      "Saudi Arabia": 29,
+      "Saudi Arabia": 30,
       "China": 25,
       "Pakistan": 24,
       "United Kingdom": 20,
       "Canada": 16,
       "Turkey": 14,
-      "Iran": 13,
+      "Iran": 14,
       "Netherlands": 12,
       "Germany": 10,
       "Tunisia": 10,
@@ -853,6 +853,7 @@
       "Indonesia": 4,
       "Lebanon": 4,
       "Vietnam": 4,
+      "United Arab Emirates": 3,
       "Uganda": 3,
       "Finland": 3,
       "Norway": 3,
@@ -873,7 +874,6 @@
       "Algeria": 2,
       "Belarus": 2,
       "Namibia": 2,
-      "United Arab Emirates": 2,
       "Zambia": 2,
       "Benin": 2,
       "Rwanda": 2,
@@ -915,13 +915,13 @@
       "Nigeria": 82,
       "India": 39,
       "United States": 35,
-      "Saudi Arabia": 29,
+      "Saudi Arabia": 30,
       "China": 25,
       "Pakistan": 24,
       "United Kingdom": 20,
       "Canada": 16,
       "Turkey": 14,
-      "Iran": 13,
+      "Iran": 14,
       "Netherlands": 12,
       "Germany": 10,
       "Tunisia": 10,
@@ -946,6 +946,7 @@
       "Indonesia": 4,
       "Lebanon": 4,
       "Vietnam": 4,
+      "United Arab Emirates": 3,
       "Uganda": 3,
       "Finland": 3,
       "Norway": 3,
@@ -966,7 +967,6 @@
       "Algeria": 2,
       "Belarus": 2,
       "Namibia": 2,
-      "United Arab Emirates": 2,
       "Zambia": 2,
       "Benin": 2,
       "Rwanda": 2,
